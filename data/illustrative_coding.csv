@@ -1,0 +1,12 @@
+paper_id,task,capability,purpose,connection,evaluation,scope
+ref03,saint classification,A1,unknown,image;label,task metrics,painting classification
+ref04,paired retrieval,A3,unknown,image;text,task metrics,paired catalogue records
+ref05,affective annotation,A4,unknown,image;response,annotation,reported viewer response
+ref01,mobile media creation,unknown,B5,media creation,participant study,museum interpretation
+castellotti2023,label viewing,unknown,B2;B3,descriptive labels,participant study,art-naive students
+kisida2016,museum program,unknown,B3,school visit,participant study,program and written responses
+pitsch2014,robot reference,unknown,B2,gesture;spatial cues,field observation,orientation and repair
+cavazos2021,tactile guide,unknown,B6,touch;audio,participant study,interface comparison
+barth2020,voice dialogue,unknown,B4,voice;intent,field observation,utterance records
+schaffer2024,chatbot use,unknown,B4,speech;typing,participant study,self-selected input
+ref08,multihop QA,A6;A7,unknown,image;title;fact chain,task metrics,benchmark questions
