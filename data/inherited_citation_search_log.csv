@@ -1,0 +1,133 @@
+workstream,seed_record_id,seed_title,direction,source,retrieved,screened,new_included,search_date,notes
+03_Computer_Vision,CV-SUP-003,BUDA.ART: A Multimodal Content-Based Analysis and Retrieval System for Buddha Statues,backward/related-work,arXiv full manuscript and ACM DOI,related references only; full citation count unavailable,selected leads checked for art-CV scope,CV candidate table after dedup,2026-12-20,Followed manuscript references to Historical and Modern Features for Buddha Statue Classification (10.1145/3347317.3357239); record added once.
+03_Computer_Vision,CV-SUP-001,A Tibetan Thangka data set and relative tasks,related-title search,publisher record; title query,related records; count unavailable,title and art-CV relevance,none confirmed in this route,2026-12-20,Targeted title/Thangka dataset follow-up; no additional clearly distinct direct paper verified in this pass.
+03_Computer_Vision,CV-EXP-013,Stylistic Multi-Task Analysis of Ukiyo-e Woodblock Prints,backward/forward and dataset link,BMVC/UvA author manuscript; Zenodo,dataset and related records; count unavailable,conference title/authors and dataset relation,dataset recorded as resource; not independent study,2026-12-20,Verified conference paper and associated Ukiyo-e Dataset record; did not count dataset as an independent study.
+03_Computer_Vision,CV-EXP-005,Weakly Supervised Object Detection in Artworks,backward references,CVF full paper,references in manuscript; full citation count not enumerated,selected task-relevant references,candidate leads only pending bibliographic verification,2026-12-20,Retrieved candidate predecessors including painting categorization and painting-to-3D alignment; not all records resolved.
+03_Computer_Vision,CV-EXP-003,Image processing for artist identification: Computerized analysis of Vincent van Gogh painting brushstrokes,title/citation search,CMU institutional publication page; DOI,related records; count unavailable,DOI and abstract match,not yet counted,2026-12-20,Confirmed DOI 10.1109/MSP.2008.923513; further cited-by expansion pending.
+07_HCI,,,,,,,,,Several separately authored projects found; not all source records yet verified
+07_HCI,,,,,,,,,Review identified; citation network not exhaustively traced
+07_HCI,,,,,,,,,Related access research found; direct citation relation not assumed
+07_HCI,,,,,,,,,Ali verified by DOI; Ruf citation metadata not verified in this pass
+07_HCI,,,,,,,,,Adjacent evaluations found; no formal citation chain asserted
+07_HCI,,,,,,,,,Almeshari et al. 2021 found; contexts differ
+08_Conversational_AI,,,backward,,,,,,
+08_Conversational_AI,,,backward,,,,,,
+08_Conversational_AI,,,backward,,,,,,
+08_Conversational_AI,,,backward,,,,,,
+08_Conversational_AI,,,backward/forward,,,,,,
+08_Conversational_AI,,,backward,,,,,,
+09_Curatorial_AI,,,,,,,,,
+09_Curatorial_AI,,,,,,,,,
+09_Curatorial_AI,,,,,,,,,
+09_Curatorial_AI,,,,,,,,,
+09_Curatorial_AI,,,,,,,,,
+09_Curatorial_AI,,,,,,,,,
+09_Curatorial_AI,,,,,,,,,
+09_Curatorial_AI,,,,,,,,,
+09_Curatorial_AI,,,,,,,,,
+10_Situated_Robotics,SR-SEED01,Experiences with an Interactive Museum Tour-Guide Robot (RHINO),Backward and forward,Publisher references and title/author searches,Not exposed,Selected references inspected,Not separately countable,2026-12-20,Historic guide lineage; science museum marked adjacent
+10_Situated_Robotics,SR-SEED02,Revealing Gauguin: Engaging Visitors in Robot Guide's Explanation in an Art Museum,Backward and forward,Institutional repository and title searches,Not exposed,Selected references inspected,Not separately countable,2026-12-20,Followed Ohara ethnography and later gaze/deixis work
+10_Situated_Robotics,SR-SEED03,When a Robot Orients Visitors to an Exhibit (RO-MAN 2014),Backward and forward,"IEEE record, author copy and DOI searches",Not exposed,Selected references inspected,Not separately countable,2026-12-20,Followed referential grounding and multimodal guidance
+10_Situated_Robotics,SR-SEED04,Semi-autonomous Remote Gallery Talk Systems (J-STAGE 2009),Backward and forward,J-STAGE and DOI/title searches,Not exposed,Selected references inspected,Not separately countable,2026-12-20,Followed proxemics and remote curator/robot positioning
+10_Situated_Robotics,SR-SEED05,Lindsey the Tour Guide Robot (RO-MAN 2019),Backward and forward,Author publication list and DOI/title searches,Not exposed,Selected references inspected,Not separately countable,2026-12-20,Followed long-term deployment and continuous engagement
+10_Situated_Robotics,SR-SEED06,Telerobotic Haptic Exploration in Art Galleries and Museums (2015),Backward and forward,Institutional repository and DOI/title searches,Not exposed,Selected references inspected,Not separately countable,2026-12-20,Followed assistive telepresence and haptic 3D exploration
+10_Situated_Robotics,SR-SEED07,Deploying Social Robots in Museum Settings (2021 review),Backward,Publisher review and cited-study searches,Not exposed,Selected references inspected,Not separately countable,2026-12-20,Review used to locate deployment evidence; not counted as primary study
+10_Situated_Robotics,SR-SEED08,Please Follow Me to the Next Stop (CHI EA 2025),Backward and forward,ACM DOI and institutional repository,Not exposed,Selected references inspected,Not separately countable,2026-12-20,Followed deployment process and field research sources
+10_Situated_Robotics,SR-SEED09,Optimal Positioning and Receding-Horizon Control (2026),Backward,Springer reference list,Not exposed,References 1-17 inspected selectively,Not separately countable,2026-12-20,Located group formation and 2025 art-question-generation robot candidates
+11_Existing_Surveys,,,,,,,,,Reference metadata of all cited reviews not yet exhaustively normalized
+11_Existing_Surveys,,,,,,,,,No citation index bulk export
+11_Existing_Surveys,,,,,,,,,Forward citation coverage incomplete
+11_Existing_Surveys,,,,,,,,,Extraction of its full reference list remains pending
+11_Existing_Surveys,,,,,,,,,Full citation network not available
+11_Existing_Surveys,,,,,,,,,Some cited works are conservation-only and classed adjacent
+11_Existing_Surveys,,,,,,,,,Forward route search-engine based
+11_Existing_Surveys,,,,,,,,,Full reference chase not exhaustive
+01,CSB01,,,,,,,Publisher article references and cited-by discovery via web search / 2026-12-20,Related works surfaced; not full reference-list enumeration; citation counts unavailable
+01,CSB02,,,,,,,Publisher references and institutional repository search / 2026-12-20,Not a complete backward-citation export
+01,CSB03,,,,,,,Journal record and exact-title related search / 2026-12-20,Forward citations not exhaustively enumerated
+01,CSB04,,,,,,,Publisher page references and title/author follow-up / 2026-12-20,No citation database export available
+01,CSB05,,,,,,,Publisher title search and computational-art-history search / 2026-12-20,"Citation counts unavailable; relation is topical, not asserted direct citation"
+01,CSB06,,,,,,,Getty official data and standards pages / 2026-12-20,Official cross-links checked; not a scholarly forward citation search
+01,CSB07,,,,,,,Project/institutional search / 2026-12-20,"Project relation, not a formal citation edge"
+01,CSB08,,,,,,,UNESCO official announcement / 2026-12-20,Underlying report not yet retrieved; no claims beyond announcement
+06,Existing Role06 candidate: Context-Aware Chatbot Using MLLMs for Cultural Heritage,,,,,,,2026-12-20,Generated citation paths to IUI/field-deployment papers; candidate additions screened against parent title list
+06,Existing Role06 candidate: ArtRAG,,,,,,,2026-12-20,ArtRAG appears in parent; excluded as duplicate; sought grounded-RAG deployments
+06,Existing Role06 candidate: ArtHopQA,,,,,,,2026-12-20,Already present in parent; excluded as duplicate
+06,Existing Role06 candidate: Exploring Artists’ and Art Viewers’ Perspectives for Art Chatbots,,,,,,,2026-12-20,Identified ArtiQ as later artist-in-loop field deployment; distinct title/study
+06,Existing Role06 candidate: LLaVA-Docent,,,,,,,2026-12-20,Identified Ferrato et al. MLLM artwork QA benchmark; distinct publication
+06,Existing Role06 candidate: Crafting a Museum Guide Using ChatGPT4,,,,,,,2026-12-20,Identified later in-situ visitor studies; excluded same/near-duplicate items
+06,Existing Role06 candidate: Accessible art / conversation and visual descriptions topic,,,,,,,2026-12-20,Identified thesis and CMA institutional deployment; classified separately
+06,Existing Role06 candidate: RAG methods for art and museum QA,,,,,,,2026-12-20,Identified AIACE catalogue-grounded RAG project; distinct multi-institution record setting
+08,Art-Bots: Toward Chat-Based Conversational Experiences in Museums,Art-Bots: Toward Chat-Based Conversational Experiences in Museums,backward,ICIDS proceedings references and museum chatbot systems,Dialogue with artwork / museum chatbots,,retain Bio Cosmos project record separately,,Different work/system; evidence remains project-level.
+08,Virtual Museum Tour Agent: Effects of Responsiveness and Awareness,Virtual Museum Tour Agent: Effects of Responsiveness and Awareness,backward,Related work references to museum guides and accessible voice interfaces,Interactive multimodal art guide for blind visitors,,retain as adjacent,,Touch-triggered fixed feedback; conversational scope is limited.
+08,"Role 08 existing list: Artistic Chatbot (Kucia et al., 2025)","Role 08 existing list: Artistic Chatbot (Kucia et al., 2025)",forward/cross-role,Compared system and bibliography against Role 06 candidate register,Polish live voice-to-voice RAG exhibition chatbot,,exclude duplicate,,Already represented in Role 08 and Role 06; grounding details summarized in review only.
+08,Role 06 subagent_B: Accessible Art with Conversational Agents for Visually Impaired People,Role 06 subagent_B: Accessible Art with Conversational Agents for Visually Impaired People,cross-role deduplication,"Compared title, author and repository identifier",Žaloudek 2025 thesis,,exclude duplicate,,Already recorded under Role 06; not copied to this disjoint supplement.
+08,Role 08 existing list: Voice of Art / Barth et al. 2020,Role 08 existing list: Voice of Art / Barth et al. 2020,forward/cross-role,Followed questions about visitor meaning and language,Portuguese-language Pinacoteca deployment,,exclude duplicate,,Existing Role 08 record; use as benchmark for richer visitor-language evidence.
+05,ArtQuest / AQUA,ArtQuest / AQUA,Backward and version check,CVF paper references; IEEE proceedings record; project repository,Followed AQUA (Garcia et al. 2020) and SemArt benchmark provenance,,,2026-12-20,
+05,Context-Infused Visual Grounding for Art,Context-Infused Visual Grounding for Art,Backward and dataset follow-up,Final ECCV workshop paper; UvA repository and supplementary link,Followed DEArt Captions and Ukiyo-eVG dataset references,,,2026-12-20,
+05,DecoupleCLIP,DecoupleCLIP,Backward and resource follow-up,Publisher full text and linked project repository,Followed cited ArtEmis and SemArt dataset antecedents,,,2026-12-20,
+05,Dunhuang mural multimodal search,Dunhuang mural multimodal search,Backward/forward bibliographic check,npj Heritage Science full text and references,Followed cited Chinese/Dunhuang retrieval approaches and tailored dataset description,,,2026-12-20,
+05,VULCA-Bench,VULCA-Bench,Version and artifact follow-up,arXiv manuscript; official project repository README/release notes,Compared paper-era record counts and traditions against current v2.1 release metadata,,,2026-12-20,
+05,FHS-adapter / T2ICLP,FHS-adapter / T2ICLP,Dataset provenance follow-up,npj Heritage Science full text; linked dataset repo,Followed its dataset availability and paper-described GPT-4 prompt construction,,,2026-12-20,
+05,ArtSeek,ArtSeek,Forward/resource follow-up,arXiv full text and linked code repository,Followed WikiFragments and benchmark claims described in preprint,,,2026-12-20,
+07,Algorithmic Ways of Seeing (CHI 2024),Algorithmic Ways of Seeing (CHI 2024),"Follow CHI record, DOI/Crossref and author preprint",,Confirmed direct artwork HCI and canonical DOI,,,,Related search did not establish a visitor field deployment; describe evidence as design/research-through-design.
+07,Sensitive Pictures (CHI 2022; existing Role07 seed),Sensitive Pictures (CHI 2022; existing Role07 seed),Follow its shared Emotion Mapper design work to Cambridge DOI and Nottingham repository,,"Verified separate peer-reviewed article, not same publication",,,,"Treat as conceptually related but distinct; record possible thematic overlap, no duplicate title."
+07,Existing Role07 AR/accessibility literature,Existing Role07 AR/accessibility literature,Search Southeast Asian museum AR case and primary proceedings/journal,,Verified article DOI and venue,,,,Distinct Indonesia setting and Instagram filter interaction; keep visitor sample/generalizability caveat.
+07,Existing Role07 visitor-personalization coverage,Existing Role07 visitor-personalization coverage,Search Korean art museum visitor-preference modeling,,Primary publisher page/PDF located,,,,"Capture as algorithmic profiling, not evidence that recommendations improve visitor experience."
+07,Existing Role07 accessibility coverage (Holloway et al.; tactile/audio papers),Existing Role07 accessibility coverage (Holloway et al.; tactile/audio papers),Search recent co-design and multisensory BPS artwork access,,Dundee record with DOI and full-version link located,,,,Potential update beyond existing corpus; hold until study details read.
+07,Museum physical recommender literature,Museum physical recommender literature,Follow MobileCH workshop reference and UCL repository,,Accepted manuscript located,,,,No deployed artwork recommender trial; retain as framework/adjacent evidence.
+04,Iconclass title translation (04B-001),Iconclass title translation (04B-001),backward,https://aclanthology.org/2020.latechclfl-1.5/,Followed paper references/related search to retrieval line; cited work not tallied as full citation export,,04B-002,,Targeted citation chaining only.
+04,Iconclass label retrieval (04B-002),Iconclass label retrieval (04B-002),forward,https://doi.org/10.1145/3575865,Identified 2023 journal follow-up and verified publisher citation,,04B-003,,Substantive follow-up; retain conference and journal records as separate versions/studies.
+04,Art archive multimodal matching (04B-004),Art archive multimodal matching (04B-004),project/paper trail,https://hpi.de/en/database-group/projects/data-integration-projects/web-science/ai4art/,Primary project page indicates related art-archive NLP/KG publications; no additional paper added without direct metadata check,,,,Discovery lead only; further project bibliography search remains.
+04,Art KG construction (04B-005),Art KG construction (04B-005),forward/topic,https://doi.org/10.1007/978-3-030-62327-2_40,Cross-search located GESAH ontology article and checked Cambridge metadata,,04B-007,,Not a formal citation export from Springer; targeted topic/citation discovery.
+04,Getty provenance search (04B-006),Getty provenance search (04B-006),backward/forward,https://doi.org/10.20935/AcadAI8122,Cross-checked PROV-A and parent Role 04 provenance work; not re-added parent record,,,,PROV-A is already in parent list; avoid duplicating it in supplement.
+02,Housen / Yenawine VTS framework,,VTS official research page → named studies / “Aesthetic Development and Creative and Critical Thinking Skills Study”,,Primary publication identifiers and full text not yet individually verified,,,,Open; do not treat official summary as independent effect evidence
+02,Slow-looking 2025 study,,Publisher abstract references Ekstrand et al. 2018 immersive learning/retention and earlier 2023 virtual-gallery study,,Backward references surfaced via abstract; titles/DOIs not all resolved in this pass,,,,Follow-up pending
+02,Children’s gallery intervention,,Szubielska et al. references; Springer decade review backward references,,"Child age, guided tour/workshop and autonomy threads identified",,,,Partial
+02,BLV access studies,,Graven 2019 → tactile/audio access; ACM Asakawa 2019; Electronics 2021; IJHCS 2025 → cited work,,Cited-by and reference lists not exhaustively traversed,,,,Partial
+02,Pair/social museum studies,,Christidou 2018 joint attention → Reitstätter et al. 2024 shared/solitary practices; Leder 2017 time/space,,Publisher references/citation links used for related trail,,,,Partial
+02,Visitor questions,,I wonder MW18 → ArtMuse AAAI 2023; differentiated elicited questions from AI-generated prompts,,ArtMuse full text already in parent role02 list; no duplicate added,,,,Completed partial
+02,Art labels and memory,,Reitstätter 2022 label use; Brieber 2015 museum context/memory; multimedia learning article trail,,Some cross-references unresolved; full bibliographic audit needed,,,,Partial
+09,,,,,,,,,
+10,Role10 coverage gap: public museum deployments,Role10 coverage gap: public museum deployments,Backward,,1 new candidate,,,2026-12-20,"Age-stratified field observation, behavior coding, reliability."
+10,Role10 gap: evaluation beyond navigation,Role10 gap: evaluation beyond navigation,Backward,,1 new candidate,,,2026-12-20,"Leonardo exhibition, robot vs voice-app experience."
+10,Role10 gap: vision/artwork recognition,Role10 gap: vision/artwork recognition,Backward,,1 candidate,,,2026-12-20,Cyprus contemporary art gallery context.
+10,Role10 gap: situated AR and non-Western artwork,Role10 gap: situated AR and non-Western artwork,Backward,,1 candidate,,,2026-12-20,"Chinese handscroll, 58 participants."
+10,Role10 gap: non-Western museum AR,Role10 gap: non-Western museum AR,Backward,,1 candidate,,,2026-12-20,Kazakhstan; visitor evaluation details pending.
+10,Robotic artwork physical care,Robotic artwork physical care,Backward,,1 boundary comparator,,,2026-12-20,"Conservation evidence, not interpretive AI."
+10,Recent autonomous guide deployment,Recent autonomous guide deployment,Forward/search follow-up,,1 uncertain candidate,,,2026-12-20,34 participants; venue/artwork specificity and peer review pending.
+09,Role09 parent report: The Curator’s Machine / Training the Archive,Role09 parent report: The Curator’s Machine / Training the Archive,Backward citation / official project links,Zenodo working paper,R09B-01,,Full text inspected; 11 curator interviews; overlaps project lineage but adds empirical interview evidence absent from candidate list,2026-12-20,"Targeted, incomplete"
+09,R09B-01: From Keras Import Curating,R09B-01: From Keras Import Curating,Forward/cross-reference search,Taylor & Francis journal article,R09B-02,,"Full text; empirical interviews and think-aloud workshops; independent study with related field, no same-title duplicate",2026-12-20,"Targeted, incomplete"
+09,Role09 parent report: algorithmic curation / Curator’s Machine,Role09 parent report: algorithmic curation / Curator’s Machine,Repository citation search,Oxford Research Archive,R09B-04,,Repository/PDF opened; bibliographic metadata needs verification; hold,2026-12-20,"Targeted, incomplete"
+09,R09B-05: AI and Swedish Heritage Organisations,R09B-05: AI and Swedish Heritage Organisations,References and publisher linked citations,Springer references/related citations,Role 09 governance and staff-workflow leads,,Potentially relevant references retained for next pass; not added without source verification,2026-12-20,"Targeted, incomplete"
+09,R09B-03: AI-Assisted Curation,R09B-03: AI-Assisted Curation,Publisher linked project/exhibition context,Journal/project record,R09B-11,,"Same exhibition underpinning the article; context record only, not separate study",2026-12-20,"Targeted, incomplete"
+09,Smithsonian Revolution Crossroads official project page,Smithsonian Revolution Crossroads official project page,Official related stories,Smithsonian methods story,R09B-08,,"Linked institutional report; same project, not an independent evaluation",2026-12-20,"Targeted, incomplete"
+09,Role09 parent report: Provenance and metadata workflow,Role09 parent report: Provenance and metadata workflow,Search for active staff-facing pilots,AAM institutional report,R09B-06,,Eight staff from seven departments; current practice mapping and governance; not peer reviewed,2026-12-20,"Targeted, incomplete"
+11,,,Backward references cited in publisher article,,,,,,
+11,,,Forward citation search,,,,,,
+11,,,Backward citation/reference trail,,,,,,
+11,,,Backward references and related-review trail,,,,,,
+11,,,Backward/forward conceptual trail,,,,,,
+03,DAFNE,DAFNE,,,,,,,
+03,Digital 3D models for medieval heritage,Digital 3D models for medieval heritage,,,,,,,
+03,ForgAnoNet,ForgAnoNet,,,,,,,
+03,Art authentication with vision transformers,Art authentication with vision transformers,,,,,,,
+03,ArtInsight,ArtInsight,,,,,,,
+03,Open MIC,Open MIC,,,,,,,
+03,Reflecting on How Artworks Are Processed,Reflecting on How Artworks Are Processed,,,,,,,
+03,Botticelli replica defect detection,Botticelli replica defect detection,,,,,,,
+03,,,backward,,,,,,Full chain not exhausted
+03,,,backward and forward,,,,,,Result totals unavailable
+03,,,backward and forward,,,,,,General image style results separated from fine-art evidence
+03,,,backward,,,,,,Needs database citation export
+03,,,forward,,,,,,Full forward citation count not captured
+03,,,backward and forward,,,,,,Full citation chain not exhausted
+03,,,backward and forward,,,,,,Dataset version duplication requires QC
+03,,,backward,,,,,,"WikiArt and MultitaskPainting100K studies,Long-tail citations still to chase"
+02,Agata & Jinno 2021,Agata & Jinno 2021,backward references,,,,,,Reference list/linked papers not exhaustively chased.
+02,Eardley et al. 2018,Eardley et al. 2018,backward references,,,,,,Record used as a lead; final bibliography chase remains.
+02,Christidou 2018,Christidou 2018,forward citations,,,,,,Citation links reviewed selectively; no additional item entered here.
+02,Older adult art-museum visitor study 2026,Older adult art-museum visitor study 2026,backward references,,,,,,Selected older-adult museum studies for future searching; not a complete citation network.
+02,Selberg 2015,Selberg 2015,forward and backward citations,,,,,,Dementia arts engagement lineage; comprehensive citation chasing remains.
+02,Visual-art tactile access studies,Visual-art tactile access studies,backward references,,,,,,Followed references to visitor-centered accessible artwork studies; no unverified citations promoted.
+02,Indigenous exhibition visitor report,Indigenous exhibition visitor report,institutional repository and related reports,,,,,,Report points to local exhibition evaluation; regional follow-up not yet screened.

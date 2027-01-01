@@ -1,0 +1,20 @@
+search_id,database,exact_query,date_local,reported_hits,retrieved_records,linked_paper,status
+cao2023dreamvr-1,web search / source follow-up,museum curators exhibition planning workflow interviews curators design study digital museum CHI,2027-01-01,unknown,unknown,cao2023dreamvr,targeted discovery
+cao2023dreamvr-2,web search / source follow-up,art museum curators practices digital collections interviews study museum curator workflows,2027-01-01,unknown,unknown,cao2023dreamvr,targeted discovery
+chen2025virtu-1,web search / source follow-up,museum curators exhibition planning workflow interviews curators design study digital museum CHI,2027-01-01,unknown,unknown,chen2025virtu,targeted discovery
+chen2025virtu-2,web search / source follow-up,art museum curators practices digital collections interviews study museum curator workflows,2027-01-01,unknown,unknown,chen2025virtu,targeted discovery
+asakawa2019independent-1,web search / source follow-up,Asakawa Guerreiro independent interactive museum experience blind people pdf 2019,2027-01-01,unknown,unknown,asakawa2019independent,targeted discovery
+nasser2025independence-1,web search / source follow-up,accessible art museum interaction blind visitors tactile study research,2027-01-01,unknown,unknown,nasser2025independence,targeted discovery
+khan2025cigar-1,web search / source follow-up,"""Context-Infused Visual Grounding for Art"" authors pdf",2027-01-01,unknown,unknown,khan2025cigar,targeted discovery
+deliege2024poses-1,web search / source follow-up,"""Similar paintings retrieval from individual and multiple poses"" pdf authors",2027-01-01,unknown,unknown,deliege2024poses,targeted discovery
+yilma2023elements-1,web search / source follow-up,"""The Elements of Visual Art Recommendation"" Yilma Leiva pdf",2027-01-01,unknown,unknown,yilma2023elements,targeted discovery
+bartkowiak2026syngallery-1,web search / source follow-up,artwork retrieval benchmark dataset cross modal artpedia retrieval painting dataset paper,2027-01-01,unknown,unknown,bartkowiak2026syngallery,targeted discovery
+lang2018histories-1,web search / source follow-up,"""Reconstructing Histories"" Lang Ommer retrieval failure cases",2027-01-01,unknown,unknown,lang2018histories,targeted discovery
+ahola2024artsampo-1,web search / source follow-up,"""Using generative AI and LLMs to enrich art collection metadata"" DOI",2027-01-01,unknown,unknown,ahola2024artsampo,targeted discovery
+tian2021ukiyoe-1,web search / source follow-up,"""Ukiyo-e Analysis and Creativity with Attribute and Geometry Annotation"" pdf Kitamoto",2027-01-01,unknown,unknown,tian2021ukiyoe,targeted discovery
+wan2024wumkg-1,web search / source follow-up,"""WuMKG: a Chinese painting and calligraphy multimodal knowledge graph"" authors doi Wan",2027-01-01,unknown,unknown,wan2024wumkg,targeted discovery
+estrada2020-1,web search / source follow-up,art museum viewing contextual information empirical study eye tracking labels art appreciation open access,2027-01-01,unknown,unknown,estrada2020,targeted discovery
+saerkjaer2024-1,web search / source follow-up,museum art dialogue visitors discussion study art museum conversation open access dialogue based appreciation,2027-01-01,unknown,unknown,saerkjaer2024,targeted discovery
+yilma2024-1,web search / source follow-up,museum art recommender system user study personalized art museum open access paper,2027-01-01,unknown,unknown,yilma2024,targeted discovery
+kucia2025-1,web search / source follow-up,museum art conversational agent dialogue user study museum guide art paper open access,2027-01-01,unknown,unknown,kucia2025,targeted discovery
+liu2022-1,web search / source follow-up,museum art conversational agent dialogue user study museum guide art paper open access,2027-01-01,unknown,unknown,liu2022,targeted discovery

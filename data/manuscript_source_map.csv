@@ -1,17 +1,23 @@
 key,title,doi,sections,candidate_groups,match_basis
+abele2025archive,{ArchiveGPT: A human-centered evaluation of using a vision language model for image cataloguing},10.48550/arxiv.2507.07551,09;11;12,Cfc418a80363538,normalized title; identity provisional
 ahmetovic2021,Touch Screen Exploration of Visual Artwork for Blind People,10.1145/3442381.3449871,02,,
+ahola2024artsampo,"{Using generative AI and LLMs to enrich art collection metadata for searching, browsing, and studying art history in Digital Humanities}",,09,Ca5efadc191a161,normalized title; identity provisional
 ahola2025artsampo,{ArtSampo -- Finnish Art on the Semantic Web},10.1007/978-3-031-78952-6_18,04,C8c6747dca31ea8,inherited DOI
 amar2026,{A-MAR: Agent-based Multimodal Art Retrieval for Fine-Grained Artwork Understanding},10.48550/arxiv.2604.19689,06,C044a66f81e0acc,normalized title; identity provisional
+asakawa2019independent,{An Independent and Interactive Museum Experience for Blind People},10.1145/3315002.3317557,10;12,Cc3c3dc4773aba1,inherited DOI
+avni2025access,{Enhancing museum accessibility for blind and low vision visitors through interactive multimodal tangible interfaces},10.1016/j.ijhcs.2025.103469,10,C0f1e8cc527f076,inherited DOI
 bai2021,{Explain Me the Painting: Multi-Topic Knowledgeable Art Description Generation},10.1109/iccv48922.2021.00537,04;05,C32bf0194536b38,inherited DOI
-banterle2017vase,{VASESKETCH: Automatic 3D Representation of Pottery from Paper Catalog Drawings},10.1109/icdar.2017.117,03,,
-barth2020,"{Intentions, Meanings, and Whys: Designing Content for Voice-based Conversational Museum Guides}",10.1145/3405755.3406128,02,Ccb5fa531bf2c4f,inherited DOI
+banterle2017vase,{VASESKETCH: Automatic 3D Representation of Pottery from Paper Catalog Drawings},10.1109/icdar.2017.117,03;10,,
+barth2020,"{Intentions, Meanings, and Whys: Designing Content for Voice-based Conversational Museum Guides}",10.1145/3405755.3406128,02;08;11;12,Ccb5fa531bf2c4f,inherited DOI
 brieber2015context,The Experience of Art in Museums: An Attempt to Dissociate the Role of Physical Context and Genuineness,10.1177/0276237415570000,02,,
 brieber2015white,In the White Cube: Museum Context Enhances the Valuation and Memory of Art,10.1016/j.actpsy.2014.11.004,02,C62a20a86498389,inherited DOI
+cao2023dreamvr,{DreamVR: Curating an Interactive Exhibition in Social VR Through an Autobiographical Design Study},10.1145/3544548.3581362,09,,
 castellano2022artgraph,{Leveraging Knowledge Graphs and Deep Learning for Automatic Art Analysis},10.1016/j.knosys.2022.108859,04,C0a9171343b6088,inherited DOI
-castellotti2023,{Psychophysiological and behavioral responses to descriptive labels in modern art museums},10.1371/journal.pone.0284149,02,Ca0cf89f6144bf6,inherited DOI
-cavazos2021,{Accessible Visual Artworks for Blind and Visually Impaired People: Comparing a Multimodal Approach with Tactile Graphics},10.3390/electronics10030297,02,C1b13ee88644950,inherited DOI
+castellotti2023,{Psychophysiological and behavioral responses to descriptive labels in modern art museums},10.1371/journal.pone.0284149,02;11;12,Ca0cf89f6144bf6,inherited DOI
+cavazos2021,{Accessible Visual Artworks for Blind and Visually Impaired People: Comparing a Multimodal Approach with Tactile Graphics},10.3390/electronics10030297,02;10;11;12,C1b13ee88644950,inherited DOI
 cetinic2022,{Understanding and Creating Art with AI: Review and Outlook},10.1145/3475799,03;introduction,Cec7c11ccd013db,inherited DOI
 chen2025paintings,Multi-Modal Visual Analytic Approach for Attributing and Authenticating Ancient Chinese Paintings,10.3724/sp.j.1089.2023-00350,03,,
+chen2025virtu,{VirtuNarrator: Crafting museum narratives via spatial layout in creating customized virtual museums},10.1016/j.visinf.2025.100257,09,,
 christen2012,Does Information Really Want to be Free? Indigenous Knowledge Systems and the Question of Openness,,02,,
 deliege2024poses,{Similar Paintings Retrieval from Individual and Multiple Poses},10.1007/978-3-031-91572-7_2,03,,
 dutia2021,{Heritage Connector: A Machine Learning Framework for Building Linked Open Data from Museum Collections},10.1002/ail2.23,04,C76380abf13248e,inherited DOI
@@ -20,53 +26,67 @@ estrada2020,{Viewing Art in Different Contexts},10.3389/fpsyg.2020.00569,02,C5d4
 expart2026,{ExpArt-KG: Artwork Image Description Generation through Iterative Exploration of Knowledge Graphs},10.48550/arxiv.2609.00629,06,C2c311cacbbecef,inherited DOI
 faralli2022linked,{A Large Interlinked Knowledge Graph of the Italian Cultural Heritage},,04,C4cb0727e852994,normalized title; identity provisional
 fiorucci2020,{Machine Learning for Cultural Heritage: A Survey},10.1016/j.patrec.2020.02.017,introduction,Cbd5ca80096a5cc,inherited DOI
-garcia2020aqua,{A Dataset and Baselines for Visual Question Answering on Art},10.1007/978-3-030-66096-3_8,05,Cef07db85e7de91,inherited DOI
-henrickson2026,{Retrieval-augmented generation for natural language art provenance searches in the Getty Provenance Index},10.20935/acadai8122,04;06,C26873fb81cb144,normalized title; identity provisional
+fouhey2016shape,{3D Shape Attributes},10.1109/cvpr.2016.168,10,,
+garcia2020aqua,{A Dataset and Baselines for Visual Question Answering on Art},10.1007/978-3-030-66096-3_8,05;11,Cef07db85e7de91,inherited DOI
+gilmartin2024,{A dataset of synthetic art dialogues with ChatGPT},10.1038/s41597-024-03661-x,08,C11e6c8be563bc2,inherited DOI
+gollapalli2023,{Generating Reflective Questions for Engaging Gallery Visitors in ArtMuse},10.1609/aaai.v37i13.27070,08,C1e7f94e334eb76,inherited DOI
+henrickson2026,{Retrieval-augmented generation for natural language art provenance searches in the Getty Provenance Index},10.20935/acadai8122,04;06;09;11;12,C26873fb81cb144,normalized title; identity provisional
 iiifPresentation3,{IIIF Presentation API 3.0},,01,,
+iio2020guide,{Human-Like Guide Robot that Proactively Explains Exhibits},10.1007/s12369-019-00587-y,10,C8e31fde1f60f7a,inherited DOI
 inamoto2021school,A Case Study of Phantom Genji Scrolls Painter School Identification by Means of Deep Learning Technology,10.1527/tjsai.36-6_f-l12,03,,
 ji2021topography,Discerning the Painter's Hand: Machine Learning on Surface Topography,10.1186/s40494-021-00618-w,03,,
 khan2021ukiyo,{Stylistic Multi-Task Analysis of Ukiyo-e Woodblock Prints},10.5244/c.35.410,03,C0da722cc72e34a,normalized title; identity provisional
-khan2025cigar,{Context-Infused Visual Grounding for Art},10.1007/978-3-031-91572-7_8,03;05,C0c85ee0bfc81bb,inherited DOI
-kisida2016,{Measuring Critical Thinking: Results From an Art Museum Field Trip Experiment},10.1080/19345747.2015.1086915,02,C301716f4456f9e,inherited DOI
-kucia2025,{How to Make Museums More Interactive? Case Study of Artistic Chatbot},10.48550/arxiv.2509.00572,02,C7e052e0dd84dd7,normalized title; identity provisional
+khan2025cigar,{Context-Infused Visual Grounding for Art},10.1007/978-3-031-91572-7_8,03;05;12,C0c85ee0bfc81bb,inherited DOI
+kisida2016,{Measuring Critical Thinking: Results From an Art Museum Field Trip Experiment},10.1080/19345747.2015.1086915,02;11;12,C301716f4456f9e,inherited DOI
+kucia2025,{How to Make Museums More Interactive? Case Study of Artistic Chatbot},10.48550/arxiv.2509.00572,02;08,C7e052e0dd84dd7,normalized title; identity provisional
 lang2018histories,{Reconstructing Histories: Analyzing Exhibition Photographs with Computational Methods},10.3390/arts7040064,01;03,,
 lecoutre2017style,Recognizing Art Style Automatically in Painting with Deep Learning,,03,Cc2e220783970e0,normalized title; identity provisional
 lewis2020rag,Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,,06,,
 li2024review,{A systematic review of digital transformation technologies in museum exhibition},10.1016/j.chb.2024.108407,introduction,C189cc277820384,inherited DOI
-liagkou2022ukiyo,{A Study of Distant Viewing of Ukiyo-e Prints},,04,C0c92a8c9232a45,normalized title; identity provisional
-mariani2025prova,"{PROV-A, a Web-Based Tool for Structuring Provenance as Linked Open Data}",10.17175/2025_012,04,C07d17e48c48eff,normalized title; identity provisional
+liagkou2022ukiyo,{A Study of Distant Viewing of Ukiyo-e Prints},,04;12,C0c92a8c9232a45,normalized title; identity provisional
+liu2025artchat,{Exploring Artists' and Art Viewers' Perspectives for Art Chatbots: Implications for a Design Framework},10.1145/3719160.3736626,08,C4d88e67fc9073d,inherited DOI
+liu2026artiq,{ArtiQ: An Artist-in-the-Loop Chatbot for Question Answering in Art Galleries},10.1145/3829807.3829831,08,Cca4947c18fa4ea,inherited DOI
+mariani2025prova,"{PROV-A, a Web-Based Tool for Structuring Provenance as Linked Open Data}",10.17175/2025_012,04;09;12,C07d17e48c48eff,normalized title; identity provisional
 martins2026gazes,The Way We Look at Art: How Alternating Gazes and Interest Shape Museum Learning,10.1177/02762374261479180,02,,
 mensink2014rijksmuseum,The Rijksmuseum Challenge: Museum-Centered Visual Recognition,10.1145/2578726.2578791,01,,
+moualla2018museum,{Is it useful for a robot to visit a museum? The impact of cumulative learning on a robot population},10.1515/pjbr-2018-0025,10,C15e43d946ed6e1,normalized title; identity provisional
+origlia2016,{Designing Interactive Experiences to Explore Artwork Collections: A Multimedia Dialogue System Supporting Visits in Museum Exhibits},,08,C2d84352f0086b1,normalized title; identity provisional
 ozaki2025crosslingual,Towards Cross-Lingual Explanation of Artwork in Large-scale Vision Language Models,10.18653/v1/2025.findings-naacl.209,05,C9a356e521172e8,suggested DOI; identity provisional
+pitsch2014,{When a robot orients visitors to an exhibit. Referential practices and interactional dynamics in real world HRI},10.1109/roman.2014.6926227,10;11,Cc5281eb65f22cd,suggested DOI; identity provisional
 radford2021clip,Learning Transferable Visual Models From Natural Language Supervision,,03;05,,
-ramos2025,{Context or Retrieval? Evaluating RAG Methods for Art and Museum QA System},,05;06,C0c5ffffac3d6b8,normalized title; identity provisional
+ragSurveyGuide,{Retrieval-Augmented Generation for Large Language Models: A Survey},10.48550/arxiv.2312.10997,introduction,,
+ramos2025,{Context or Retrieval? Evaluating RAG Methods for Art and Museum QA System},,05;06;11,C0c5ffffac3d6b8,normalized title; identity provisional
 ref01,{Using mobile media creation to structure museum interpretation with professional vision},10.1007/s00779-015-0895-3,01;02,Cd48974656b4b54,inherited DOI
-ref02,"{Interpreting Strings, Weaving Threads: Structuring Provenance Data with AI}",10.15499/kds-005-008,01;02;04;06,Caa768b24639b3a,inherited DOI
-ref03,{A Dataset and a Convolutional Model for Iconography Classification in Paintings},10.1145/3458885,01;03,C1afbcec326f3f7,inherited DOI
-ref04,{How to Read Paintings: Semantic Art Understanding with Multi-modal Retrieval},10.1007/978-3-030-11012-3_52,01;03;04;05,C16a07014fb6828,inherited DOI
+ref02,"{Interpreting Strings, Weaving Threads: Structuring Provenance Data with AI}",10.15499/kds-005-008,01;02;04;06;09;11;12,Caa768b24639b3a,inherited DOI
+ref03,{A Dataset and a Convolutional Model for Iconography Classification in Paintings},10.1145/3458885,01;03;11,C1afbcec326f3f7,inherited DOI
+ref04,{How to Read Paintings: Semantic Art Understanding with Multi-modal Retrieval},10.1007/978-3-030-11012-3_52,01;03;04;05;11,C16a07014fb6828,inherited DOI
 ref05,{ArtEmis: Affective Language for Visual Art},10.1109/cvpr46437.2021.01140,01;05,C42b69012f8ad48,inherited DOI
-ref06,{ArtQuest: Countering Hidden Language Biases in ArtVQA},10.1109/wacv57701.2024.00716,01;05,Cf625512604bffa,inherited DOI
-ref07,{ArtRAG: Retrieval-Augmented Generation with Structured Context for Visual Art Understanding},10.1145/3746027.3755673,01;05;06,Cdadbda22c26e20,inherited DOI
-ref08,{ArtHopQA: Diagnosing Hidden-Chain Recovery in Artwork Question Answering},10.18653/2026.aacl-long.182,01;05;06;synthesis,C0b852faa2095a7,inherited DOI
-ref09,{ARTKGC: Leakage-Controlled Multimodal Knowledge Graph Completion for Artwork Explanation},10.18653/2026.findings-emnlp.2299,06,Cdc9afbb0fa1e69,inherited DOI
+ref06,{ArtQuest: Countering Hidden Language Biases in ArtVQA},10.1109/wacv57701.2024.00716,01;05;11;12,Cf625512604bffa,inherited DOI
+ref07,{ArtRAG: Retrieval-Augmented Generation with Structured Context for Visual Art Understanding},10.1145/3746027.3755673,01;05;06;11,Cdadbda22c26e20,inherited DOI
+ref08,{ArtHopQA: Diagnosing Hidden-Chain Recovery in Artwork Question Answering},10.18653/2026.aacl-long.182,01;05;06;11;12;synthesis,C0b852faa2095a7,inherited DOI
+ref09,{ARTKGC: Leakage-Controlled Multimodal Knowledge Graph Completion for Artwork Explanation},10.18653/2026.findings-emnlp.2299,06;11;12,Cdc9afbb0fa1e69,inherited DOI
 reitstaetter2022,Looking to Read: How Visitors Use Exhibit Labels in the Art Museum,10.1080/10645578.2021.2018251,02,C9db19063b5ed7a,inherited DOI
-renoust2019,{Historical and Modern Features for Buddha Statue Classification},10.1145/3347317.3357239,03,C17e5579cc06b38,inherited DOI
+renoust2019,{Historical and Modern Features for Buddha Statue Classification},10.1145/3347317.3357239,03;10,C17e5579cc06b38,inherited DOI
 reshetnikov2025captions,Caption Generation in Cultural Heritage: Crowdsourced Data and Tuning Multimodal Large Language Models,10.18653/v1/2025.lm4uc-1.6,05,C8404b82fbc3cf3,inherited DOI
+rhee2025,{An empirical study of visitors' engagement with a museum robot guide and a mobile audio guide: a case study in South Korea},10.1080/09647775.2025.2562849,10,Cb4515192f346c9,inherited DOI
+rosa2024tour,{Tour guide robot: a 5G-enabled robot museum guide},10.3389/frobt.2023.1323675,10,C10d28dc9664ce7,inherited DOI
 santini2022,{Knowledge Extraction for Art History: the Case of Vasari's The Lives of The Artists (1568)},,04,Cd72613e63dd3a2,normalized title; identity provisional
-sartini2023icon,{ICON: An Ontology for Comprehensive Artistic Interpretations},10.1145/3594724,04,C5c1a5f91bde2ed,inherited DOI
-schaffer2024,{Chatbot in the Museum -- A Field Study of User Experience and Modality Usage},10.35096/othr/pub-7075,02,C5163911ef49f81,normalized title; identity provisional
+sartini2023icon,{ICON: An Ontology for Comprehensive Artistic Interpretations},10.1145/3594724,04;12,C5c1a5f91bde2ed,inherited DOI
+schaffer2024,{Chatbot in the Museum -- A Field Study of User Experience and Modality Usage},10.35096/othr/pub-7075,02;08;11;12,C5163911ef49f81,normalized title; identity provisional
 shi2026,{ArtNAS-Style: Style-Prior-Guided Differentiable Architecture Search for Artwork Recognition},10.3390/electronics15173960,03,,
 sierra2021ner,{Did You Enjoy the Last Supper? An Experimental Study on Cross-Domain NER Models for the Art Domain},,04,Cb545a21c31bcfc,normalized title; identity provisional
 steier2015,"Embodied Interpretation: Gesture, Social Interaction, and Meaning Making in a National Art Museum",10.1016/j.lcsi.2015.05.002,02,C5d9549eb7ab32e,inherited DOI
+tanaka2009gallery,"{Semi-autonomous Remote Gallery Talk Systems based on Spacial Relationships among Visitors, Robot and Exhibit}",10.18974/tvrsj.14.3_295,10,,
 tian2021ukiyoe,{Ukiyo-e Analysis and Creativity with Attribute and Geometry Annotation},,01;03,C3933a11ef54c5b,normalized title; identity provisional
-tue2026,{Chatty art labels: Evaluation of a conversational museum guide},10.1016/j.daach.2026.e00585,02,Cc7b074774782f3,inherited DOI
+tue2026,{Chatty art labels: Evaluation of a conversational museum guide},10.1016/j.daach.2026.e00585,02;08,Cc7b074774782f3,inherited DOI
 ugail2023raphael,Deep transfer learning for visual analysis and attribution of paintings by Raphael,10.1186/s40494-023-01094-0,03,C6fb4b04209e203,inherited DOI
 utomo2026,{Conversational AI in museums: a systematic literature review using the people--process--technology framework},10.11591/ijict.v15i3.pp955-966,introduction,C4331c0f5d28b42,inherited DOI
-villaespesa2021tags,A Critical Comparison Analysis between Human and Machine-Generated Tags for the Metropolitan Museum of Art's Collection,10.1108/jd-04-2020-0060,01,Cd2044a0e6c9cc2,inherited DOI
+villaespesa2021tags,A Critical Comparison Analysis between Human and Machine-Generated Tags for the Metropolitan Museum of Art's Collection,10.1108/jd-04-2020-0060,01;09,Cd2044a0e6c9cc2,inherited DOI
 walker2024,Age-adapted painting descriptions change the viewing behavior of young visitors to the {Rijksmuseum},10.1038/s41598-024-73963-y,02,,
 wan2024wumkg,{WuMKG: a Chinese painting and calligraphy multimodal knowledge graph},10.1186/s40494-024-01268-4,04,,
 wan2025,{An LLM-based QA system for Chinese Painting and Calligraphy with Knowledge Graphs and external documents},10.1038/s40494-025-02219-3,04;06,C45a79f628a2da6,inherited DOI
 wu2022tmcrack,{TMCrack-Net}: A U-Shaped Network with a Feature Pyramid and Transformer for Mural Crack Segmentation,10.3390/app122110940,03,,
+yamazaki2009gauguin,{Revealing Gauguin: Engaging Visitors in Robot Guide's Explanation in an Art Museum},10.1145/1518701.1518919,10,Cd8c86419519ded,normalized title; identity provisional
 yilma2023elements,{The Elements of Visual Art Recommendation: Learning Latent Semantic Representations of Paintings},10.1145/3544548.3581477,03,,
 ypsilantis2021met,The Met Dataset: Instance-level Recognition for Artworks,,01;03,,
-zhang2025curators,{Pick the Right Thing: GenAI-Supported Design and Production Workflows of Curators},10.1145/3769534.3769605,02,C126e7f62699aee,inherited DOI
+zhang2025curators,{Pick the Right Thing: GenAI-Supported Design and Production Workflows of Curators},10.1145/3769534.3769605,02;09;11;12,C126e7f62699aee,inherited DOI

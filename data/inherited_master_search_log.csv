@@ -1,0 +1,8 @@
+search_id,database,exact_query,date_local,reported_hits,retrieved_records,status,notes
+M01,web search,site:aclanthology.org artwork artpedia visual contextual sentences dataset Stefanini,2027-01-01,unknown,unknown,executed,Search tool returned ranked results
+M02,web search,site:aclanthology.org artwork visual question answering Southeast Asian cultural context SEA VQA,2027-01-01,unknown,unknown,executed,Followed ACL record and PDF
+M03,web search,site:aclanthology.org artwork ukiyo e distant viewing Liagkou,2027-01-01,unknown,unknown,executed,Followed ACL bibliography and PDF
+M04,web search,art museum artwork recommendation system user study art museum recommender artwork visitors evaluation paper,2027-01-01,unknown,unknown,executed,Followed publisher and university records
+M05,web search,site:dl.acm.org artwork recommendation museum users art recommender study artwork recommendation,2027-01-01,unknown,unknown,executed,Exploratory discovery
+M06,web search,"""Recommending art online"" ""Hughes-Noehrer"" Carlton Jay authors",2027-01-01,unknown,unknown,executed,Publisher indexed text and university metadata
+M07,web search,"""Using mobile media creation to structure museum interpretation with professional vision"" Civantos Brown abstract",2027-01-01,unknown,unknown,executed,Publisher and author repository indexed excerpts
