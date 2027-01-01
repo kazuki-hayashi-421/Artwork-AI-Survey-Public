@@ -1,0 +1,576 @@
+candidate_group,doi,abstract_status,source,coding,abstract_term_flags
+C0103ffff6ce8ec,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C018d971f2b9959,10.1080/09647775.2026.2764600,request failed,https://api.crossref.org/works/10.1080%2F09647775.2026.2764600,automatic term mentions; not study findings,
+C01cb34495002f0,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C02d0409cebbb10,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C033e764f693fcf,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C03bbe794385846,10.1145/1056808.1056881,not queried: identity unresolved,,automatic term mentions; not study findings,
+C03c9c1d37ad9fc,10.1080/00043079.2024.2296269,request failed,https://api.crossref.org/works/10.1080%2F00043079.2024.2296269,automatic term mentions; not study findings,
+C0415ea3a35a3af,10.1371/journal.pone.0248414,registry abstract available,https://api.crossref.org/works/10.1371%2Fjournal.pone.0248414,automatic term mentions; not study findings,recognition;retrieval;education
+C044a66f81e0acc,10.1145/3805622.3810730,registry has no abstract,https://api.crossref.org/works/10.1145%2F3805622.3810730,automatic term mentions; not study findings,
+C046a6901cf1b58,10.21096/disegno_2023_1inetal,not queried: identity unresolved,,automatic term mentions; not study findings,
+C055632fd91b578,10.1109/tpami.2011.203,registry has no abstract,https://api.crossref.org/works/10.1109%2Ftpami.2011.203,automatic term mentions; not study findings,
+C05cfe23ea0db53,10.1007/978-3-030-95531-1_24,request failed,https://api.crossref.org/works/10.1007%2F978-3-030-95531-1_24,automatic term mentions; not study findings,
+C062ab4081bfd19,10.3390/fi14070212,registry abstract available,https://api.crossref.org/works/10.3390%2Ffi14070212,automatic term mentions; not study findings,retrieval;description_qa
+C06753ee8cb1d0d,10.3390/computers10090105,registry abstract available,https://api.crossref.org/works/10.3390%2Fcomputers10090105,automatic term mentions; not study findings,retrieval;education;cultural_context
+C067be027c5de38,10.1109/icpr.2012.6460526,not queried: identity unresolved,,automatic term mentions; not study findings,
+C074170311d1972,10.1145/3130958,not queried: identity unresolved,,automatic term mentions; not study findings,
+C07d17e48c48eff,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C08f1a9be22e15c,10.1109/access.2023.3280639,registry has no abstract,https://api.crossref.org/works/10.1109%2Faccess.2023.3280639,automatic term mentions; not study findings,
+C0937083c17f8de,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C0a27777f64bfa9,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C0a9171343b6088,10.1016/j.knosys.2022.108859,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.knosys.2022.108859,automatic term mentions; not study findings,
+C0afa7c1839f5fa,10.1007/s00530-026-02494-5,registry abstract available,https://api.crossref.org/works/10.1007%2Fs00530-026-02494-5,automatic term mentions; not study findings,language_models;professional;human_evaluation;cultural_context
+C0b1d6afb8d8898,10.1145/3472306.3478339,not queried: identity unresolved,,automatic term mentions; not study findings,
+C0b65276bc3a3cc,10.3390/app11167420,request failed,https://api.crossref.org/works/10.3390%2Fapp11167420,automatic term mentions; not study findings,
+C0b852faa2095a7,10.18653/2026.aacl-long.182,registry has no abstract,https://api.crossref.org/works/10.18653%2F2026.aacl-long.182,automatic term mentions; not study findings,
+C0c5ffffac3d6b8,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C0c7627c1b1ed9c,10.1007/978-3-031-93753-8_5,registry abstract available,https://api.crossref.org/works/10.1007%2F978-3-031-93753-8_5,automatic term mentions; not study findings,knowledge;accessibility;embodiment
+C0c85ee0bfc81bb,10.1007/978-3-031-91572-7_8,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-3-031-91572-7_8,automatic term mentions; not study findings,
+C0c92a8c9232a45,10.18653/v1/2022.lrec-1.632,not queried: identity unresolved,,automatic term mentions; not study findings,
+C0c97847c9a2b5f,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C0cc298fdaeb51c,10.1016/j.cag.2021.07.010,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.cag.2021.07.010,automatic term mentions; not study findings,
+C0d21fa058f6d0c,10.1145/3343031.3350591,not queried: identity unresolved,,automatic term mentions; not study findings,
+C0da722cc72e34a,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C0dcfc9339124e9,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C0e6cb562ebc75f,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C0e95592f1fb915,10.1007/s00146-024-01995-z,registry abstract available,https://api.crossref.org/works/10.1007%2Fs00146-024-01995-z,automatic term mentions; not study findings,interaction;embodiment;professional
+C0eb42944d5593c,10.5117/9789048567638/ahm.2024.005,registry has no abstract,https://api.crossref.org/works/10.5117%2F9789048567638%2Fahm.2024.005,automatic term mentions; not study findings,
+C0f041ae652f4e6,10.6182/jlis.202112_19(2,not queried: identity unresolved,,automatic term mentions; not study findings,
+C0f1e8cc527f076,10.1016/j.ijhcs.2025.103469,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.ijhcs.2025.103469,automatic term mentions; not study findings,
+C10d105b35e4f66,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C10d28dc9664ce7,10.3389/frobt.2023.1323675,registry abstract available,https://api.crossref.org/works/10.3389%2Ffrobt.2023.1323675,automatic term mentions; not study findings,description_qa;interaction;embodiment
+C11e6c8be563bc2,10.1038/s41597-024-03661-x,registry abstract available,https://api.crossref.org/works/10.1038%2Fs41597-024-03661-x,automatic term mentions; not study findings,language_models;interaction
+C12173b80a1f8c5,10.1093/llc/fqag046,registry abstract available,https://api.crossref.org/works/10.1093%2Fllc%2Ffqag046,automatic term mentions; not study findings,recognition;knowledge;interaction;education;professional;cultural_context
+C12467ac38b4978,10.1177/02762374211011740,registry abstract available,https://api.crossref.org/works/10.1177%2F02762374211011740,automatic term mentions; not study findings,language_models
+C126e7f62699aee,10.1145/3769534.3769605,registry has no abstract,https://api.crossref.org/works/10.1145%2F3769534.3769605,automatic term mentions; not study findings,
+C1304e54c2a64d3,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C14254ea52139b5,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C1443439ba8eb46,10.1109/ismar62088.2024.00042,registry has no abstract,https://api.crossref.org/works/10.1109%2Fismar62088.2024.00042,automatic term mentions; not study findings,
+C158dd42f9490d0,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C1599df01f7f59f,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C15e43d946ed6e1,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C16a07014fb6828,10.1007/978-3-030-11012-3_52,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-3-030-11012-3_52,automatic term mentions; not study findings,
+C173f67a77e8363,10.48550/arxiv.2604.11632,not queried: identity unresolved,,automatic term mentions; not study findings,
+C17598894c41ba7,10.1007/978-981-96-0865-2_1,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-981-96-0865-2_1,automatic term mentions; not study findings,
+C17a74eb5edfacb,10.1145/3173574.3174197,not queried: identity unresolved,,automatic term mentions; not study findings,
+C17e5579cc06b38,10.1145/3347317.3357239,registry has no abstract,https://api.crossref.org/works/10.1145%2F3347317.3357239,automatic term mentions; not study findings,
+C18206cce6f9726,10.3390/heritage7020038,not queried: identity unresolved,,automatic term mentions; not study findings,
+C186e5e9e465b8d,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C187c9fb53b9ab4,10.1038/s40494-025-01949-8,registry has no abstract,https://api.crossref.org/works/10.1038%2Fs40494-025-01949-8,automatic term mentions; not study findings,
+C189cc277820384,10.1016/j.chb.2024.108407,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.chb.2024.108407,automatic term mentions; not study findings,
+C1906b73bc65095,10.3389/fncom.2017.00102,registry has no abstract,https://api.crossref.org/works/10.3389%2Ffncom.2017.00102,automatic term mentions; not study findings,
+C1a07d3df520e8b,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C1afbcec326f3f7,10.1145/3458885,not queried: identity unresolved,,automatic term mentions; not study findings,
+C1b13ee88644950,10.3390/electronics10030297,registry abstract available,https://api.crossref.org/works/10.3390%2Felectronics10030297,automatic term mentions; not study findings,description_qa;interaction;accessibility;human_evaluation
+C1bac953acc4780,10.48550/arxiv.2608.29644,not queried: identity unresolved,,automatic term mentions; not study findings,
+C1d1e7a05d82bcf,10.19008/uaesj.58.105,not queried: identity unresolved,,automatic term mentions; not study findings,
+C1d2bea0e0e2f13,10.1016/j.future.2017.07.007,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.future.2017.07.007,automatic term mentions; not study findings,
+C1dad5c84bab9fe,10.1109/ictc71249.2026.11797074,registry has no abstract,https://api.crossref.org/works/10.1109%2Fictc71249.2026.11797074,automatic term mentions; not study findings,
+C1df37a3784b50c,10.1007/s10796-012-9345-1,registry has no abstract,https://api.crossref.org/works/10.1007%2Fs10796-012-9345-1,automatic term mentions; not study findings,
+C1e48e411205dc5,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C1e7f94e334eb76,10.1609/aaai.v37i13.27070,registry abstract available,https://api.crossref.org/works/10.1609%2Faaai.v37i13.27070,automatic term mentions; not study findings,description_qa;interaction;education
+C1f38273bd92357,10.1007/978-3-030-30796-7_3,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-3-030-30796-7_3,automatic term mentions; not study findings,
+C204d8b6142a811,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C20973d3f42f9bb,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C21b8ebf4a13966,10.25416/edgehill.31026493,not queried: identity unresolved,,automatic term mentions; not study findings,
+C21fc00920db1be,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C222a9b7e9d4212,10.5334/dsj-2020-043,not queried: identity unresolved,,automatic term mentions; not study findings,
+C22b14d1c122ee2,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C22d5af4355e11a,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C23eb8d04e7fe12,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C249b6a51e587f7,10.1145/3290605.3300250,not queried: identity unresolved,,automatic term mentions; not study findings,
+C249cacb1eb6925,10.1086/710062,not queried: identity unresolved,,automatic term mentions; not study findings,
+C24a6517620591f,10.1017/alj.2025.6,registry abstract available,https://api.crossref.org/works/10.1017%2Falj.2025.6,automatic term mentions; not study findings,knowledge;professional;cultural_context
+C2638bd763f966b,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C26873fb81cb144,10.48550/arxiv.2508.19093,not queried: identity unresolved,,automatic term mentions; not study findings,
+C26a02818abe55d,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C27bf9680e2a4c6,10.3390/computers14050191,registry abstract available,https://api.crossref.org/works/10.3390%2Fcomputers14050191,automatic term mentions; not study findings,interaction;education;embodiment
+C2829ce43e06c74,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C2862756f99047c,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C296d38dd08bf92,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C29e6cc34fcab00,10.1108/jd-09-2022-0207,registry abstract available,https://api.crossref.org/works/10.1108%2Fjd-09-2022-0207,automatic term mentions; not study findings,recognition;knowledge;cultural_context
+C2a105620d954fd,10.1609/aaai.v32i1.11313,registry abstract available,https://api.crossref.org/works/10.1609%2Faaai.v32i1.11313,automatic term mentions; not study findings,recognition;education
+C2a5d430ff5c94e,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C2bf3cc05a06155,10.1016/j.inffus.2023.101811,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.inffus.2023.101811,automatic term mentions; not study findings,
+C2c0c96981dccba,10.24963/ijcai.2024/848,registry abstract available,https://api.crossref.org/works/10.24963%2Fijcai.2024%2F848,automatic term mentions; not study findings,retrieval;description_qa;knowledge;language_models;education
+C2c311cacbbecef,10.48550/arxiv.2609.00629,not queried: identity unresolved,,automatic term mentions; not study findings,
+C2c553d5edd5729,10.1080/09647775.2024.2312579,registry has no abstract,https://api.crossref.org/works/10.1080%2F09647775.2024.2312579,automatic term mentions; not study findings,
+C2cc45a2fcf3621,10.2312/dh.20253169,not queried: identity unresolved,,automatic term mentions; not study findings,
+C2cfa40deeafce9,10.18653/v1/2025.emnlp-main.245,registry has no abstract,https://api.crossref.org/works/10.18653%2Fv1%2F2025.emnlp-main.245,automatic term mentions; not study findings,
+C2d145801e723ad,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C2d3198c4692f73,unverified,not queried: identity unresolved,,automatic term mentions; not study findings,
+C2d84352f0086b1,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C2f2aee1bd05210,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C2f9eaef77b99f7,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C301716f4456f9e,10.1080/19345747.2015.1086915,registry has no abstract,https://api.crossref.org/works/10.1080%2F19345747.2015.1086915,automatic term mentions; not study findings,
+C30511b250ea216,10.48550/arxiv.1505.00855,not queried: identity unresolved,,automatic term mentions; not study findings,
+C306c254332ebf7,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C310a8046f513e3,10.48550/arxiv.2507.12273,not queried: identity unresolved,,automatic term mentions; not study findings,
+C3130ef2b38fa2b,10.1515/9783839467107-024,not queried: identity unresolved,,automatic term mentions; not study findings,
+C318f11ed0805e5,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C3257420676e458,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C32bf0194536b38,10.1109/iccv48922.2021.00537,registry has no abstract,https://api.crossref.org/works/10.1109%2Ficcv48922.2021.00537,automatic term mentions; not study findings,
+C334acc116aeb4d,10.1080/09647775.2021.1873827,registry has no abstract,https://api.crossref.org/works/10.1080%2F09647775.2021.1873827,automatic term mentions; not study findings,
+C337871f5e6cc51,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C34b7a4f99e4c6d,10.1007/s00146-023-01689-y,registry abstract available,https://api.crossref.org/works/10.1007%2Fs00146-023-01689-y,automatic term mentions; not study findings,education;human_evaluation;cultural_context
+C350f2c01bac80f,10.5244/c.28.122,registry has no abstract,https://api.crossref.org/works/10.5244%2Fc.28.122,automatic term mentions; not study findings,
+C355e065562d088,10.1080/08839510802715159,registry has no abstract,https://api.crossref.org/works/10.1080%2F08839510802715159,automatic term mentions; not study findings,
+C356aa988154a9a,10.1111/cura.12649,not queried: identity unresolved,,automatic term mentions; not study findings,
+C359402ed9088fe,10.1109/tetci.2024.3359038,registry has no abstract,https://api.crossref.org/works/10.1109%2Ftetci.2024.3359038,automatic term mentions; not study findings,
+C35b85ff98feccc,10.47476/jat.v6i2.2023.277,not queried: identity unresolved,,automatic term mentions; not study findings,
+C3613a8da05d49e,10.1016/j.caeai.2024.100297,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.caeai.2024.100297,automatic term mentions; not study findings,
+C36db16555891a5,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C37719307ee3e60,10.1016/j.robot.2023.104561,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.robot.2023.104561,automatic term mentions; not study findings,
+C37e55c34557316,10.1186/s40494-024-01253-x,registry abstract available,https://api.crossref.org/works/10.1186%2Fs40494-024-01253-x,automatic term mentions; not study findings,language_models;interaction;cultural_context
+C384f6353198839,10.1007/s11257-019-09224-9,registry has no abstract,https://api.crossref.org/works/10.1007%2Fs11257-019-09224-9,automatic term mentions; not study findings,
+C3933a11ef54c5b,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C394cf6dd13ce4f,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C39901b6578c74b,10.1108/lhtn-03-2026-0043,registry abstract available,https://api.crossref.org/works/10.1108%2Flhtn-03-2026-0043,automatic term mentions; not study findings,language_models;professional;cultural_context
+C39ab2b3081e6e7,10.1109/cvprw67362.2025.00203,request failed,https://api.crossref.org/works/10.1109%2Fcvprw67362.2025.00203,automatic term mentions; not study findings,
+C3a640d494b67c5,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C3a89ed1ef4ba5e,10.1016/j.ijhcs.2024.103403,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.ijhcs.2024.103403,automatic term mentions; not study findings,
+C3b0eb662217c72,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C3bcc669cd2762e,10.3389/frobt.2026.1765950,request failed,https://api.crossref.org/works/10.3389%2Ffrobt.2026.1765950,automatic term mentions; not study findings,
+C3c763daeff245c,10.1007/s10462-024-11051-3,registry abstract available,https://api.crossref.org/works/10.1007%2Fs10462-024-11051-3,automatic term mentions; not study findings,recognition
+C3d2e619a9e246e,10.31664/zu.2024.114.07,request failed,https://api.crossref.org/works/10.31664%2Fzu.2024.114.07,automatic term mentions; not study findings,
+C3d677145515588,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C3e60e8866bc42d,10.3102/0013189x13512675,not queried: identity unresolved,,automatic term mentions; not study findings,
+C3e6c6fcbb87764,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C3f02094ce00cad,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C3f4ee7fa9f11a6,10.20396/modos.v6i2.8667715,not queried: identity unresolved,,automatic term mentions; not study findings,
+C3fa652ec134fea,10.1017/s0890060421000317,registry abstract available,https://api.crossref.org/works/10.1017%2Fs0890060421000317,automatic term mentions; not study findings,
+C4092a08e7795ab,10.1016/j.dib.2025.111811,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.dib.2025.111811,automatic term mentions; not study findings,
+C419b33eb2966cc,10.3758/s13428-022-01857-w,registry has no abstract,https://api.crossref.org/works/10.3758%2Fs13428-022-01857-w,automatic term mentions; not study findings,
+C41a67485528bed,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C41df1490c0f2da,10.3390/electronics13214207,registry abstract available,https://api.crossref.org/works/10.3390%2Felectronics13214207,automatic term mentions; not study findings,description_qa
+C420d7caf69c130,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C42b69012f8ad48,10.1109/cvpr46437.2021.01140,registry has no abstract,https://api.crossref.org/works/10.1109%2Fcvpr46437.2021.01140,automatic term mentions; not study findings,
+C432cb41b9bb2c0,10.1080/09647775.2025.2467703,registry has no abstract,https://api.crossref.org/works/10.1080%2F09647775.2025.2467703,automatic term mentions; not study findings,
+C4331c0f5d28b42,10.11591/ijict.v15i3.pp955-966,registry abstract available,https://api.crossref.org/works/10.11591%2Fijict.v15i3.pp955-966,automatic term mentions; not study findings,interaction
+C438f78a8c36b01,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C4431857e2406f7,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C4476d59d0179c4,10.1145/3590773,registry abstract available,https://api.crossref.org/works/10.1145%2F3590773,automatic term mentions; not study findings,retrieval;description_qa;cultural_context
+C44fb20e2e03c92,10.5281/zenodo.5710412,not queried: identity unresolved,,automatic term mentions; not study findings,
+C45a79f628a2da6,10.1038/s40494-025-02219-3,registry has no abstract,https://api.crossref.org/works/10.1038%2Fs40494-025-02219-3,automatic term mentions; not study findings,
+C45d85293e1cf43,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C45ea01b8847a96,10.1016/j.ifacol.2024.07.171,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.ifacol.2024.07.171,automatic term mentions; not study findings,
+C466f470dc5865e,10.1016/j.neucom.2022.01.068,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.neucom.2022.01.068,automatic term mentions; not study findings,
+C468b57565619f8,10.1109/msp.2008.923513,not queried: identity unresolved,,automatic term mentions; not study findings,
+C48f97f549bf229,10.1016/j.compedu.2013.09.022,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.compedu.2013.09.022,automatic term mentions; not study findings,
+C4950f84a8f6743,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C4b95c555f9a4a5,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C4c1ef09ead69dc,10.1007/978-3-642-33197-8_25,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-3-642-33197-8_25,automatic term mentions; not study findings,
+C4cb0727e852994,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C4d88e67fc9073d,10.1145/3719160.3736626,registry has no abstract,https://api.crossref.org/works/10.1145%2F3719160.3736626,automatic term mentions; not study findings,
+C4d99bd6de585e7,10.1007/978-3-032-11317-7_43,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-3-032-11317-7_43,automatic term mentions; not study findings,
+C4dc130a8b3c2db,10.5281/zenodo.8124651,not queried: identity unresolved,,automatic term mentions; not study findings,
+C4dddd6a58d5dd1,10.1109/icip.2003.1246965,not queried: identity unresolved,,automatic term mentions; not study findings,
+C4eab1ec0c6f78c,10.3969/j.issn.0253-9608.2024.04.003,not queried: identity unresolved,,automatic term mentions; not study findings,
+C4ebac14c984247,10.1145/3706598.3713533,registry has no abstract,https://api.crossref.org/works/10.1145%2F3706598.3713533,automatic term mentions; not study findings,
+C4edd9cfad75013,10.69500/m.115,registry abstract available,https://api.crossref.org/works/10.69500%2Fm.115,automatic term mentions; not study findings,retrieval;description_qa;professional
+C4f1b2b2b3ecd66,10.3390/technologies10010002,registry abstract available,https://api.crossref.org/works/10.3390%2Ftechnologies10010002,automatic term mentions; not study findings,recognition;education
+C4f9b65e0da5692,10.1038/s40494-026-02902-z,registry has no abstract,https://api.crossref.org/works/10.1038%2Fs40494-026-02902-z,automatic term mentions; not study findings,
+C5163911ef49f81,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C51dae84b4bf10a,10.1007/s00779-024-01816-6,registry abstract available,https://api.crossref.org/works/10.1007%2Fs00779-024-01816-6,automatic term mentions; not study findings,embodiment;cultural_context
+C52d87edee9b01a,10.1145/3664647.3681656,registry has no abstract,https://api.crossref.org/works/10.1145%2F3664647.3681656,automatic term mentions; not study findings,
+C531dbe81544d6a,10.1371/journal.pone.0266856,registry abstract available,https://api.crossref.org/works/10.1371%2Fjournal.pone.0266856,automatic term mentions; not study findings,interaction
+C535bfd7f20afc9,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C53c90e45a0c785,10.16910/jemr.13.2.6,registry abstract available,https://api.crossref.org/works/10.16910%2Fjemr.13.2.6,automatic term mentions; not study findings,human_evaluation
+C53d36f0a220bd8,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C5530914cfd1bbe,10.5220/0002158903460349,registry has no abstract,https://api.crossref.org/works/10.5220%2F0002158903460349,automatic term mentions; not study findings,
+C55cc3c6b6ab5da,10.48550/arxiv.1907.04589,not queried: identity unresolved,,automatic term mentions; not study findings,
+C55d0cae5948143,10.1155/2022/9188356,registry abstract available,https://api.crossref.org/works/10.1155%2F2022%2F9188356,automatic term mentions; not study findings,recognition;embodiment;cultural_context
+C56a003a42738a5,10.1177/0276237418790917,registry abstract available,https://api.crossref.org/works/10.1177%2F0276237418790917,automatic term mentions; not study findings,education;professional
+C56e4d682964d20,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C5713d0ef498b1a,10.1111/cgf.12668,registry abstract available,https://api.crossref.org/works/10.1111%2Fcgf.12668,automatic term mentions; not study findings,recognition;cultural_context
+C57c826e40d6577,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C57d8bd4cf5e5f5,10.14434/sdh.v8i2.38016,not queried: identity unresolved,,automatic term mentions; not study findings,
+C57ea4011b0da52,10.6182/jlis.202112_19(2).145,not queried: identity unresolved,,automatic term mentions; not study findings,
+C58950741b0e35c,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C58a52f424bd5c6,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C5910b149fdb832,10.55121/card.v5i2.680,registry abstract available,https://api.crossref.org/works/10.55121%2Fcard.v5i2.680,automatic term mentions; not study findings,human_evaluation;cultural_context
+C5920093b7c87bd,10.53269/9780865593152/06,registry abstract available,https://api.crossref.org/works/10.53269%2F9780865593152%2F06,automatic term mentions; not study findings,knowledge
+C5936e3feb5d9ac,10.1088/1757-899x/949/1/012074,registry abstract available,https://api.crossref.org/works/10.1088%2F1757-899x%2F949%2F1%2F012074,automatic term mentions; not study findings,description_qa;interaction;education;embodiment;cultural_context
+C597ecccb3c979f,10.1080/01973762.2021.1928864,registry has no abstract,https://api.crossref.org/works/10.1080%2F01973762.2021.1928864,automatic term mentions; not study findings,
+C5a09e7dac92dec,10.1145/3631700.3664874,registry has no abstract,https://api.crossref.org/works/10.1145%2F3631700.3664874,automatic term mentions; not study findings,
+C5b130fd62f5e19,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C5b407437d54e0c,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C5b541da0034d36,10.1080/01973762.2024.2362466,request failed,https://api.crossref.org/works/10.1080%2F01973762.2024.2362466,automatic term mentions; not study findings,
+C5b74d056f1fab3,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C5b944d3d9817d5,10.1007/978-3-319-91584-5_13,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-3-319-91584-5_13,automatic term mentions; not study findings,
+C5bb1e446ebacaf,10.3390/arts13050138,registry abstract available,https://api.crossref.org/works/10.3390%2Farts13050138,automatic term mentions; not study findings,retrieval
+C5c1a5f91bde2ed,10.1145/3594724,registry abstract available,https://api.crossref.org/works/10.1145%2F3594724,automatic term mentions; not study findings,recognition;description_qa;knowledge;cultural_context
+C5c2a864377492a,10.1145/1670671.1670672,not queried: identity unresolved,,automatic term mentions; not study findings,
+C5c92634e3e7b73,10.34632/jsta.2025.17743,not queried: identity unresolved,,automatic term mentions; not study findings,
+C5c9d685985b8bc,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C5cb25e83725ffe,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C5cf009007ca4f4,10.48550/arxiv.2504.19881,not queried: identity unresolved,,automatic term mentions; not study findings,
+C5d4549941eb0d4,10.3389/fpsyg.2020.00569,registry has no abstract,https://api.crossref.org/works/10.3389%2Ffpsyg.2020.00569,automatic term mentions; not study findings,
+C5d85829345cf76,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C5d9549eb7ab32e,10.1016/j.lcsi.2015.05.002,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.lcsi.2015.05.002,automatic term mentions; not study findings,
+C5da35335bb07b9,10.1017/aap.2018.32,registry abstract available,https://api.crossref.org/works/10.1017%2Faap.2018.32,automatic term mentions; not study findings,interaction;embodiment;human_evaluation;cultural_context
+C5da7de0e86d29f,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C5e155361708b44,10.1108/jd-02-2024-0031,registry abstract available,https://api.crossref.org/works/10.1108%2Fjd-02-2024-0031,automatic term mentions; not study findings,human_evaluation
+C5e3be373cffed9,10.1007/s13735-019-00189-4,registry abstract available,https://api.crossref.org/works/10.1007%2Fs13735-019-00189-4,automatic term mentions; not study findings,recognition;retrieval;knowledge;education
+C5e5992fe866402,10.1145/3196709.3196786,request failed,https://api.crossref.org/works/10.1145%2F3196709.3196786,automatic term mentions; not study findings,
+C5eb942e13b1aee,10.1145/503376.503454,not queried: identity unresolved,,automatic term mentions; not study findings,
+C60086b3d13b608,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C60809e49130bae,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C6095f9cd963afb,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C60a2ec0f396c7f,10.1007/978-3-031-28993-4_16,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-3-031-28993-4_16,automatic term mentions; not study findings,
+C61f89ce1d23f84,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C622bb0e79e4143,10.1108/jsm-05-2023-0183,registry abstract available,https://api.crossref.org/works/10.1108%2Fjsm-05-2023-0183,automatic term mentions; not study findings,interaction;embodiment
+C62a20a86498389,10.1016/j.actpsy.2014.11.004,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.actpsy.2014.11.004,automatic term mentions; not study findings,
+C62cc76728dc154,10.69500/m.129,not queried: identity unresolved,,automatic term mentions; not study findings,
+C63e22b56dc5ba9,10.1016/j.engappai.2025.111794,request failed,https://api.crossref.org/works/10.1016%2Fj.engappai.2025.111794,automatic term mentions; not study findings,
+C64067773e69710,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C64430854edd49f,10.1109/icip.2004.1421738,not queried: identity unresolved,,automatic term mentions; not study findings,
+C6485f556fa7396,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C64bc04366e2509,10.1016/j.engappai.2022.105734,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.engappai.2022.105734,automatic term mentions; not study findings,
+C64c14672dce0b1,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C64de636cba6240,10.6686/museq.202601_40(1).0002,not queried: identity unresolved,,automatic term mentions; not study findings,
+C65abaa36909c29,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C6622e66f8cde18,10.1145/1978942.1979075,registry has no abstract,https://api.crossref.org/works/10.1145%2F1978942.1979075,automatic term mentions; not study findings,
+C6624d24441f783,10.1016/j.evalprogplan.2024.102405,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.evalprogplan.2024.102405,automatic term mentions; not study findings,
+C66460a2da7afa2,10.3390/jimaging7080123,registry abstract available,https://api.crossref.org/works/10.3390%2Fjimaging7080123,automatic term mentions; not study findings,recognition;description_qa;knowledge;language_models;education
+C6697b482ee64c8,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C66b2e6aa0f4a80,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C6755068c38adc3,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C67f3555f03f42a,10.37599/ceviri.1791606,registry abstract available,https://api.crossref.org/works/10.37599%2Fceviri.1791606,automatic term mentions; not study findings,description_qa;language_models;interaction;accessibility;cultural_context
+C68084a4812ace1,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C688ef7ffa4a92c,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C690ce5ba31bc4d,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C691e0834402838,10.1007/978-3-031-71710-9_18,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-3-031-71710-9_18,automatic term mentions; not study findings,
+C693bfbb8a6b1b5,10.1111/cura.12181,registry abstract available,https://api.crossref.org/works/10.1111%2Fcura.12181,automatic term mentions; not study findings,retrieval;human_evaluation
+C694fc077a587ab,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C6979b91e54d32f,10.3390/su12176958,registry abstract available,https://api.crossref.org/works/10.3390%2Fsu12176958,automatic term mentions; not study findings,interaction;accessibility;cultural_context
+C69d7c31c1688a8,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C6ab38f66f14363,10.48550/arxiv.2610.31193,not queried: identity unresolved,,automatic term mentions; not study findings,
+C6b04deb00fe5d3,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C6b2e6ac6d76b1a,10.1111/cura.12041,registry abstract available,https://api.crossref.org/works/10.1111%2Fcura.12041,automatic term mentions; not study findings,interaction
+C6b316dc4102be5,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C6b6e3011e1971a,10.11588/dah.2020.5.75953,not queried: identity unresolved,,automatic term mentions; not study findings,
+C6c15b029824977,10.1145/3706599.3720181,registry has no abstract,https://api.crossref.org/works/10.1145%2F3706599.3720181,automatic term mentions; not study findings,
+C6c2899e5dec8dd,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C6c394b083018fa,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C6c4812b52bde7d,10.1109/mcg.2025.3529981,registry has no abstract,https://api.crossref.org/works/10.1109%2Fmcg.2025.3529981,automatic term mentions; not study findings,
+C6c854f8b36972b,10.1007/978-3-319-16178-5_5,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-3-319-16178-5_5,automatic term mentions; not study findings,
+C6c8d76afb79739,10.1155/2022/4520913,registry abstract available,https://api.crossref.org/works/10.1155%2F2022%2F4520913,automatic term mentions; not study findings,recognition;education;cultural_context
+C6d319d0593db34,10.1007/s10984-016-9222-9,registry has no abstract,https://api.crossref.org/works/10.1007%2Fs10984-016-9222-9,automatic term mentions; not study findings,
+C6d54a4eeae9f15,10.1037/aca0000049,registry has no abstract,https://api.crossref.org/works/10.1037%2Faca0000049,automatic term mentions; not study findings,
+C6da41273452af5,10.17036/researchdata.aston.ac.uk.00000380,not queried: identity unresolved,,automatic term mentions; not study findings,
+C6f406b70948a40,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C6f6de0389cbf7a,10.1186/s40494-024-01471-3,registry abstract available,https://api.crossref.org/works/10.1186%2Fs40494-024-01471-3,automatic term mentions; not study findings,retrieval;knowledge;education;cultural_context
+C6fb4b04209e203,10.1186/s40494-023-01094-0,registry abstract available,https://api.crossref.org/works/10.1186%2Fs40494-023-01094-0,automatic term mentions; not study findings,recognition;knowledge;education
+C70863bfc667ea7,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C70bb59731595b7,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C70c9cafc2547b6,10.1145/3485844,registry abstract available,https://api.crossref.org/works/10.1145%2F3485844,automatic term mentions; not study findings,recognition;knowledge;education;professional
+C70ffb88b4a7088,10.1186/s40494-024-01370-7,registry abstract available,https://api.crossref.org/works/10.1186%2Fs40494-024-01370-7,automatic term mentions; not study findings,description_qa;human_evaluation;cultural_context
+C714e26dddfd590,10.70891/jair.2024.110005,registry abstract available,https://api.crossref.org/works/10.70891%2Fjair.2024.110005,automatic term mentions; not study findings,
+C7153fdc7b79cf2,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C71566564bbab88,10.3390/computers14110492,registry abstract available,https://api.crossref.org/works/10.3390%2Fcomputers14110492,automatic term mentions; not study findings,recognition;interaction;education;accessibility;embodiment;cultural_context
+C715d28cfe781aa,10.1093/llc/fqaf104,registry abstract available,https://api.crossref.org/works/10.1093%2Fllc%2Ffqaf104,automatic term mentions; not study findings,knowledge;professional
+C7240608c234624,10.1145/587078.587100,not queried: identity unresolved,,automatic term mentions; not study findings,
+C72b128d62bab68,10.1080/10598650.2026.2714333,registry has no abstract,https://api.crossref.org/works/10.1080%2F10598650.2026.2714333,automatic term mentions; not study findings,
+C72f572fd855ad3,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C72fd08fbca33f4,10.5391/jkiis.2025.35.5.440,registry has no abstract,https://api.crossref.org/works/10.5391%2Fjkiis.2025.35.5.440,automatic term mentions; not study findings,
+C731b7649022bfa,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C7378a7a18a447c,10.1145/3849813,registry abstract available,https://api.crossref.org/works/10.1145%2F3849813,automatic term mentions; not study findings,recognition;interaction;education;embodiment;professional;cultural_context
+C73ae808ff6d5a6,10.3390/systems14080954,registry abstract available,https://api.crossref.org/works/10.3390%2Fsystems14080954,automatic term mentions; not study findings,language_models;interaction;cultural_context
+C74161303081fca,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C7457770a5f3dc6,10.1016/j.patrec.2020.09.015,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.patrec.2020.09.015,automatic term mentions; not study findings,
+C75d3779781a7d3,10.1080/10447318.2015.1033912,registry has no abstract,https://api.crossref.org/works/10.1080%2F10447318.2015.1033912,automatic term mentions; not study findings,
+C75e2b3b0ee77a4,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C76380abf13248e,10.1002/ail2.23,registry abstract available,https://api.crossref.org/works/10.1002%2Fail2.23,automatic term mentions; not study findings,retrieval;description_qa;knowledge;education;professional
+C777651c679d684,10.2312/egve.20191276,not queried: identity unresolved,,automatic term mentions; not study findings,
+C77ca8b12e5ccbd,10.1145/3575865,registry abstract available,https://api.crossref.org/works/10.1145%2F3575865,automatic term mentions; not study findings,retrieval;education
+C7847fd49bce2ce,10.9708/jksci.2024.29.10.185,not queried: identity unresolved,,automatic term mentions; not study findings,
+C78961c40094667,10.18653/v1/2024.acl-short.65,registry has no abstract,https://api.crossref.org/works/10.18653%2Fv1%2F2024.acl-short.65,automatic term mentions; not study findings,
+C789ddc7231ab94,10.1109/icip.2002.1039992,not queried: identity unresolved,,automatic term mentions; not study findings,
+C78b6e0c2fa3ec0,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C79456dd5351fc1,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C79531d1d47f0ab,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C796d5d8cdbb138,10.1016/j.lcsi.2018.03.008,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.lcsi.2018.03.008,automatic term mentions; not study findings,
+C79a02ab23d2dbb,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C7a04e3ab124025,10.1145/1357054.1357121,not queried: identity unresolved,,automatic term mentions; not study findings,
+C7a2b5cd3e5db8b,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C7b1bbd483b0365,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C7b8086360f9bdf,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C7c4b2bf009de19,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C7c6aa18271886d,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C7c7b9422c7b3b5,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C7cd56e80878e71,10.1007/978-3-642-38288-8_40,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-3-642-38288-8_40,automatic term mentions; not study findings,
+C7d9479cadcd8b0,10.1007/s00146-025-02361-3,registry abstract available,https://api.crossref.org/works/10.1007%2Fs00146-025-02361-3,automatic term mentions; not study findings,knowledge
+C7dc9bcdfa833dc,10.21606/drs.2024.997,not queried: identity unresolved,,automatic term mentions; not study findings,
+C7e052e0dd84dd7,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C7e72c00d7a949b,10.1109/tcss.2022.3223539,registry has no abstract,https://api.crossref.org/works/10.1109%2Ftcss.2022.3223539,automatic term mentions; not study findings,
+C7e8bb196895939,10.1007/s00530-023-01178-8,registry has no abstract,https://api.crossref.org/works/10.1007%2Fs00530-023-01178-8,automatic term mentions; not study findings,
+C81661d47ee3c4c,10.1111/jade.12469,registry abstract available,https://api.crossref.org/works/10.1111%2Fjade.12469,automatic term mentions; not study findings,interaction;education
+C81e84d9751028b,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C82137ae737e2f7,10.1007/s11042-019-08547-4,registry has no abstract,https://api.crossref.org/works/10.1007%2Fs11042-019-08547-4,automatic term mentions; not study findings,
+C82b5e846b86f97,10.1117/12.872256,registry has no abstract,https://api.crossref.org/works/10.1117%2F12.872256,automatic term mentions; not study findings,
+C8329110e369078,10.3390/digital2010002,registry abstract available,https://api.crossref.org/works/10.3390%2Fdigital2010002,automatic term mentions; not study findings,education;embodiment;human_evaluation;cultural_context
+C8369b671394180,10.15187/adr.2022.11.35.4.309,registry has no abstract,https://api.crossref.org/works/10.15187%2Fadr.2022.11.35.4.309,automatic term mentions; not study findings,
+C836dc2c02f5cb2,10.1080/0907676x.2022.2046816,registry has no abstract,https://api.crossref.org/works/10.1080%2F0907676x.2022.2046816,automatic term mentions; not study findings,
+C8404b82fbc3cf3,10.18653/v1/2025.lm4uc-1.6,registry has no abstract,https://api.crossref.org/works/10.18653%2Fv1%2F2025.lm4uc-1.6,automatic term mentions; not study findings,
+C84822d6d1c784a,10.1016/j.copsyc.2026.102360,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.copsyc.2026.102360,automatic term mentions; not study findings,
+C853378559a80bd,10.1145/2964284.2967299,registry has no abstract,https://api.crossref.org/works/10.1145%2F2964284.2967299,automatic term mentions; not study findings,
+C855f715bdf92dd,10.5220/0010390606220629,registry has no abstract,https://api.crossref.org/works/10.5220%2F0010390606220629,automatic term mentions; not study findings,
+C86a84d62a6cc07,10.2307/1494877,registry has no abstract,https://api.crossref.org/works/10.2307%2F1494877,automatic term mentions; not study findings,
+C86e389bd121a78,10.48550/arxiv.2203.01041,not queried: identity unresolved,,automatic term mentions; not study findings,
+C87481a6c05c914,10.1016/j.imavis.2021.104125,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.imavis.2021.104125,automatic term mentions; not study findings,
+C87d5cf937826c8,10.1080/09647775.2025.2562854,registry has no abstract,https://api.crossref.org/works/10.1080%2F09647775.2025.2562854,automatic term mentions; not study findings,
+C887fed82cfab7f,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C88ebf1f830bf80,10.1016/j.patcog.2013.08.017,not queried: identity unresolved,,automatic term mentions; not study findings,
+C8971c25e2c00df,10.1080/10645578.2018.1503873,registry has no abstract,https://api.crossref.org/works/10.1080%2F10645578.2018.1503873,automatic term mentions; not study findings,
+C89cbfccabe1cc9,10.3390/rs18040628,registry abstract available,https://api.crossref.org/works/10.3390%2Frs18040628,automatic term mentions; not study findings,recognition;education;professional;cultural_context
+C89e2b8b44e0b8d,10.7717/peerj-cs.2303,registry abstract available,https://api.crossref.org/works/10.7717%2Fpeerj-cs.2303,automatic term mentions; not study findings,recognition;education;cultural_context
+C8a576bffd69bb6,10.1145/3313831.3376357,registry has no abstract,https://api.crossref.org/works/10.1145%2F3313831.3376357,automatic term mentions; not study findings,
+C8aeea8f029a873,10.1109/ismar67309.2025.00021,registry has no abstract,https://api.crossref.org/works/10.1109%2Fismar67309.2025.00021,automatic term mentions; not study findings,
+C8af2d9e2acba5c,10.1007/s44206-025-00222-6,registry abstract available,https://api.crossref.org/works/10.1007%2Fs44206-025-00222-6,automatic term mentions; not study findings,knowledge;interaction;embodiment;professional
+C8b6872bbbf3ad7,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C8b9fea39cfa7f0,10.1145/1240624.1240848,not queried: identity unresolved,,automatic term mentions; not study findings,
+C8c293e3d191e63,10.1038/s41598-026-55700-9,registry has no abstract,https://api.crossref.org/works/10.1038%2Fs41598-026-55700-9,automatic term mentions; not study findings,
+C8c6747dca31ea8,10.1007/978-3-031-78952-6_18,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-3-031-78952-6_18,automatic term mentions; not study findings,
+C8d8293ecf186d9,10.48550/arxiv.2506.19813,not queried: identity unresolved,,automatic term mentions; not study findings,
+C8e207681a6e9bc,10.3233/sw-200422,not queried: identity unresolved,,automatic term mentions; not study findings,
+C8e25aff3b9754e,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C8e31fde1f60f7a,10.1007/s12369-019-00587-y,registry abstract available,https://api.crossref.org/works/10.1007%2Fs12369-019-00587-y,automatic term mentions; not study findings,interaction;embodiment
+C8e9b4a806b1a89,10.1111/cura.70015,registry abstract available,https://api.crossref.org/works/10.1111%2Fcura.70015,automatic term mentions; not study findings,description_qa;accessibility;professional;human_evaluation;cultural_context
+C8f3820455df2e2,10.1016/j.evalprogplan.2022.102102,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.evalprogplan.2022.102102,automatic term mentions; not study findings,
+C8faf2224e108f4,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C8fbacf651043b7,10.1145/3290605.3300320,registry has no abstract,https://api.crossref.org/works/10.1145%2F3290605.3300320,automatic term mentions; not study findings,
+C8fe5709710ba51,10.1080/10447318.2026.2750677,registry has no abstract,https://api.crossref.org/works/10.1080%2F10447318.2026.2750677,automatic term mentions; not study findings,
+C90941688094a44,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C91f32753d2b771,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C9242fcee233d9a,10.1038/s40494-025-01788-7,registry has no abstract,https://api.crossref.org/works/10.1038%2Fs40494-025-01788-7,automatic term mentions; not study findings,
+C9266d19e9339fd,10.1016/j.imavis.2025.105626,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.imavis.2025.105626,automatic term mentions; not study findings,
+C92d38f712d580b,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C92f570245d07a5,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C935c29a3b7b448,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C93a17b77eb0c37,10.3390/heritage7110287,registry abstract available,https://api.crossref.org/works/10.3390%2Fheritage7110287,automatic term mentions; not study findings,recognition;retrieval;language_models;education;cultural_context
+C94b5252faf6692,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C94b773ada8072e,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C94beba0781a692,10.1038/s40494-026-02403-z,registry abstract available,https://api.crossref.org/works/10.1038%2Fs40494-026-02403-z,automatic term mentions; not study findings,cultural_context
+C94f5ee3245b233,10.1038/s40494-025-01924-3,registry abstract available,https://api.crossref.org/works/10.1038%2Fs40494-025-01924-3,automatic term mentions; not study findings,knowledge;education;professional
+C955970f54c36e8,10.1109/icip.2016.7533049,request failed,https://api.crossref.org/works/10.1109%2Ficip.2016.7533049,automatic term mentions; not study findings,
+C95a1a17406427a,10.18653/v1/2025.findings-acl.1155,registry has no abstract,https://api.crossref.org/works/10.18653%2Fv1%2F2025.findings-acl.1155,automatic term mentions; not study findings,
+C95e9be56e61b7f,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C95eeb613709fde,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C9633fc0be946ee,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C96dfae9ab32ac8,10.20870/ijvr.2017.17.1.2885,registry abstract available,https://api.crossref.org/works/10.20870%2Fijvr.2017.17.1.2885,automatic term mentions; not study findings,education;embodiment
+C96f1dfc6130d9f,10.1109/icme.2011.6012109,not queried: identity unresolved,,automatic term mentions; not study findings,
+C9716b8549df67c,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C97cd35c739d9e8,10.1016/j.chbr.2026.101147,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.chbr.2026.101147,automatic term mentions; not study findings,
+C97cf7f17b10463,10.1145/3805712.3808366,not queried: identity unresolved,,automatic term mentions; not study findings,
+C98bbf4e82695ba,10.1007/s12559-023-10172-1,registry abstract available,https://api.crossref.org/works/10.1007%2Fs12559-023-10172-1,automatic term mentions; not study findings,recognition;education;cultural_context
+C9966d3796f8ece,10.1145/3555312,not queried: identity unresolved,,automatic term mentions; not study findings,
+C9999e479ad53f8,10.1007/978-3-030-30645-8_66,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-3-030-30645-8_66,automatic term mentions; not study findings,
+C99b9058f799128,10.1111/cgf.70154,registry abstract available,https://api.crossref.org/works/10.1111%2Fcgf.70154,automatic term mentions; not study findings,knowledge;interaction
+C9a3513b5942eb0,10.3390/s21061940,registry abstract available,https://api.crossref.org/works/10.3390%2Fs21061940,automatic term mentions; not study findings,recognition;retrieval;education
+C9a356e521172e8,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C9a4baa2d15b778,10.1145/3706599.3720067,registry has no abstract,https://api.crossref.org/works/10.1145%2F3706599.3720067,automatic term mentions; not study findings,
+C9a8e1601b037c9,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C9ab9ec8fbdec0e,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C9abf43a15d09ed,10.31083/ko48360,registry abstract available,https://api.crossref.org/works/10.31083%2Fko48360,automatic term mentions; not study findings,recognition;interaction;education;cultural_context
+C9b2285b12fffea,10.1145/3474085.3475586,registry has no abstract,https://api.crossref.org/works/10.1145%2F3474085.3475586,automatic term mentions; not study findings,
+C9b5ba1c1026d70,10.1007/s40558-025-00312-8,registry abstract available,https://api.crossref.org/works/10.1007%2Fs40558-025-00312-8,automatic term mentions; not study findings,description_qa;knowledge;language_models;interaction;human_evaluation;cultural_context
+C9bedd16cb5be48,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C9c69337e91b639,10.1007/s11042-026-21219-4,registry abstract available,https://api.crossref.org/works/10.1007%2Fs11042-026-21219-4,automatic term mentions; not study findings,retrieval;description_qa;interaction;education;embodiment;professional;human_evaluation;cultural_context
+C9cfd75ad73c3a1,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C9d0842b5ae4332,10.1145/3708359.3712145,registry has no abstract,https://api.crossref.org/works/10.1145%2F3708359.3712145,automatic term mentions; not study findings,
+C9d66963e80d360,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C9db19063b5ed7a,10.1080/10645578.2021.2018251,registry has no abstract,https://api.crossref.org/works/10.1080%2F10645578.2021.2018251,automatic term mentions; not study findings,
+C9dedd6afaff10e,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C9e279dd3234b93,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C9e3de4ebc8c38d,10.1145/3423186,registry abstract available,https://api.crossref.org/works/10.1145%2F3423186,automatic term mentions; not study findings,retrieval;interaction;human_evaluation
+C9ed570f9227c03,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C9ee003d775d4f5,,not queried: identity unresolved,,automatic term mentions; not study findings,
+C9ee0fc6e3b6ef4,10.1515/9783839467107-014,not queried: identity unresolved,,automatic term mentions; not study findings,
+C9efb1d815d86b6,10.1108/jeim-02-2020-0059,registry abstract available,https://api.crossref.org/works/10.1108%2Fjeim-02-2020-0059,automatic term mentions; not study findings,recognition;knowledge;education;cultural_context
+C9efbc2e97305cb,10.48550/arxiv.2605.16972,not queried: identity unresolved,,automatic term mentions; not study findings,
+C9f03fac6222642,10.3390/bdcc7030148,registry abstract available,https://api.crossref.org/works/10.3390%2Fbdcc7030148,automatic term mentions; not study findings,language_models;cultural_context
+Ca00bd66c7448b4,10.3130/aija.85.41,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ca0cf89f6144bf6,10.1371/journal.pone.0284149,registry abstract available,https://api.crossref.org/works/10.1371%2Fjournal.pone.0284149,automatic term mentions; not study findings,description_qa;education;cultural_context
+Ca3bf641ec69e8c,10.1007/s00146-021-01368-w,registry abstract available,https://api.crossref.org/works/10.1007%2Fs00146-021-01368-w,automatic term mentions; not study findings,recognition;education;cultural_context
+Ca548b46c0234ed,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ca5707105be581a,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ca5efadc191a161,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ca62482befe1505,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ca6527592731148,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ca6670248afa643,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ca6902c4a056581,10.18848/1835-2014/cgp/a489,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ca6a35a58c91cce,10.1016/j.jretconser.2025.104600,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.jretconser.2025.104600,automatic term mentions; not study findings,
+Ca84e9540b5b91f,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ca892dc02987167,10.3390/heritage2020078,registry abstract available,https://api.crossref.org/works/10.3390%2Fheritage2020078,automatic term mentions; not study findings,knowledge
+Ca8f66e003eedc8,10.4018/ijswis.403910,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ca90ee1a61de594,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ca9af326f6638e2,10.1007/978-3-030-39512-4_173,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-3-030-39512-4_173,automatic term mentions; not study findings,
+Caa768b24639b3a,10.15499/kds-005-008,not queried: identity unresolved,,automatic term mentions; not study findings,
+Caaf1020bfdbe50,10.1038/s40494-025-02164-1,registry has no abstract,https://api.crossref.org/works/10.1038%2Fs40494-025-02164-1,automatic term mentions; not study findings,
+Cab1f94c69956d3,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cabd710d808f820,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cacf4c51becca9c,10.1111/maq.12199,registry abstract available,https://api.crossref.org/works/10.1111%2Fmaq.12199,automatic term mentions; not study findings,education;human_evaluation
+Caea2d5111622b3,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Caec2c510a2e94b,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Caf9d9bac15c025,10.17175/sb009_002,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cb0424a4482f9b0,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cb06826fbbe339a,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cb08cdeba38425c,10.3390/s141121213,registry abstract available,https://api.crossref.org/works/10.3390%2Fs141121213,automatic term mentions; not study findings,interaction
+Cb0cfa19f02cff1,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cb1e3682e96000f,10.1016/j.culher.2023.06.018,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.culher.2023.06.018,automatic term mentions; not study findings,
+Cb1f3229e157f7e,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cb2d6631d40968c,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cb2d8a43a33593f,10.3390/jimaging7040162,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cb30c95df508e8e,10.1080/09647775.2024.2426799,registry has no abstract,https://api.crossref.org/works/10.1080%2F09647775.2024.2426799,automatic term mentions; not study findings,
+Cb38fa5947db54b,10.3390/app15179398,registry abstract available,https://api.crossref.org/works/10.3390%2Fapp15179398,automatic term mentions; not study findings,retrieval;description_qa;language_models;interaction;accessibility;embodiment;human_evaluation;cultural_context
+Cb42338e05ea3de,10.1007/978-3-032-06136-2_1,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-3-032-06136-2_1,automatic term mentions; not study findings,
+Cb4515192f346c9,10.1080/09647775.2025.2562849,registry has no abstract,https://api.crossref.org/works/10.1080%2F09647775.2025.2562849,automatic term mentions; not study findings,
+Cb4919455840903,10.1016/j.sbspro.2015.04.162,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.sbspro.2015.04.162,automatic term mentions; not study findings,
+Cb4e4191256f8e2,10.1007/978-3-030-01270-0_48,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-3-030-01270-0_48,automatic term mentions; not study findings,
+Cb545a21c31bcfc,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cb6117cbd8dac81,10.4399/979-12599448493,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cb69ac8a5fc3bbf,10.1177/0264619619874833,registry abstract available,https://api.crossref.org/works/10.1177%2F0264619619874833,automatic term mentions; not study findings,description_qa;accessibility;human_evaluation
+Cb719664b7c7f29,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cb751152109b166,10.18653/v1/w16-0107,registry has no abstract,https://api.crossref.org/works/10.18653%2Fv1%2Fw16-0107,automatic term mentions; not study findings,
+Cb7bfe78a256b6b,10.1145/2556288.2557259,registry has no abstract,https://api.crossref.org/works/10.1145%2F2556288.2557259,automatic term mentions; not study findings,
+Cb8390f0c75ea83,10.1111/hic3.12678,registry abstract available,https://api.crossref.org/works/10.1111%2Fhic3.12678,automatic term mentions; not study findings,knowledge;embodiment
+Cb9b4fca470bda7,10.3390/a16070339,registry abstract available,https://api.crossref.org/works/10.3390%2Fa16070339,automatic term mentions; not study findings,interaction
+Cbb02be9004ec92,10.1080/01973762.2019.1553444,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cbb6c50ecb76310,10.3390/mti6110100,registry abstract available,https://api.crossref.org/works/10.3390%2Fmti6110100,automatic term mentions; not study findings,recognition;knowledge;education
+Cbb9baa609c58e9,10.1109/icip.2016.7533071,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cbc892b292fda97,10.3390/heritage2020081,registry abstract available,https://api.crossref.org/works/10.3390%2Fheritage2020081,automatic term mentions; not study findings,cultural_context
+Cbcd90b2894a6b1,10.18653/v1/2022.emnlp-main.600,registry has no abstract,https://api.crossref.org/works/10.18653%2Fv1%2F2022.emnlp-main.600,automatic term mentions; not study findings,
+Cbd3891c2f0fdea,10.1093/llc/fqz009,registry has no abstract,https://api.crossref.org/works/10.1093%2Fllc%2Ffqz009,automatic term mentions; not study findings,
+Cbd4addce779033,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cbd5ca80096a5cc,10.1016/j.patrec.2020.02.017,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.patrec.2020.02.017,automatic term mentions; not study findings,
+Cbdf8ea619b7ba7,10.1111/coin.12328,registry abstract available,https://api.crossref.org/works/10.1111%2Fcoin.12328,automatic term mentions; not study findings,recognition;retrieval;education;accessibility;cultural_context
+Cbe204b77c7b983,10.3390/s25154811,registry abstract available,https://api.crossref.org/works/10.3390%2Fs25154811,automatic term mentions; not study findings,interaction;accessibility;human_evaluation;cultural_context
+Cbf25b9767ccaa0,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cc0017367534e71,10.1007/978-3-642-34234-9_79,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cc1819b631ef162,10.1016/j.culher.2025.08.005,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.culher.2025.08.005,automatic term mentions; not study findings,
+Cc2e220783970e0,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cc2e36255cdab54,10.48550/arxiv.2507.21917,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cc2e47b13dbbaee,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cc316428bd1fa7a,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cc33cdeb6fc17c1,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cc3b29a0ba4f74b,10.24455/aaej.25.0_373,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cc3c3dc4773aba1,10.1145/3315002.3317557,registry has no abstract,https://api.crossref.org/works/10.1145%2F3315002.3317557,automatic term mentions; not study findings,
+Cc3c4e3774c8be8,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cc49abd8fc1f852,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cc4da2f104d8fba,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cc4fcad3cd1884e,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cc5281eb65f22cd,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cc5666a23a767eb,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cc5e02a6c7945e3,10.1093/llc/fqaa055,registry abstract available,https://api.crossref.org/works/10.1093%2Fllc%2Ffqaa055,automatic term mentions; not study findings,accessibility;cultural_context
+Cc6177157205635,10.1145/2556288.2557270,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cc69c158c8d401f,10.1007/978-3-031-20074-8_13,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-3-031-20074-8_13,automatic term mentions; not study findings,
+Cc78c8a34eaa641,10.1016/j.ijhcs.2009.07.008,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cc7b074774782f3,10.1016/j.daach.2026.e00585,request failed,https://api.crossref.org/works/10.1016%2Fj.daach.2026.e00585,automatic term mentions; not study findings,
+Cc7b3d666b7777b,10.1109/msp.2015.2406955,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cc7bfe3de0e0901,10.1016/j.daach.2024.e00397,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.daach.2024.e00397,automatic term mentions; not study findings,
+Cc800ae6730c5b6,10.1177/2041669517694184,registry abstract available,https://api.crossref.org/works/10.1177%2F2041669517694184,automatic term mentions; not study findings,
+Cc865d5225edc12,10.3390/app11199160,registry abstract available,https://api.crossref.org/works/10.3390%2Fapp11199160,automatic term mentions; not study findings,knowledge;interaction;education
+Cc8cde3e7daab0a,10.1007/s10437-018-9280-8,registry has no abstract,https://api.crossref.org/works/10.1007%2Fs10437-018-9280-8,automatic term mentions; not study findings,
+Cc9996f3fe13cec,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cca4947c18fa4ea,10.1145/3829807.3829831,registry has no abstract,https://api.crossref.org/works/10.1145%2F3829807.3829831,automatic term mentions; not study findings,
+Cca88aaa345a611,10.1109/ismar-amh.2011.6093652,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cca9aab29b98f60,10.1145/3240508.3240593,registry has no abstract,https://api.crossref.org/works/10.1145%2F3240508.3240593,automatic term mentions; not study findings,
+Ccb5fa531bf2c4f,10.1145/3405755.3406128,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ccba61d90c4225b,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ccbe8dbd677877a,10.1016/j.chb.2015.12.035,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.chb.2015.12.035,automatic term mentions; not study findings,
+Ccd192d2b76b8ef,10.24455/aaej.42.0_1,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ccd3c2a92605459,10.1145/3708319.3733663,registry has no abstract,https://api.crossref.org/works/10.1145%2F3708319.3733663,automatic term mentions; not study findings,
+Ccd6dd42329312f,10.1007/s00146-025-02238-5,registry abstract available,https://api.crossref.org/works/10.1007%2Fs00146-025-02238-5,automatic term mentions; not study findings,language_models;interaction;cultural_context
+Ccd777b6743442f,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cce8063c38eabf4,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ccea8e0d49cee0a,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ccebfc7fc02f996,10.1007/s12369-025-01257-y,registry abstract available,https://api.crossref.org/works/10.1007%2Fs12369-025-01257-y,automatic term mentions; not study findings,interaction;embodiment
+Ccf39045102a46f,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ccf555e7de96ccd,10.1109/icdmw.2015.93,registry has no abstract,https://api.crossref.org/works/10.1109%2Ficdmw.2015.93,automatic term mentions; not study findings,
+Ccfc31efdc348a5,10.60437/zoukeitokyoiku.19.0_106,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cd2044a0e6c9cc2,10.1108/jd-04-2020-0060,registry abstract available,https://api.crossref.org/works/10.1108%2Fjd-04-2020-0060,automatic term mentions; not study findings,retrieval;knowledge
+Cd32bb9733115b7,10.1002/pra2.1345,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cd3d6ce570d9c77,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cd3f5fb7175d67b,10.1145/3314111.3322870,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cd4024e7e84be20,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cd48974656b4b54,10.1007/s00779-015-0895-3,registry has no abstract,https://api.crossref.org/works/10.1007%2Fs00779-015-0895-3,automatic term mentions; not study findings,
+Cd520db0716da3e,10.1080/01973762.2026.2617741,registry has no abstract,https://api.crossref.org/works/10.1080%2F01973762.2026.2617741,automatic term mentions; not study findings,
+Cd62a08df088827,10.1145/3708319.3733648,registry has no abstract,https://api.crossref.org/works/10.1145%2F3708319.3733648,automatic term mentions; not study findings,
+Cd634983070605c,10.1016/j.culher.2019.07.010,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.culher.2019.07.010,automatic term mentions; not study findings,
+Cd6b04b925b5e1b,10.1007/978-3-030-11012-3_49,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-3-030-11012-3_49,automatic term mentions; not study findings,
+Cd6d8790fe88ee5,10.1145/3563359.3596666,registry has no abstract,https://api.crossref.org/works/10.1145%2F3563359.3596666,automatic term mentions; not study findings,
+Cd72613e63dd3a2,10.5445/ir/1000150720,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cd7fc29ebc7d535,10.1145/3625468.3652193,registry has no abstract,https://api.crossref.org/works/10.1145%2F3625468.3652193,automatic term mentions; not study findings,
+Cd8c86419519ded,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cd8ce6430181761,10.1007/s12369-022-00904-y,registry abstract available,https://api.crossref.org/works/10.1007%2Fs12369-022-00904-y,automatic term mentions; not study findings,interaction;embodiment
+Cd999fdb00c7b42,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cd9b0f641d90ed3,10.1111/jade.12368,registry abstract available,https://api.crossref.org/works/10.1111%2Fjade.12368,automatic term mentions; not study findings,education
+Cda0cad642286ce,10.1007/978-3-030-62327-2_40,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-3-030-62327-2_40,automatic term mentions; not study findings,
+Cda2087e68494cf,10.1145/3613904.3642157,registry has no abstract,https://api.crossref.org/works/10.1145%2F3613904.3642157,automatic term mentions; not study findings,
+Cdadbda22c26e20,10.1145/3746027.3755673,registry has no abstract,https://api.crossref.org/works/10.1145%2F3746027.3755673,automatic term mentions; not study findings,
+Cdaf93ea165f597,10.1016/j.eswa.2019.04.006,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cdb88e00c6e3028,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cdb9b012bbb654d,10.1002/jtr.70407,registry abstract available,https://api.crossref.org/works/10.1002%2Fjtr.70407,automatic term mentions; not study findings,retrieval;education;cultural_context
+Cdc63ab09c311b0,10.1016/j.cag.2025.104473,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.cag.2025.104473,automatic term mentions; not study findings,
+Cdc64d2f9e0acd5,10.1007/s00138-014-0621-6,registry has no abstract,https://api.crossref.org/works/10.1007%2Fs00138-014-0621-6,automatic term mentions; not study findings,
+Cdc9afbb0fa1e69,10.18653/2026.findings-emnlp.2299,registry has no abstract,https://api.crossref.org/works/10.18653%2F2026.findings-emnlp.2299,automatic term mentions; not study findings,
+Cdd328cd379874d,10.3233/faia220215,registry abstract available,https://api.crossref.org/works/10.3233%2Ffaia220215,automatic term mentions; not study findings,retrieval;knowledge;interaction;cultural_context
+Cdddd718647fb7a,10.14434/mar.v12i2.22428,registry abstract available,https://api.crossref.org/works/10.14434%2Fmar.v12i2.22428,automatic term mentions; not study findings,embodiment;cultural_context
+Cde39cd8d146541,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ce011cd7169dbb5,10.1145/3294109.3300994,registry has no abstract,https://api.crossref.org/works/10.1145%2F3294109.3300994,automatic term mentions; not study findings,
+Ce07a5211767ccd,10.1016/j.chbah.2023.100004,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.chbah.2023.100004,automatic term mentions; not study findings,
+Ce1754b3c2d0343,10.1007/978-3-319-48279-8_43,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-3-319-48279-8_43,automatic term mentions; not study findings,
+Ce1e7e4251ea0f2,10.3390/ai7060187,registry abstract available,https://api.crossref.org/works/10.3390%2Fai7060187,automatic term mentions; not study findings,recognition;education
+Ce230ccdf5d6c6b,10.1016/j.poetic.2019.101381,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.poetic.2019.101381,automatic term mentions; not study findings,
+Ce476a10684cee3,10.18653/v1/2025.emnlp-main.1131,registry has no abstract,https://api.crossref.org/works/10.18653%2Fv1%2F2025.emnlp-main.1131,automatic term mentions; not study findings,
+Ce48e82985e3d19,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ce4cccd28d86cc0,10.1080/10447318.2020.1818457,registry has no abstract,https://api.crossref.org/works/10.1080%2F10447318.2020.1818457,automatic term mentions; not study findings,
+Ce4d515e3bd3481,10.3390/jimaging8010008,registry abstract available,https://api.crossref.org/works/10.3390%2Fjimaging8010008,automatic term mentions; not study findings,knowledge;interaction
+Ce537270e1b14b9,10.1186/1687-5281-2014-53,registry abstract available,https://api.crossref.org/works/10.1186%2F1687-5281-2014-53,automatic term mentions; not study findings,recognition;retrieval
+Ce60c84cda7a2a0,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ce6648b71d843e5,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ce67fcb19e7c166,10.3390/a15090305,registry abstract available,https://api.crossref.org/works/10.3390%2Fa15090305,automatic term mentions; not study findings,recognition;cultural_context
+Ce72623b181db58,10.1075/idj.22013.rod,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ce8998c5a6fc52d,10.1016/j.learninstruc.2017.10.004,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.learninstruc.2017.10.004,automatic term mentions; not study findings,
+Ce99416e15ee02e,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cea834de80e732d,10.1016/j.softx.2024.101917,registry has no abstract,https://api.crossref.org/works/10.1016%2Fj.softx.2024.101917,automatic term mentions; not study findings,
+Ceb5cd11d3b0861,10.34619/qb79-p726,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cec7c11ccd013db,10.1145/3475799,registry abstract available,https://api.crossref.org/works/10.1145%2F3475799,automatic term mentions; not study findings,recognition;retrieval
+Ced503dd93dc897,10.1145/3746027.3754593,registry has no abstract,https://api.crossref.org/works/10.1145%2F3746027.3754593,automatic term mentions; not study findings,
+Ced6d3dc2f6cadb,10.1093/llc/fqt067,registry has no abstract,https://api.crossref.org/works/10.1093%2Fllc%2Ffqt067,automatic term mentions; not study findings,
+Cee8e7264acb879,10.1007/978-3-031-25056-9_18,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-3-031-25056-9_18,automatic term mentions; not study findings,
+Ceed108f26beea2,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Ceee110c5641351,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cef07db85e7de91,10.1007/978-3-030-66096-3_8,registry has no abstract,https://api.crossref.org/works/10.1007%2F978-3-030-66096-3_8,automatic term mentions; not study findings,
+Cf07edad25ed4ce,10.1007/s00146-025-02349-z,registry abstract available,https://api.crossref.org/works/10.1007%2Fs00146-025-02349-z,automatic term mentions; not study findings,recognition;knowledge;interaction;accessibility;cultural_context
+Cf09107bd5a170b,10.1371/journal.pone.0305690,registry abstract available,https://api.crossref.org/works/10.1371%2Fjournal.pone.0305690,automatic term mentions; not study findings,retrieval;description_qa;cultural_context
+Cf0bcd68fe3d4ac,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cf2856c4022ad7c,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cf2a6a58c6dc198,10.1177/15501906241232427,registry abstract available,https://api.crossref.org/works/10.1177%2F15501906241232427,automatic term mentions; not study findings,professional
+Cf34e28ed15550c,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cf412f1ba642a0c,10.1038/s41597-024-03785-0,registry has no abstract,https://api.crossref.org/works/10.1038%2Fs41597-024-03785-0,automatic term mentions; not study findings,
+Cf44cc3fceb2b6e,10.1075/ml.24024.vin,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cf4afd373377164,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cf625512604bffa,10.1109/wacv57701.2024.00716,registry has no abstract,https://api.crossref.org/works/10.1109%2Fwacv57701.2024.00716,automatic term mentions; not study findings,
+Cf693841f05932f,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cf731dfaaa2768e,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cf7385739bc55d0,10.18848/1835-2014/cgp/v17i02/169-191,registry has no abstract,https://api.crossref.org/works/10.18848%2F1835-2014%2Fcgp%2Fv17i02%2F169-191,automatic term mentions; not study findings,
+Cf84641c043c156,10.2478/cjot-2022-0002,registry abstract available,https://api.crossref.org/works/10.2478%2Fcjot-2022-0002,automatic term mentions; not study findings,recognition;interaction
+Cf853012f2eae51,10.5281/zenodo.15655527,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cf8b69aef17530b,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cf8f6fb04ac6239,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cf9540c73a75ad2,10.2312/dh.20253118,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cf9674f11e593ed,10.1038/s40494-023-00983-8,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cfafe470c7806ae,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cfb6c0925c1135f,10.1038/s40494-026-03297-7,registry has no abstract,https://api.crossref.org/works/10.1038%2Fs40494-026-03297-7,automatic term mentions; not study findings,
+Cfc418a80363538,10.1057/s41599-026-08367-6,registry abstract available,https://api.crossref.org/works/10.1057%2Fs41599-026-08367-6,automatic term mentions; not study findings,recognition;description_qa;knowledge;language_models;professional;human_evaluation
+Cfcfb2a58c45a1c,10.1080/17439760.2025.2552793,registry has no abstract,https://api.crossref.org/works/10.1080%2F17439760.2025.2552793,automatic term mentions; not study findings,
+Cfde38fb9f67a03,10.1145/3775062,registry abstract available,https://api.crossref.org/works/10.1145%2F3775062,automatic term mentions; not study findings,retrieval;language_models;interaction;human_evaluation;cultural_context
+Cfe3e0ef9937681,10.1007/s00521-023-08864-8,registry abstract available,https://api.crossref.org/works/10.1007%2Fs00521-023-08864-8,automatic term mentions; not study findings,recognition
+Cfe9a01c7f553e6,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cff32e9bd4b97c0,10.1109/mra.2025.3577178,registry has no abstract,https://api.crossref.org/works/10.1109%2Fmra.2025.3577178,automatic term mentions; not study findings,
+Cff581e48eb784d,,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cff9670804f6c73,10.1016/j.imavis.2018.05.001,not queried: identity unresolved,,automatic term mentions; not study findings,
+Cff9bd09fcd6dac,,not queried: identity unresolved,,automatic term mentions; not study findings,

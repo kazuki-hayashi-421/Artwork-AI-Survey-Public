@@ -15,6 +15,14 @@ The inherited register has 658 rows grouped into 575 provisional candidate group
 
 The manuscript is a working synthesis. Full-text access and source checks vary. The repository does not claim exhaustive screening or independent human review. Candidate notes are inherited and may contain errors. Use the source notes and original publications before relying on a claim.
 
+## Working manuscript status
+
+Sections 1–6 are integrated. Sections 7–12 are being written and checked separately before integration. The source compiles the available sections during this stage. Section evidence notes are in [docs/evidence](docs/evidence/). The index is broader than the cited manuscript and includes unresolved and adjacent material.
+
+The metadata follow-up found 82 title-exact identifier suggestions for unresolved groups, checked against Crossref or DataCite. Identity and content still require review. The [abstract signal index](data/abstract_signal_index.csv) records automated term mentions for 116 available registry abstracts. It does not reproduce abstracts or establish findings. [The citation map](data/candidate_citation_map.csv) distinguishes candidates linked to the manuscript from those awaiting review.
+
+The manuscript uses the ACL review style for the long working version. The [ARR guidance](https://aclrollingreview.org/help) specifies a separate long-paper content limit. A public repository can reveal identity, so a submission package needs its own anonymity and venue checks. The public history remains public.
+
 ## Build and reproduce
 
 Upload the contents of `manuscript/` to Overleaf and select pdfLaTeX with `main.tex` as the main document. For a local TeX installation run `latexmk -pdf manuscript/main.tex` from the manuscript directory using `latexmk -pdf main.tex` after changing into that directory.

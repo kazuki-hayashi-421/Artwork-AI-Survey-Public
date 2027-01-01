@@ -1,0 +1,43 @@
+\section{Cross-Domain Synthesis}
+\label{sec:synthesis}
+The reviewed examples connect computation to human activity at different points. A paired image--text benchmark can evaluate retrieval without involving a visitor. A museum label study can observe looking and reading without using AI. A system that combines retrieval and a conversational interface needs evidence for both the information it provides and the activity it supports. The observations from one setting can motivate a design in another, while the effect in the new setting remains to be tested.
+
+\subsection{Evidence along a pathway}
+Consider a question about a figure in a painting. An image match can identify the work. A region can indicate which figure the question refers to. A catalogue may report an identification and a scholar may offer an interpretation. Each step has a different failure condition. The system can match the wrong work, point to the wrong figure, omit the qualification in the catalogue or present one reading as settled. A source link makes a statement inspectable when the link resolves to the relevant passage and preserves its context.
+
+ArtHopQA illustrates how providing intermediate evidence changes a computational task \citep{ref08}. Figure~\ref{fig:gold} compares two reported conditions for the same model. The gold-path condition supplies the supporting path. The difference includes the benefit of access to that information and cannot be assigned entirely to visual recognition. It also does not establish that a deployed system can retrieve the path.
+\begin{figure}[t]
+\centering
+\begin{tabular}{@{}l@{}}
+Image and title (36.87\%)\\[-1pt]
+\rule{.3687\columnwidth}{7pt}\\[5pt]
+Gold path supplied (99.80\%)\\[-1pt]
+\rule{.998\columnwidth}{7pt}
+\end{tabular}
+\caption{ArtHopQA reports normalized exact match for Qwen2.5-VL-72B under two input conditions \citep{ref08}. The conditions provide different evidence.}
+\label{fig:gold}
+\end{figure}
+
+\subsection{Connecting evaluation to purpose}
+Table~\ref{tab:pathways} gives examples of distinct evaluation questions. The final column proposes observations for a connected system. It does not report results from a single shared experiment.
+\begin{table*}[t]
+\centering
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{P{.17\textwidth}P{.25\textwidth}P{.24\textwidth}P{.24\textwidth}}
+\toprule
+Purpose & Computational question & Human question & Proposed observation \\
+\midrule
+Identify & Does a query match a record? & Can a visitor recover from a wrong match? & False matches and recovery \\
+Compare & Are returned works relevant to a declared relation? & Can a visitor explain the comparison? & Reasons tied to features \\
+Interpret & Does a passage support the answer? & Can a reader distinguish source and interpretation? & Source checks and responses \\
+Review & Are proposed fields faithful to records? & Can a curator detect and correct errors? & Residual errors and time to approval \\
+\bottomrule
+\end{tabular}
+\caption{Illustrative pathways from system output to human activity. The proposed observations require separate study designs.}
+\label{tab:pathways}
+\end{table*}
+
+\subsection{Transfer and institutional responsibility}
+The same label can have different meanings across collection records. A record may preserve a historical attribution, a current institutional judgment or an alternative proposed in scholarship. An evaluation that treats all three as one class can conceal disagreement. A cross-collection study should record the source and date of each label, the availability of supporting records and the cases excluded from evaluation. The absence of a label may reflect documentation practice rather than absence of a feature.
+
+A system used in a gallery also participates in institutional work. Staff may need to correct an answer, withdraw an image or respond to a visitor who cannot use the offered interface. A prototype demonstration establishes that a particular interaction was possible under the demonstration conditions. Repeated operation requires evidence about maintenance, errors and the people responsible for decisions. These questions matter for interpreting the practical reach of both technical and human-centered studies.

@@ -1,0 +1,36 @@
+\section{Integrative Taxonomy}
+\label{sec:taxonomy}
+The taxonomy uses four dimensions. Capability identifies the operation, such as recognition, retrieval, local grounding or contextual explanation. Purpose records what a person seeks to do. Connection describes the input, knowledge source, interface and controls. Evaluation identifies which observations were collected. A study can receive several labels, and a system with multiple experiments can require separate records.
+
+\begin{table*}[t]
+\centering
+\begin{tabular}{P{.17\textwidth}P{.36\textwidth}P{.35\textwidth}}
+\toprule
+Dimension & Examples & Coding question \\
+\midrule
+Capability & Identify, describe, retrieve, relate, explain & What output is produced? \\
+Purpose & Discover, observe, learn, reflect, review & Whose activity is supported? \\
+Connection & Image, passage, graph, dialogue, spatial cue & What evidence can a person inspect? \\
+Evaluation & Task metric, source check, expert review, user study, field observation & What was actually observed? \\
+\bottomrule
+\end{tabular}
+\caption{Proposed coding dimensions. Categories can overlap. Intended purposes are recorded separately from measured outcomes.}
+\label{tab:taxonomy}
+\end{table*}
+
+The same operation can serve different purposes. Image retrieval can identify a photographed object or suggest a compositionally related work. Identity matching requires the correct object to be in the gallery. Comparative discovery can have several relevant answers, each justified by a different relation. A record should preserve that distinction before interpreting ranking scores.
+
+\begin{figure*}[t]
+\centering
+\begin{tabular}{c c c}
+\fbox{\parbox{.25\textwidth}{\centering\textbf{Object or region}\\What is identified?}} &
+$\rightarrow$ &
+\fbox{\parbox{.25\textwidth}{\centering\textbf{Source}\\What supports the claim?}} \\[6pt]
+\multicolumn{3}{c}{$\downarrow$} \\[6pt]
+\fbox{\parbox{.25\textwidth}{\centering\textbf{Activity}\\What can a person do?}} &
+$\leftarrow$ &
+\fbox{\parbox{.25\textwidth}{\centering\textbf{Explanation}\\What remains uncertain?}}
+\end{tabular}
+\caption{Evidence chain for a proposed explanation interface. Each link can fail independently and requires its own check.}
+\label{fig:chain}
+\end{figure*}
