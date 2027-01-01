@@ -1,0 +1,8 @@
+key,title,doi,sections,candidate_groups,match_basis
+atlasC1dad5c84bab9fe,{ArtMISE: Multi-Intent Search and Exploration for Art Collections},10.1109/ictc71249.2026.11797074,follow_retrieval,C1dad5c84bab9fe,inherited DOI
+atlasC044a66f81e0acc,{A-MAR: Agent-based Multimodal Art Retrieval for Fine-Grained Artwork Understanding},10.1145/3805622.3810730,follow_retrieval,C044a66f81e0acc,inherited DOI
+atlasC1e48e411205dc5,{VQArt-Bench: A Semantically Rich VQA Benchmark for Art and Cultural Heritage},10.1109/iccvw69036.2025.00761,follow_retrieval,C1e48e411205dc5,suggested DOI; identity provisional
+atlasC7e72c00d7a949b,{ArtCap: A Dataset for Image Captioning of Fine Art Paintings},10.1109/tcss.2022.3223539,follow_visual,C7e72c00d7a949b,inherited DOI
+atlasC855f715bdf92dd,{Multi-modal Label Retrieval for the Visual Arts: The Case of Iconclass},10.5220/0010390606220629,follow_visual,C855f715bdf92dd,inherited DOI
+atlasCb751152109b166,"{""A Distorted Skull Lies in the Bottom Center...""             Identifying Paintings from Text Descriptions}",10.18653/v1/w16-0107,follow_visual,Cb751152109b166,inherited DOI
+atlasCca9aab29b98f60,{Historical Context-based Style Classification of Painting Images via Label Distribution Learning},10.1145/3240508.3240593,follow_visual,Cca9aab29b98f60,inherited DOI

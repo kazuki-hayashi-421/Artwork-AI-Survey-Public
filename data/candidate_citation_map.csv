@@ -1,31 +1,31 @@
 candidate_group,cited_keys,match_basis,status
 C0103ffff6ce8ec,,,not cited in manuscript
-C018d971f2b9959,,,not cited in manuscript
+C018d971f2b9959,s12sixta2026learning,inherited DOI,linked to manuscript
 C01cb34495002f0,,,not cited in manuscript
 C02d0409cebbb10,,,not cited in manuscript
 C033e764f693fcf,,,not cited in manuscript
 C03bbe794385846,,,not cited in manuscript
 C03c9c1d37ad9fc,,,not cited in manuscript
 C0415ea3a35a3af,,,not cited in manuscript
-C044a66f81e0acc,amar2026,normalized title; identity provisional,linked to manuscript
+C044a66f81e0acc,amar2026,inherited DOI,linked to manuscript
 C046a6901cf1b58,,,not cited in manuscript
-C055632fd91b578,,,not cited in manuscript
+C055632fd91b578,auadd0304li2012,inherited DOI,linked to manuscript
 C05cfe23ea0db53,,,not cited in manuscript
-C062ab4081bfd19,,,not cited in manuscript
-C06753ee8cb1d0d,,,not cited in manuscript
+C062ab4081bfd19,candC062ab4081bfd19,inherited DOI,linked to manuscript
+C06753ee8cb1d0d,add0506sheng2021,inherited DOI,linked to manuscript
 C067be027c5de38,,,not cited in manuscript
-C074170311d1972,,,not cited in manuscript
+C074170311d1972,rector2017eyesfree,inherited DOI,linked to manuscript
 C07d17e48c48eff,mariani2025prova,normalized title; identity provisional,linked to manuscript
 C08f1a9be22e15c,,,not cited in manuscript
 C0937083c17f8de,,,not cited in manuscript
 C0a27777f64bfa9,,,not cited in manuscript
 C0a9171343b6088,castellano2022artgraph,inherited DOI,linked to manuscript
-C0afa7c1839f5fa,,,not cited in manuscript
-C0b1d6afb8d8898,,,not cited in manuscript
-C0b65276bc3a3cc,,,not cited in manuscript
+C0afa7c1839f5fa,candC0afa7c1839f5fa,inherited DOI,linked to manuscript
+C0b1d6afb8d8898,boensch2021guided,inherited DOI,linked to manuscript
+C0b65276bc3a3cc,sup0708Noh2021,inherited DOI,linked to manuscript
 C0b852faa2095a7,ref08,inherited DOI,linked to manuscript
 C0c5ffffac3d6b8,ramos2025,normalized title; identity provisional,linked to manuscript
-C0c7627c1b1ed9c,,,not cited in manuscript
+C0c7627c1b1ed9c,candC0c7627c1b1ed9c,inherited DOI,linked to manuscript
 C0c85ee0bfc81bb,khan2025cigar,inherited DOI,linked to manuscript
 C0c92a8c9232a45,liagkou2022ukiyo,normalized title; identity provisional,linked to manuscript
 C0c97847c9a2b5f,,,not cited in manuscript
@@ -46,14 +46,14 @@ C12467ac38b4978,,,not cited in manuscript
 C126e7f62699aee,zhang2025curators,inherited DOI,linked to manuscript
 C1304e54c2a64d3,,,not cited in manuscript
 C14254ea52139b5,,,not cited in manuscript
-C1443439ba8eb46,,,not cited in manuscript
-C158dd42f9490d0,,,not cited in manuscript
+C1443439ba8eb46,atlasC1443439ba8eb46,inherited DOI,linked to manuscript
+C158dd42f9490d0,fanelli2026tokens,normalized title; identity provisional,linked to manuscript
 C1599df01f7f59f,,,not cited in manuscript
 C15e43d946ed6e1,moualla2018museum,normalized title; identity provisional,linked to manuscript
 C16a07014fb6828,ref04,inherited DOI,linked to manuscript
-C173f67a77e8363,,,not cited in manuscript
+C173f67a77e8363,wei2026cartbench,normalized title; identity provisional,linked to manuscript
 C17598894c41ba7,,,not cited in manuscript
-C17a74eb5edfacb,,,not cited in manuscript
+C17a74eb5edfacb,sup0708Roberts2018,inherited DOI,linked to manuscript
 C17e5579cc06b38,renoust2019,inherited DOI,linked to manuscript
 C18206cce6f9726,,,not cited in manuscript
 C186e5e9e465b8d,,,not cited in manuscript
@@ -66,26 +66,26 @@ C1b13ee88644950,cavazos2021,inherited DOI,linked to manuscript
 C1bac953acc4780,,,not cited in manuscript
 C1d1e7a05d82bcf,,,not cited in manuscript
 C1d2bea0e0e2f13,,,not cited in manuscript
-C1dad5c84bab9fe,,,not cited in manuscript
+C1dad5c84bab9fe,atlasC1dad5c84bab9fe,inherited DOI,linked to manuscript
 C1df37a3784b50c,,,not cited in manuscript
-C1e48e411205dc5,,,not cited in manuscript
+C1e48e411205dc5,atlasC1e48e411205dc5,suggested DOI; identity provisional,linked to manuscript
 C1e7f94e334eb76,gollapalli2023,inherited DOI,linked to manuscript
-C1f38273bd92357,,,not cited in manuscript
+C1f38273bd92357,supp0102Carriero2019,inherited DOI,linked to manuscript
 C204d8b6142a811,,,not cited in manuscript
 C20973d3f42f9bb,,,not cited in manuscript
 C21b8ebf4a13966,,,not cited in manuscript
 C21fc00920db1be,,,not cited in manuscript
-C222a9b7e9d4212,,,not cited in manuscript
+C222a9b7e9d4212,supp0102Carroll2020,inherited DOI,linked to manuscript
 C22b14d1c122ee2,,,not cited in manuscript
 C22d5af4355e11a,,,not cited in manuscript
 C23eb8d04e7fe12,,,not cited in manuscript
 C249b6a51e587f7,,,not cited in manuscript
 C249cacb1eb6925,,,not cited in manuscript
 C24a6517620591f,,,not cited in manuscript
-C2638bd763f966b,,,not cited in manuscript
+C2638bd763f966b,auadd0304milani2022,suggested DOI; identity provisional,linked to manuscript
 C26873fb81cb144,henrickson2026,normalized title; identity provisional,linked to manuscript
 C26a02818abe55d,,,not cited in manuscript
-C27bf9680e2a4c6,,,not cited in manuscript
+C27bf9680e2a4c6,s12ivanov2025behavior,inherited DOI,linked to manuscript
 C2829ce43e06c74,,,not cited in manuscript
 C2862756f99047c,,,not cited in manuscript
 C296d38dd08bf92,,,not cited in manuscript
@@ -93,9 +93,9 @@ C29e6cc34fcab00,,,not cited in manuscript
 C2a105620d954fd,elgammal2018strokes,inherited DOI,linked to manuscript
 C2a5d430ff5c94e,,,not cited in manuscript
 C2bf3cc05a06155,,,not cited in manuscript
-C2c0c96981dccba,,,not cited in manuscript
+C2c0c96981dccba,candC2c0c96981dccba,inherited DOI,linked to manuscript
 C2c311cacbbecef,expart2026,inherited DOI,linked to manuscript
-C2c553d5edd5729,,,not cited in manuscript
+C2c553d5edd5729,supp0102Reitstaetter2024,inherited DOI,linked to manuscript
 C2cc45a2fcf3621,,,not cited in manuscript
 C2cfa40deeafce9,,,not cited in manuscript
 C2d145801e723ad,,,not cited in manuscript
@@ -105,52 +105,52 @@ C2f2aee1bd05210,,,not cited in manuscript
 C2f9eaef77b99f7,,,not cited in manuscript
 C301716f4456f9e,kisida2016,inherited DOI,linked to manuscript
 C30511b250ea216,,,not cited in manuscript
-C306c254332ebf7,,,not cited in manuscript
+C306c254332ebf7,a1011reyescruz2025,suggested DOI; identity provisional,linked to manuscript
 C310a8046f513e3,,,not cited in manuscript
 C3130ef2b38fa2b,,,not cited in manuscript
 C318f11ed0805e5,,,not cited in manuscript
 C3257420676e458,,,not cited in manuscript
 C32bf0194536b38,bai2021,inherited DOI,linked to manuscript
-C334acc116aeb4d,,,not cited in manuscript
+C334acc116aeb4d,supp0102Villaespesa2021,inherited DOI,linked to manuscript
 C337871f5e6cc51,,,not cited in manuscript
-C34b7a4f99e4c6d,,,not cited in manuscript
+C34b7a4f99e4c6d,candC34b7a4f99e4c6d,inherited DOI,linked to manuscript
 C350f2c01bac80f,,,not cited in manuscript
 C355e065562d088,,,not cited in manuscript
 C356aa988154a9a,,,not cited in manuscript
 C359402ed9088fe,,,not cited in manuscript
 C35b85ff98feccc,,,not cited in manuscript
-C3613a8da05d49e,,,not cited in manuscript
-C36db16555891a5,,,not cited in manuscript
-C37719307ee3e60,,,not cited in manuscript
+C3613a8da05d49e,supp0102Lee2024,inherited DOI,linked to manuscript
+C36db16555891a5,gonthier2018weak,normalized title; identity provisional,linked to manuscript
+C37719307ee3e60,a1011maniscalco2024,inherited DOI,linked to manuscript
 C37e55c34557316,,,not cited in manuscript
 C384f6353198839,,,not cited in manuscript
 C3933a11ef54c5b,tian2021ukiyoe,normalized title; identity provisional,linked to manuscript
-C394cf6dd13ce4f,,,not cited in manuscript
+C394cf6dd13ce4f,a1011kayukawa2023,suggested DOI; identity provisional,linked to manuscript
 C39901b6578c74b,,,not cited in manuscript
 C39ab2b3081e6e7,,,not cited in manuscript
-C3a640d494b67c5,,,not cited in manuscript
+C3a640d494b67c5,auadd0304schneider2026,normalized title; identity provisional,linked to manuscript
 C3a89ed1ef4ba5e,,,not cited in manuscript
 C3b0eb662217c72,,,not cited in manuscript
 C3bcc669cd2762e,,,not cited in manuscript
 C3c763daeff245c,,,not cited in manuscript
 C3d2e619a9e246e,,,not cited in manuscript
 C3d677145515588,,,not cited in manuscript
-C3e60e8866bc42d,,,not cited in manuscript
-C3e6c6fcbb87764,,,not cited in manuscript
+C3e60e8866bc42d,supp0102Bowen2014,inherited DOI,linked to manuscript
+C3e6c6fcbb87764,sup0708Saito2023,suggested DOI; identity provisional,linked to manuscript
 C3f02094ce00cad,,,not cited in manuscript
 C3f4ee7fa9f11a6,,,not cited in manuscript
 C3fa652ec134fea,,,not cited in manuscript
 C4092a08e7795ab,,,not cited in manuscript
-C419b33eb2966cc,,,not cited in manuscript
+C419b33eb2966cc,rodriguezboerwinkle2022ogar,inherited DOI,linked to manuscript
 C41a67485528bed,,,not cited in manuscript
-C41df1490c0f2da,,,not cited in manuscript
+C41df1490c0f2da,candC41df1490c0f2da,inherited DOI,linked to manuscript
 C420d7caf69c130,,,not cited in manuscript
 C42b69012f8ad48,ref05,inherited DOI,linked to manuscript
-C432cb41b9bb2c0,,,not cited in manuscript
+C432cb41b9bb2c0,supp09Derda2025,inherited DOI,linked to manuscript
 C4331c0f5d28b42,utomo2026,inherited DOI,linked to manuscript
 C438f78a8c36b01,,,not cited in manuscript
 C4431857e2406f7,,,not cited in manuscript
-C4476d59d0179c4,,,not cited in manuscript
+C4476d59d0179c4,add0506becattini2023,inherited DOI,linked to manuscript
 C44fb20e2e03c92,,,not cited in manuscript
 C45a79f628a2da6,wan2025,inherited DOI,linked to manuscript
 C45d85293e1cf43,,,not cited in manuscript
@@ -167,13 +167,13 @@ C4d99bd6de585e7,,,not cited in manuscript
 C4dc130a8b3c2db,,,not cited in manuscript
 C4dddd6a58d5dd1,,,not cited in manuscript
 C4eab1ec0c6f78c,,,not cited in manuscript
-C4ebac14c984247,,,not cited in manuscript
+C4ebac14c984247,a1011cameron2025,inherited DOI,linked to manuscript
 C4edd9cfad75013,,,not cited in manuscript
 C4f1b2b2b3ecd66,,,not cited in manuscript
 C4f9b65e0da5692,,,not cited in manuscript
 C5163911ef49f81,schaffer2024,normalized title; identity provisional,linked to manuscript
 C51dae84b4bf10a,,,not cited in manuscript
-C52d87edee9b01a,,,not cited in manuscript
+C52d87edee9b01a,add0506bin2024,inherited DOI,linked to manuscript
 C531dbe81544d6a,,,not cited in manuscript
 C535bfd7f20afc9,,,not cited in manuscript
 C53c90e45a0c785,,,not cited in manuscript
@@ -186,7 +186,7 @@ C56e4d682964d20,,,not cited in manuscript
 C5713d0ef498b1a,,,not cited in manuscript
 C57c826e40d6577,,,not cited in manuscript
 C57d8bd4cf5e5f5,,,not cited in manuscript
-C57ea4011b0da52,,,not cited in manuscript
+C57ea4011b0da52,lin2021family,inherited DOI,linked to manuscript
 C58950741b0e35c,,,not cited in manuscript
 C58a52f424bd5c6,,,not cited in manuscript
 C5910b149fdb832,,,not cited in manuscript
@@ -199,22 +199,22 @@ C5b407437d54e0c,,,not cited in manuscript
 C5b541da0034d36,,,not cited in manuscript
 C5b74d056f1fab3,,,not cited in manuscript
 C5b944d3d9817d5,,,not cited in manuscript
-C5bb1e446ebacaf,,,not cited in manuscript
+C5bb1e446ebacaf,supp09vonDavier2024,inherited DOI,linked to manuscript
 C5c1a5f91bde2ed,sartini2023icon,inherited DOI,linked to manuscript
 C5c2a864377492a,,,not cited in manuscript
-C5c92634e3e7b73,,,not cited in manuscript
-C5c9d685985b8bc,,,not cited in manuscript
-C5cb25e83725ffe,,,not cited in manuscript
+C5c92634e3e7b73,supp09Dhaenens2025,inherited DOI,linked to manuscript
+C5c9d685985b8bc,baroncini2023inn,normalized title; identity provisional,linked to manuscript
+C5cb25e83725ffe,a1011delduchetto2020,suggested DOI; identity provisional,linked to manuscript
 C5cf009007ca4f4,,,not cited in manuscript
 C5d4549941eb0d4,estrada2020,inherited DOI,linked to manuscript
-C5d85829345cf76,,,not cited in manuscript
+C5d85829345cf76,auadd0304sartini2024,suggested DOI; identity provisional,linked to manuscript
 C5d9549eb7ab32e,steier2015,inherited DOI,linked to manuscript
 C5da35335bb07b9,,,not cited in manuscript
 C5da7de0e86d29f,,,not cited in manuscript
-C5e155361708b44,,,not cited in manuscript
+C5e155361708b44,supp0102Kist2024,inherited DOI,linked to manuscript
 C5e3be373cffed9,,,not cited in manuscript
 C5e5992fe866402,,,not cited in manuscript
-C5eb942e13b1aee,,,not cited in manuscript
+C5eb942e13b1aee,aoki2002sotto,inherited DOI,linked to manuscript
 C60086b3d13b608,,,not cited in manuscript
 C60809e49130bae,,,not cited in manuscript
 C6095f9cd963afb,,,not cited in manuscript
@@ -233,22 +233,22 @@ C64de636cba6240,,,not cited in manuscript
 C65abaa36909c29,,,not cited in manuscript
 C6622e66f8cde18,,,not cited in manuscript
 C6624d24441f783,,,not cited in manuscript
-C66460a2da7afa2,,,not cited in manuscript
+C66460a2da7afa2,candC66460a2da7afa2,inherited DOI,linked to manuscript
 C6697b482ee64c8,,,not cited in manuscript
 C66b2e6aa0f4a80,,,not cited in manuscript
 C6755068c38adc3,,,not cited in manuscript
 C67f3555f03f42a,,,not cited in manuscript
 C68084a4812ace1,,,not cited in manuscript
-C688ef7ffa4a92c,,,not cited in manuscript
+C688ef7ffa4a92c,auadd0304banar2020,normalized title; identity provisional,linked to manuscript
 C690ce5ba31bc4d,,,not cited in manuscript
 C691e0834402838,,,not cited in manuscript
 C693bfbb8a6b1b5,,,not cited in manuscript
 C694fc077a587ab,,,not cited in manuscript
 C6979b91e54d32f,,,not cited in manuscript
 C69d7c31c1688a8,,,not cited in manuscript
-C6ab38f66f14363,,,not cited in manuscript
+C6ab38f66f14363,add0506siro2026,normalized title; identity provisional,linked to manuscript
 C6b04deb00fe5d3,,,not cited in manuscript
-C6b2e6ac6d76b1a,,,not cited in manuscript
+C6b2e6ac6d76b1a,candC6b2e6ac6d76b1a,inherited DOI,linked to manuscript
 C6b316dc4102be5,,,not cited in manuscript
 C6b6e3011e1971a,,,not cited in manuscript
 C6c15b029824977,,,not cited in manuscript
@@ -265,15 +265,15 @@ C6f6de0389cbf7a,,,not cited in manuscript
 C6fb4b04209e203,ugail2023raphael,inherited DOI,linked to manuscript
 C70863bfc667ea7,,,not cited in manuscript
 C70bb59731595b7,,,not cited in manuscript
-C70c9cafc2547b6,,,not cited in manuscript
+C70c9cafc2547b6,supp09Bobasheva2022,inherited DOI,linked to manuscript
 C70ffb88b4a7088,,,not cited in manuscript
 C714e26dddfd590,,,not cited in manuscript
 C7153fdc7b79cf2,,,not cited in manuscript
-C71566564bbab88,,,not cited in manuscript
-C715d28cfe781aa,,,not cited in manuscript
+C71566564bbab88,atlasC71566564bbab88,inherited DOI,linked to manuscript
+C715d28cfe781aa,candC715d28cfe781aa,inherited DOI,linked to manuscript
 C7240608c234624,,,not cited in manuscript
 C72b128d62bab68,,,not cited in manuscript
-C72f572fd855ad3,,,not cited in manuscript
+C72f572fd855ad3,auadd0304cohen2022,suggested DOI; identity provisional,linked to manuscript
 C72fd08fbca33f4,,,not cited in manuscript
 C731b7649022bfa,,,not cited in manuscript
 C7378a7a18a447c,,,not cited in manuscript
@@ -286,11 +286,11 @@ C76380abf13248e,dutia2021,inherited DOI,linked to manuscript
 C777651c679d684,,,not cited in manuscript
 C77ca8b12e5ccbd,,,not cited in manuscript
 C7847fd49bce2ce,,,not cited in manuscript
-C78961c40094667,,,not cited in manuscript
+C78961c40094667,add0506hayashi2024,inherited DOI,linked to manuscript
 C789ddc7231ab94,,,not cited in manuscript
 C78b6e0c2fa3ec0,,,not cited in manuscript
 C79456dd5351fc1,,,not cited in manuscript
-C79531d1d47f0ab,,,not cited in manuscript
+C79531d1d47f0ab,sup0708Tsepapadakis2023,suggested DOI; identity provisional,linked to manuscript
 C796d5d8cdbb138,,,not cited in manuscript
 C79a02ab23d2dbb,,,not cited in manuscript
 C7a04e3ab124025,,,not cited in manuscript
@@ -304,44 +304,44 @@ C7cd56e80878e71,,,not cited in manuscript
 C7d9479cadcd8b0,,,not cited in manuscript
 C7dc9bcdfa833dc,,,not cited in manuscript
 C7e052e0dd84dd7,kucia2025,normalized title; identity provisional,linked to manuscript
-C7e72c00d7a949b,,,not cited in manuscript
-C7e8bb196895939,,,not cited in manuscript
+C7e72c00d7a949b,atlasC7e72c00d7a949b,inherited DOI,linked to manuscript
+C7e8bb196895939,add0506zheng2023,inherited DOI,linked to manuscript
 C81661d47ee3c4c,,,not cited in manuscript
 C81e84d9751028b,,,not cited in manuscript
 C82137ae737e2f7,,,not cited in manuscript
 C82b5e846b86f97,,,not cited in manuscript
 C8329110e369078,,,not cited in manuscript
 C8369b671394180,,,not cited in manuscript
-C836dc2c02f5cb2,,,not cited in manuscript
+C836dc2c02f5cb2,atlasC836dc2c02f5cb2,inherited DOI,linked to manuscript
 C8404b82fbc3cf3,reshetnikov2025captions,inherited DOI,linked to manuscript
 C84822d6d1c784a,,,not cited in manuscript
 C853378559a80bd,,,not cited in manuscript
-C855f715bdf92dd,,,not cited in manuscript
+C855f715bdf92dd,atlasC855f715bdf92dd,inherited DOI,linked to manuscript
 C86a84d62a6cc07,,,not cited in manuscript
-C86e389bd121a78,,,not cited in manuscript
+C86e389bd121a78,s12benford2022sensitive,normalized title; identity provisional,linked to manuscript
 C87481a6c05c914,,,not cited in manuscript
-C87d5cf937826c8,,,not cited in manuscript
+C87d5cf937826c8,supp09Iervolino2026,inherited DOI,linked to manuscript
 C887fed82cfab7f,,,not cited in manuscript
 C88ebf1f830bf80,,,not cited in manuscript
 C8971c25e2c00df,,,not cited in manuscript
 C89cbfccabe1cc9,,,not cited in manuscript
 C89e2b8b44e0b8d,,,not cited in manuscript
-C8a576bffd69bb6,,,not cited in manuscript
-C8aeea8f029a873,,,not cited in manuscript
-C8af2d9e2acba5c,,,not cited in manuscript
+C8a576bffd69bb6,sup0708Ryding2020,inherited DOI,linked to manuscript
+C8aeea8f029a873,atlasC8aeea8f029a873,inherited DOI,linked to manuscript
+C8af2d9e2acba5c,candC8af2d9e2acba5c,inherited DOI,linked to manuscript
 C8b6872bbbf3ad7,,,not cited in manuscript
 C8b9fea39cfa7f0,,,not cited in manuscript
 C8c293e3d191e63,,,not cited in manuscript
 C8c6747dca31ea8,ahola2025artsampo,inherited DOI,linked to manuscript
-C8d8293ecf186d9,,,not cited in manuscript
+C8d8293ecf186d9,s12covas2026curating,inherited DOI,linked to manuscript
 C8e207681a6e9bc,,,not cited in manuscript
 C8e25aff3b9754e,,,not cited in manuscript
 C8e31fde1f60f7a,iio2020guide,inherited DOI,linked to manuscript
 C8e9b4a806b1a89,,,not cited in manuscript
 C8f3820455df2e2,,,not cited in manuscript
 C8faf2224e108f4,,,not cited in manuscript
-C8fbacf651043b7,,,not cited in manuscript
-C8fe5709710ba51,,,not cited in manuscript
+C8fbacf651043b7,atlasC8fbacf651043b7,inherited DOI,linked to manuscript
+C8fe5709710ba51,sup0708Sun2026,inherited DOI,linked to manuscript
 C90941688094a44,,,not cited in manuscript
 C91f32753d2b771,,,not cited in manuscript
 C9242fcee233d9a,,,not cited in manuscript
@@ -351,14 +351,14 @@ C92f570245d07a5,,,not cited in manuscript
 C935c29a3b7b448,,,not cited in manuscript
 C93a17b77eb0c37,,,not cited in manuscript
 C94b5252faf6692,,,not cited in manuscript
-C94b773ada8072e,,,not cited in manuscript
+C94b773ada8072e,atlasC94b773ada8072e,suggested DOI; identity provisional,linked to manuscript
 C94beba0781a692,,,not cited in manuscript
 C94f5ee3245b233,,,not cited in manuscript
 C955970f54c36e8,,,not cited in manuscript
-C95a1a17406427a,,,not cited in manuscript
+C95a1a17406427a,s12zhang2025pun,inherited DOI,linked to manuscript
 C95e9be56e61b7f,,,not cited in manuscript
 C95eeb613709fde,,,not cited in manuscript
-C9633fc0be946ee,,,not cited in manuscript
+C9633fc0be946ee,a1011garello2025,suggested DOI; identity provisional,linked to manuscript
 C96dfae9ab32ac8,,,not cited in manuscript
 C96f1dfc6130d9f,,,not cited in manuscript
 C9716b8549df67c,,,not cited in manuscript
@@ -370,16 +370,16 @@ C9999e479ad53f8,,,not cited in manuscript
 C99b9058f799128,,,not cited in manuscript
 C9a3513b5942eb0,,,not cited in manuscript
 C9a356e521172e8,ozaki2025crosslingual,suggested DOI; identity provisional,linked to manuscript
-C9a4baa2d15b778,,,not cited in manuscript
+C9a4baa2d15b778,atlasC9a4baa2d15b778,inherited DOI,linked to manuscript
 C9a8e1601b037c9,,,not cited in manuscript
 C9ab9ec8fbdec0e,,,not cited in manuscript
 C9abf43a15d09ed,,,not cited in manuscript
 C9b2285b12fffea,,,not cited in manuscript
-C9b5ba1c1026d70,,,not cited in manuscript
+C9b5ba1c1026d70,candC9b5ba1c1026d70,inherited DOI,linked to manuscript
 C9bedd16cb5be48,,,not cited in manuscript
 C9c69337e91b639,,,not cited in manuscript
 C9cfd75ad73c3a1,,,not cited in manuscript
-C9d0842b5ae4332,,,not cited in manuscript
+C9d0842b5ae4332,atlasC9d0842b5ae4332,inherited DOI,linked to manuscript
 C9d66963e80d360,,,not cited in manuscript
 C9db19063b5ed7a,reitstaetter2022,inherited DOI,linked to manuscript
 C9dedd6afaff10e,,,not cited in manuscript
@@ -393,17 +393,17 @@ C9efbc2e97305cb,,,not cited in manuscript
 C9f03fac6222642,,,not cited in manuscript
 Ca00bd66c7448b4,,,not cited in manuscript
 Ca0cf89f6144bf6,castellotti2023,inherited DOI,linked to manuscript
-Ca3bf641ec69e8c,,,not cited in manuscript
-Ca548b46c0234ed,,,not cited in manuscript
+Ca3bf641ec69e8c,supp09Carter2022,inherited DOI,linked to manuscript
+Ca548b46c0234ed,s12pado2025emotion,normalized title; identity provisional,linked to manuscript
 Ca5707105be581a,,,not cited in manuscript
 Ca5efadc191a161,ahola2024artsampo,normalized title; identity provisional,linked to manuscript
-Ca62482befe1505,,,not cited in manuscript
-Ca6527592731148,,,not cited in manuscript
+Ca62482befe1505,sup0708Rachidi2025,normalized title; identity provisional,linked to manuscript
+Ca6527592731148,a1011matsumura2017,suggested DOI; identity provisional,linked to manuscript
 Ca6670248afa643,,,not cited in manuscript
 Ca6902c4a056581,,,not cited in manuscript
 Ca6a35a58c91cce,,,not cited in manuscript
 Ca84e9540b5b91f,,,not cited in manuscript
-Ca892dc02987167,,,not cited in manuscript
+Ca892dc02987167,auadd0304carboni2019,inherited DOI,linked to manuscript
 Ca8f66e003eedc8,,,not cited in manuscript
 Ca90ee1a61de594,,,not cited in manuscript
 Ca9af326f6638e2,,,not cited in manuscript
@@ -412,9 +412,9 @@ Caaf1020bfdbe50,,,not cited in manuscript
 Cab1f94c69956d3,,,not cited in manuscript
 Cabd710d808f820,,,not cited in manuscript
 Cacf4c51becca9c,,,not cited in manuscript
-Caea2d5111622b3,,,not cited in manuscript
+Caea2d5111622b3,atlasCaea2d5111622b3,suggested DOI; identity provisional,linked to manuscript
 Caec2c510a2e94b,,,not cited in manuscript
-Caf9d9bac15c025,,,not cited in manuscript
+Caf9d9bac15c025,schneider2026explain,inherited DOI,linked to manuscript
 Cb0424a4482f9b0,,,not cited in manuscript
 Cb06826fbbe339a,,,not cited in manuscript
 Cb08cdeba38425c,,,not cited in manuscript
@@ -423,8 +423,8 @@ Cb1e3682e96000f,,,not cited in manuscript
 Cb1f3229e157f7e,,,not cited in manuscript
 Cb2d6631d40968c,,,not cited in manuscript
 Cb2d8a43a33593f,,,not cited in manuscript
-Cb30c95df508e8e,,,not cited in manuscript
-Cb38fa5947db54b,,,not cited in manuscript
+Cb30c95df508e8e,supp09Economou2024,inherited DOI,linked to manuscript
+Cb38fa5947db54b,add0506jung2025,inherited DOI,linked to manuscript
 Cb42338e05ea3de,,,not cited in manuscript
 Cb4515192f346c9,rhee2025,inherited DOI,linked to manuscript
 Cb4919455840903,,,not cited in manuscript
@@ -433,14 +433,14 @@ Cb545a21c31bcfc,sierra2021ner,normalized title; identity provisional,linked to m
 Cb6117cbd8dac81,,,not cited in manuscript
 Cb69ac8a5fc3bbf,,,not cited in manuscript
 Cb719664b7c7f29,,,not cited in manuscript
-Cb751152109b166,,,not cited in manuscript
+Cb751152109b166,atlasCb751152109b166,inherited DOI,linked to manuscript
 Cb7bfe78a256b6b,,,not cited in manuscript
 Cb8390f0c75ea83,,,not cited in manuscript
-Cb9b4fca470bda7,,,not cited in manuscript
+Cb9b4fca470bda7,sup0708Bouras2023,inherited DOI,linked to manuscript
 Cbb02be9004ec92,,,not cited in manuscript
 Cbb6c50ecb76310,,,not cited in manuscript
 Cbb9baa609c58e9,,,not cited in manuscript
-Cbc892b292fda97,,,not cited in manuscript
+Cbc892b292fda97,supp0102Douglas2019,inherited DOI,linked to manuscript
 Cbcd90b2894a6b1,,,not cited in manuscript
 Cbd3891c2f0fdea,,,not cited in manuscript
 Cbd4addce779033,,,not cited in manuscript
@@ -451,7 +451,7 @@ Cbf25b9767ccaa0,,,not cited in manuscript
 Cc0017367534e71,,,not cited in manuscript
 Cc1819b631ef162,,,not cited in manuscript
 Cc2e220783970e0,lecoutre2017style,normalized title; identity provisional,linked to manuscript
-Cc2e36255cdab54,,,not cited in manuscript
+Cc2e36255cdab54,fanelli2025artseek,normalized title; identity provisional,linked to manuscript
 Cc2e47b13dbbaee,,,not cited in manuscript
 Cc316428bd1fa7a,,,not cited in manuscript
 Cc33cdeb6fc17c1,,,not cited in manuscript
@@ -463,7 +463,7 @@ Cc4da2f104d8fba,,,not cited in manuscript
 Cc4fcad3cd1884e,,,not cited in manuscript
 Cc5281eb65f22cd,pitsch2014,suggested DOI; identity provisional,linked to manuscript
 Cc5666a23a767eb,,,not cited in manuscript
-Cc5e02a6c7945e3,,,not cited in manuscript
+Cc5e02a6c7945e3,atlasCc5e02a6c7945e3,inherited DOI,linked to manuscript
 Cc6177157205635,,,not cited in manuscript
 Cc69c158c8d401f,,,not cited in manuscript
 Cc78c8a34eaa641,,,not cited in manuscript
@@ -476,16 +476,16 @@ Cc8cde3e7daab0a,,,not cited in manuscript
 Cc9996f3fe13cec,,,not cited in manuscript
 Cca4947c18fa4ea,liu2026artiq,inherited DOI,linked to manuscript
 Cca88aaa345a611,,,not cited in manuscript
-Cca9aab29b98f60,,,not cited in manuscript
+Cca9aab29b98f60,atlasCca9aab29b98f60,inherited DOI,linked to manuscript
 Ccb5fa531bf2c4f,barth2020,inherited DOI,linked to manuscript
 Ccba61d90c4225b,,,not cited in manuscript
 Ccbe8dbd677877a,,,not cited in manuscript
 Ccd192d2b76b8ef,,,not cited in manuscript
-Ccd3c2a92605459,,,not cited in manuscript
+Ccd3c2a92605459,a1011ferrato2025,inherited DOI,linked to manuscript
 Ccd6dd42329312f,,,not cited in manuscript
 Ccd777b6743442f,,,not cited in manuscript
-Cce8063c38eabf4,,,not cited in manuscript
-Ccea8e0d49cee0a,,,not cited in manuscript
+Cce8063c38eabf4,vayanou2022magicarts,normalized title; identity provisional,linked to manuscript
+Ccea8e0d49cee0a,vogiatzis2008guide,normalized title; identity provisional,linked to manuscript
 Ccebfc7fc02f996,,,not cited in manuscript
 Ccf39045102a46f,,,not cited in manuscript
 Ccf555e7de96ccd,,,not cited in manuscript
@@ -497,7 +497,7 @@ Cd3f5fb7175d67b,,,not cited in manuscript
 Cd4024e7e84be20,,,not cited in manuscript
 Cd48974656b4b54,ref01,inherited DOI,linked to manuscript
 Cd520db0716da3e,,,not cited in manuscript
-Cd62a08df088827,,,not cited in manuscript
+Cd62a08df088827,add0506ferrato2025,inherited DOI,linked to manuscript
 Cd634983070605c,,,not cited in manuscript
 Cd6b04b925b5e1b,,,not cited in manuscript
 Cd6d8790fe88ee5,,,not cited in manuscript
@@ -529,18 +529,18 @@ Ce48e82985e3d19,,,not cited in manuscript
 Ce4cccd28d86cc0,,,not cited in manuscript
 Ce4d515e3bd3481,,,not cited in manuscript
 Ce537270e1b14b9,,,not cited in manuscript
-Ce60c84cda7a2a0,,,not cited in manuscript
+Ce60c84cda7a2a0,yu2026vulca,normalized title; identity provisional,linked to manuscript
 Ce6648b71d843e5,,,not cited in manuscript
-Ce67fcb19e7c166,,,not cited in manuscript
+Ce67fcb19e7c166,atlasCe67fcb19e7c166,inherited DOI,linked to manuscript
 Ce72623b181db58,,,not cited in manuscript
 Ce8998c5a6fc52d,,,not cited in manuscript
 Ce99416e15ee02e,,,not cited in manuscript
 Cea834de80e732d,,,not cited in manuscript
-Ceb5cd11d3b0861,,,not cited in manuscript
+Ceb5cd11d3b0861,avelar2026curation,inherited DOI,linked to manuscript
 Cec7c11ccd013db,cetinic2022,inherited DOI,linked to manuscript
 Ced503dd93dc897,,,not cited in manuscript
 Ced6d3dc2f6cadb,,,not cited in manuscript
-Cee8e7264acb879,,,not cited in manuscript
+Cee8e7264acb879,bongini2023gpt3,inherited DOI,linked to manuscript
 Ceed108f26beea2,,,not cited in manuscript
 Ceee110c5641351,,,not cited in manuscript
 Cef07db85e7de91,garcia2020aqua,inherited DOI,linked to manuscript
@@ -548,11 +548,11 @@ Cf07edad25ed4ce,,,not cited in manuscript
 Cf09107bd5a170b,,,not cited in manuscript
 Cf0bcd68fe3d4ac,,,not cited in manuscript
 Cf2856c4022ad7c,,,not cited in manuscript
-Cf2a6a58c6dc198,,,not cited in manuscript
-Cf34e28ed15550c,,,not cited in manuscript
+Cf2a6a58c6dc198,s12dalalclayton2024semantics,inherited DOI,linked to manuscript
+Cf34e28ed15550c,atlasCf34e28ed15550c,suggested DOI; identity provisional,linked to manuscript
 Cf412f1ba642a0c,,,not cited in manuscript
-Cf44cc3fceb2b6e,,,not cited in manuscript
-Cf4afd373377164,,,not cited in manuscript
+Cf44cc3fceb2b6e,vingron2024words,inherited DOI,linked to manuscript
+Cf4afd373377164,bickmore2011relational,suggested DOI; identity provisional,linked to manuscript
 Cf625512604bffa,ref06,inherited DOI,linked to manuscript
 Cf693841f05932f,,,not cited in manuscript
 Cf731dfaaa2768e,,,not cited in manuscript
@@ -570,7 +570,7 @@ Cfcfb2a58c45a1c,,,not cited in manuscript
 Cfde38fb9f67a03,,,not cited in manuscript
 Cfe3e0ef9937681,,,not cited in manuscript
 Cfe9a01c7f553e6,,,not cited in manuscript
-Cff32e9bd4b97c0,,,not cited in manuscript
+Cff32e9bd4b97c0,atlasCff32e9bd4b97c0,inherited DOI,linked to manuscript
 Cff581e48eb784d,,,not cited in manuscript
 Cff9670804f6c73,,,not cited in manuscript
 Cff9bd09fcd6dac,,,not cited in manuscript

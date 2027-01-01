@@ -1,0 +1,83 @@
+candidate_group,openalex_id,title_similarity,abstract_available,signals,basis
+C01cb34495002f0,https://openalex.org/W2145213608,1.0,True,visual recognition; retrieval; embodiment and space; evaluation; quantitative metric terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+C03bbe794385846,https://openalex.org/W2083126156,1.0,True,visitor interaction; evaluation; cultural context; human study terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+C074170311d1972,https://openalex.org/W2736227267,1.0,True,visitor interaction; accessibility; cultural context; human study terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+C07d17e48c48eff,https://openalex.org/W7117006933,1.0,True,language and text; knowledge and provenance; accessibility; evaluation; cultural context; rights and ethics; quantitative metric terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+C0a27777f64bfa9,https://openalex.org/W7164362713,1.0,True,visual recognition; language and text; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C0b1d6afb8d8898,https://openalex.org/W3199969463,1.0,True,visitor interaction; embodiment and space; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C0c97847c9a2b5f,https://openalex.org/W3088611723,1.0,True,language and text; knowledge and provenance; generation; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C0d21fa058f6d0c,https://openalex.org/W2982014923,1.0,True,retrieval; language and text; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C0da722cc72e34a,https://openalex.org/W4411245041,1.0,True,evaluation,keyword mentions in suggested indexed abstract; identity unconfirmed
+C0f041ae652f4e6,https://openalex.org/W4388842911,1.0,True,visitor interaction; evaluation; cultural context; human study terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+C15e43d946ed6e1,https://openalex.org/W2903594700,1.0,True,visual recognition; visitor interaction; embodiment and space; evaluation; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C17a74eb5edfacb,https://openalex.org/W2796403191,1.0,True,visitor interaction; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C18206cce6f9726,https://openalex.org/W4391615698,1.0,True,cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C1afbcec326f3f7,https://openalex.org/W3093547668,0.994,True,visual recognition; learning and education; evaluation; quantitative metric terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+C1bac953acc4780,https://openalex.org/W7204919229,1.0,True,visual recognition; language and text; generation; curatorial work; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C222a9b7e9d4212,https://openalex.org/W3048186973,0.958,True,accessibility; rights and ethics,keyword mentions in suggested indexed abstract; identity unconfirmed
+C249b6a51e587f7,https://openalex.org/W2941221605,1.0,True,visual recognition; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C249cacb1eb6925,https://openalex.org/W3089184002,1.0,True,cultural context; rights and ethics,keyword mentions in suggested indexed abstract; identity unconfirmed
+C26873fb81cb144,https://openalex.org/W7126252164,1.0,True,retrieval; knowledge and provenance; generation; accessibility; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C2c311cacbbecef,https://openalex.org/W7204852335,1.0,True,retrieval; language and text; knowledge and provenance; multimodal; generation; evaluation,keyword mentions in suggested indexed abstract; identity unconfirmed
+C2d84352f0086b1,https://openalex.org/W2571753107,1.0,True,visitor interaction; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C2f2aee1bd05210,https://openalex.org/W2167390354,1.0,True,visitor interaction; embodiment and space,keyword mentions in suggested indexed abstract; identity unconfirmed
+C30511b250ea216,https://openalex.org/W1622449098,1.0,True,evaluation; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C310a8046f513e3,https://openalex.org/W4415309405,1.0,True,language and text; generation; visitor interaction; learning and education; accessibility; embodiment and space; evaluation; cultural context; human study terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+C3130ef2b38fa2b,https://openalex.org/W4389938601,1.0,True,visitor interaction; learning and education; evaluation; cultural context; human study terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+C356aa988154a9a,https://openalex.org/W4401030723,1.0,True,visual recognition; accessibility; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C35b85ff98feccc,https://openalex.org/W4390343334,1.0,True,language and text; accessibility; evaluation; cultural context; human study terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+C36db16555891a5,https://openalex.org/W2894607199,1.0,False,,keyword mentions in suggested indexed abstract; identity unconfirmed
+C3933a11ef54c5b,https://openalex.org/W3169490544,1.0,True,cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C3a640d494b67c5,https://openalex.org/W7131426145,1.0,True,visual recognition; language and text; generation; evaluation; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C3b0eb662217c72,https://openalex.org/W2123495064,1.0,True,visitor interaction; curatorial work; embodiment and space; cultural context; human study terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+C3d677145515588,https://openalex.org/W2561081521,1.0,True,language and text; multimodal; visitor interaction; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C3e60e8866bc42d,https://openalex.org/W2159052675,1.0,True,learning and education; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C44fb20e2e03c92,https://openalex.org/W4225469579,1.0,True,,keyword mentions in suggested indexed abstract; identity unconfirmed
+C4950f84a8f6743,https://openalex.org/W1961914564,1.0,True,cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C55cc3c6b6ab5da,https://openalex.org/W2960771709,1.0,True,generation; evaluation; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C57c826e40d6577,https://openalex.org/W2626924271,1.0,True,visual recognition; knowledge and provenance; embodiment and space; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C57d8bd4cf5e5f5,https://openalex.org/W7159946491,0.966,True,visitor interaction; embodiment and space; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C57ea4011b0da52,https://openalex.org/W4388842911,1.0,True,visitor interaction; evaluation; cultural context; human study terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+C5c2a864377492a,https://openalex.org/W2128907386,1.0,True,visual recognition; evaluation; quantitative metric terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+C5cf009007ca4f4,https://openalex.org/W4416915786,1.0,True,visitor interaction; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C5eb942e13b1aee,https://openalex.org/W2029111825,1.0,True,visitor interaction,keyword mentions in suggested indexed abstract; identity unconfirmed
+C64c14672dce0b1,https://openalex.org/W7167284612,1.0,True,visual recognition; language and text; multimodal; generation; learning and education; evaluation; cultural context; quantitative metric terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+C690ce5ba31bc4d,https://openalex.org/W221267222,1.0,False,,keyword mentions in suggested indexed abstract; identity unconfirmed
+C6ab38f66f14363,https://openalex.org/W7223289393,1.0,True,generation; curatorial work; evaluation; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C6c2899e5dec8dd,https://openalex.org/W4226251597,1.0,True,knowledge and provenance; curatorial work; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C6f406b70948a40,https://openalex.org/W2572945480,1.0,True,language and text; generation; visitor interaction; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C777651c679d684,https://openalex.org/W3021984078,1.0,True,visitor interaction; embodiment and space; evaluation; cultural context; human study terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+C78b6e0c2fa3ec0,https://openalex.org/W2914866400,1.0,True,,keyword mentions in suggested indexed abstract; identity unconfirmed
+C7a04e3ab124025,https://openalex.org/W2151171335,1.0,True,visitor interaction; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C7e052e0dd84dd7,https://openalex.org/W4416017055,1.0,True,language and text; knowledge and provenance; generation; visitor interaction; learning and education; curatorial work; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C86e389bd121a78,https://openalex.org/W4224979665,1.0,True,visitor interaction; cultural context; human study terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+C88ebf1f830bf80,https://openalex.org/W2051013760,0.981,False,,keyword mentions in suggested indexed abstract; identity unconfirmed
+C8b9fea39cfa7f0,https://openalex.org/W2108249700,1.0,True,visitor interaction; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C8d8293ecf186d9,https://openalex.org/W4414684761,1.0,True,language and text; generation; curatorial work; evaluation; quantitative metric terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+C8faf2224e108f4,https://openalex.org/W4294529979,1.0,True,visual recognition; language and text; evaluation; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C90941688094a44,https://openalex.org/W2276667630,1.0,True,visitor interaction; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C92f570245d07a5,https://openalex.org/W4386129740,1.0,False,,keyword mentions in suggested indexed abstract; identity unconfirmed
+C96f1dfc6130d9f,https://openalex.org/W1974773744,1.0,True,visual recognition; evaluation; quantitative metric terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+C97cf7f17b10463,https://openalex.org/W7167910631,1.0,True,retrieval; knowledge and provenance; generation; visitor interaction; curatorial work; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C9966d3796f8ece,https://openalex.org/W4308206224,1.0,True,knowledge and provenance; evaluation,keyword mentions in suggested indexed abstract; identity unconfirmed
+C9ab9ec8fbdec0e,https://openalex.org/W97627336,1.0,True,visitor interaction; embodiment and space,keyword mentions in suggested indexed abstract; identity unconfirmed
+C9dedd6afaff10e,https://openalex.org/W2907421439,1.0,True,cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C9ee003d775d4f5,https://openalex.org/W4415024002,1.0,True,retrieval; language and text; multimodal; generation; evaluation; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C9ee0fc6e3b6ef4,https://openalex.org/W4390026421,1.0,True,knowledge and provenance; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+C9efbc2e97305cb,https://openalex.org/W7167282365,1.0,True,visual recognition; language and text; generation; visitor interaction; accessibility; embodiment and space; evaluation; cultural context; human study terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+Ca00bd66c7448b4,https://openalex.org/W3003305339,1.0,True,visitor interaction; evaluation; cultural context; quantitative metric terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+Ca548b46c0234ed,https://openalex.org/W4416949828,1.0,True,visual recognition; language and text; multimodal; evaluation; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+Ca6902c4a056581,https://openalex.org/W7158045693,1.0,True,accessibility; cultural context; rights and ethics,keyword mentions in suggested indexed abstract; identity unconfirmed
+Ca8f66e003eedc8,https://openalex.org/W7134804143,1.0,True,knowledge and provenance; generation; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+Cbb02be9004ec92,https://openalex.org/W2912237507,1.0,True,cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+Cbb9baa609c58e9,https://openalex.org/W2510733224,1.0,True,visual recognition; evaluation,keyword mentions in suggested indexed abstract; identity unconfirmed
+Cc0017367534e71,https://openalex.org/W1519655809,0.97,False,,keyword mentions in suggested indexed abstract; identity unconfirmed
+Cc6177157205635,https://openalex.org/W2029482385,1.0,True,visual recognition; visitor interaction; evaluation; cultural context; human study terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+Cca88aaa345a611,https://openalex.org/W2082981789,1.0,True,visitor interaction; embodiment and space; evaluation; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+Ccb5fa531bf2c4f,https://openalex.org/W3042838018,1.0,True,visitor interaction; evaluation; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+Cd32bb9733115b7,https://openalex.org/W4415303436,1.0,True,language and text; generation; evaluation; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+Cd3f5fb7175d67b,https://openalex.org/W2947568501,1.0,True,visitor interaction; evaluation; human study terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+Cdaf93ea165f597,https://openalex.org/W2904061355,1.0,False,,keyword mentions in suggested indexed abstract; identity unconfirmed
+Ce72623b181db58,https://openalex.org/W4308885489,1.0,True,visitor interaction; curatorial work; accessibility; evaluation; cultural context,keyword mentions in suggested indexed abstract; identity unconfirmed
+Cf44cc3fceb2b6e,https://openalex.org/W4406248732,1.0,True,visitor interaction; evaluation; cultural context; quantitative metric terms,keyword mentions in suggested indexed abstract; identity unconfirmed
+Cff9670804f6c73,https://openalex.org/W2771696758,1.0,False,,keyword mentions in suggested indexed abstract; identity unconfirmed

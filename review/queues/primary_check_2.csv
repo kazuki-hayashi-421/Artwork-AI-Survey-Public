@@ -1,0 +1,8 @@
+key,title,doi,sections,candidate_groups,match_basis
+atlasC1443439ba8eb46,{Speaking with Objects: Conversational Agents' Embodiment in Virtual Museums},10.1109/ismar62088.2024.00042,follow_interaction,C1443439ba8eb46,inherited DOI
+atlasC8aeea8f029a873,{Virtual Museum Tour Agent: Effects of Responsiveness and Awareness},10.1109/ismar67309.2025.00021,follow_interaction,C8aeea8f029a873,inherited DOI
+atlasCaea2d5111622b3,{Experiencing Art Museum with a Generative Artificial Intelligence Chatbot},10.1145/3706370.3731650,follow_interaction,Caea2d5111622b3,suggested DOI; identity provisional
+atlasC9d0842b5ae4332,{Enhancing Visitor Engagement in Interactive Art Exhibitions with Visual-Enhanced Conversational Agents},10.1145/3708359.3712145,follow_interaction,C9d0842b5ae4332,inherited DOI
+atlasC9a4baa2d15b778,{Exploring User Preferences for Museum Guides: The Role of Chatbots in Shaping Interactive Experiences},10.1145/3706599.3720067,follow_interaction,C9a4baa2d15b778,inherited DOI
+atlasC836dc2c02f5cb2,{Scripted or spontaneous? Two approaches to audio describing visual art in museums},10.1080/0907676x.2022.2046816,follow_interaction,C836dc2c02f5cb2,inherited DOI
+candC0afa7c1839f5fa,{Museum audio guides generation using visitor categories and large language models},10.1007/s00530-026-02494-5,follow_grounded,C0afa7c1839f5fa,inherited DOI

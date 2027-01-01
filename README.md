@@ -1,42 +1,31 @@
 # Artwork × AI Survey
 
-A working cross-disciplinary survey of AI for artwork understanding and human appreciation. The manuscript follows the original five-part, twelve-topic contents. Its companion repository organizes literature by topic and records the limits of each check.
+作品の理解を担う AI と、鑑賞・学習・学芸実務を支援する AI を、同じ研究目的と評価の観点から整理した分野横断 Survey の作業版です。
 
-## Research materials
+## 読む・編集する
 
-- [Manuscript source](manuscript/main.tex) and [sections](manuscript/sections/) in ACL/ARR review style.
-- [Candidate index](data/candidate_index.csv), [inherited records](data/inherited_records.csv) and [section reading lists](docs/reading-lists/).
-- [Crossref metadata checks](data/crossref_metadata_checks.csv) and [identifier suggestions](data/identifier_suggestions.csv). These checks concern identity, not the truth of reported findings.
-- [Selected evidence](data/selected_evidence.csv), [illustrative coding](data/illustrative_coding.csv), [targeted searches](data/targeted_search_log.csv), and [workstream mapping](docs/workstream_crosswalk.md).
+- [配布版の検証](docs/release_verification.md) — 版ごとのページ数とビルド結果
+- [長編 PDF](artifacts/Artwork_AI_Long_Survey.pdf) — 当初の 5 部 12 節を収録した単段の読書版
+- [ARR レイアウト長編 PDF](artifacts/Artwork_AI_ARR_Survey.pdf) — ACL review スタイルの二段組
+- [Overleaf 用 ZIP](artifacts/Artwork_AI_Overleaf.zip) — `main.tex` が ARR 二段組、`long.tex` が単段です。Overleaf のコンパイラは pdfLaTeX を選択してください
+- [ARR 投稿原稿案](artifacts/Artwork_AI_ARR_Submission.pdf) と [独立した Overleaf 用 ZIP](artifacts/Artwork_AI_ARR_Submission_Overleaf.zip) — 研究上の中心的な比較を絞った別原稿です。投稿前の著者確認が必要です
 
-## Coverage and status
+公開リポジトリと長編には所属を推測できる情報が含まれます。投稿原稿案の ZIP は分離しています。匿名性、対象会議の規定、引用、研究内容を投稿前に再確認してください。[ARR の公式書式案内](https://aclrollingreview.org/help#what-are-the-formatting-rules)
 
-The inherited register has 658 rows grouped into 575 provisional candidate groups. Groups may combine versions or contain mistaken matches. The index routes records to multiple topics, so section totals are not unique-study counts. The Crossref check retrieved metadata for 336 groups, of which 285 had an exact normalized title match. There were 37 title conflicts, 14 similar titles, 41 DOI requests without a Crossref result and 198 groups without a usable DOI. The separate identifier search offers suggestions for unresolved records. These figures describe this register and automated checks, not completed full-text reviews.
+## 根拠と調査記録
 
-The manuscript is a working synthesis. Full-text access and source checks vary. The repository does not claim exhaustive screening or independent human review. Candidate notes are inherited and may contain errors. Use the source notes and original publications before relying on a claim.
+- [文献候補の索引](data/evidence_atlas.csv) と [候補リンク](data/candidate_source_links.csv) — 原記録、同定状況、作品・研究領域への経路
+- [要旨ベースの整理](data/coded_abstract_evidence.csv) と [節別の読書リスト](docs/coded-reading-lists/) — 課題、入出力、評価、要旨から読み取れる結果と限界
+- [本文の書誌照合](data/source_metadata_checks.csv) と [主張と出典の対応](data/claim_ledger.csv) — 書誌と内容の確認を区別しています
+- [追加の出典確認](data/) と [節別の出典メモ](docs/evidence/) — 個別の参照箇所、利用できた本文の範囲、保留理由
+- [調査の品質と未完了事項](docs/quality_report.md) · [判断記録](docs/decision_log.md) · [再現手順](docs/reproduction.md)
+- [調査フォルダ案内](00_Project/README.md) — 当初の 00〜09 の構成に対応する入口
+- [12 節の案内](docs/section_guide.md) · [研究担当と分類の対応](docs/workstream_crosswalk.md)
 
-## Working manuscript status
+候補には重複版、周辺領域、未同定の記録が含まれます。候補575群のうち、索引要旨351群と追加の一次資料要旨24群を暫定整理し、本文には192件を引用しました。候補数、索引で照合できた数、要旨を整理した数、本文に引用した数はそれぞれ異なります。全候補の全文を確認したという意味ではありません。詳細と制約は品質報告を参照してください。
 
-Sections 1–6 are integrated. Sections 7–12 are being written and checked separately before integration. The source compiles the available sections during this stage. Section evidence notes are in [docs/evidence](docs/evidence/). The index is broader than the cited manuscript and includes unresolved and adjacent material.
+## 原稿と再現
 
-The metadata follow-up found 82 title-exact identifier suggestions for unresolved groups, checked against Crossref or DataCite. Identity and content still require review. The [abstract signal index](data/abstract_signal_index.csv) records automated term mentions for 116 available registry abstracts. It does not reproduce abstracts or establish findings. [The citation map](data/candidate_citation_map.csv) distinguishes candidates linked to the manuscript from those awaiting review.
+原稿は `manuscript/` にあります。ローカルではそのフォルダで `latexmk -pdf main.tex` または `latexmk -pdf long.tex` を実行できます。投稿原稿案は `latexmk -pdf submission.tex` です。書誌・表・索引の更新手順は [再現手順](docs/reproduction.md) を参照してください。
 
-The manuscript uses the ACL review style for the long working version. The [ARR guidance](https://aclrollingreview.org/help) specifies a separate long-paper content limit. A public repository can reveal identity, so a submission package needs its own anonymity and venue checks. The public history remains public.
-
-## Build and reproduce
-
-Upload the contents of `manuscript/` to Overleaf and select pdfLaTeX with `main.tex` as the main document. For a local TeX installation run `latexmk -pdf manuscript/main.tex` from the manuscript directory using `latexmk -pdf main.tex` after changing into that directory.
-
-From the repository root, run `python3 tools/build_candidate_index.py` and `python3 tools/render_reading_lists.py` to regenerate the index and lists. `python3 tools/check_crossref.py` and `python3 tools/resolve_unmatched.py` require network access. Results can change as metadata services update.
-
-## Related organizational examples
-
-- [RALM Survey](https://github.com/2471023025/ralm_survey) for a taxonomy-linked survey index.
-- [VLM Survey](https://github.com/jingyi0000/VLM_survey) for task-oriented navigation.
-- [Synthetic Images Survey](https://github.com/WiserZhou/A-Survey-of-Synthetic-Images-Methods-with-Diffusion) for a categorized paper list.
-
-These repositories informed navigation only. Their material is not included as our research evidence.
-
-## Contributions
-
-Report an incorrect identity, missing study or source locator in an issue. Include a DOI or publisher link, the relevant section, and the evidence access level. Publication rights for third-party works remain with their holders. No license for the manuscript has been selected. Public repository ownership may reveal the project identity during anonymous review. Prepare a separate submission package and check the applicable venue rules.
+誤りを報告する際は DOI または出版社 URL、該当箇所、確認できた資料の範囲を添えてください。第三者の論文・画像の権利は各権利者に帰属します。

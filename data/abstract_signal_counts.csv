@@ -1,0 +1,222 @@
+section,signal,records_with_indexed_abstract,records_mentioning_signal
+01,visual recognition,64,10
+01,retrieval,64,5
+01,language and text,64,18
+01,knowledge and provenance,64,7
+01,multimodal,64,8
+01,generation,64,13
+01,visitor interaction,64,20
+01,learning and education,64,4
+01,curatorial work,64,12
+01,accessibility,64,6
+01,embodiment and space,64,10
+01,evaluation,64,26
+01,cultural context,64,61
+01,rights and ethics,64,13
+01,human study terms,64,8
+01,longitudinal terms,64,1
+01,quantitative metric terms,64,7
+02,visual recognition,73,11
+02,retrieval,73,6
+02,language and text,73,16
+02,knowledge and provenance,73,4
+02,multimodal,73,8
+02,generation,73,11
+02,visitor interaction,73,52
+02,learning and education,73,13
+02,curatorial work,73,8
+02,accessibility,73,8
+02,embodiment and space,73,15
+02,evaluation,73,42
+02,cultural context,73,66
+02,rights and ethics,73,4
+02,human study terms,73,21
+02,longitudinal terms,73,0
+02,quantitative metric terms,73,6
+03,visual recognition,41,30
+03,retrieval,41,6
+03,language and text,41,3
+03,knowledge and provenance,41,4
+03,multimodal,41,3
+03,generation,41,3
+03,visitor interaction,41,4
+03,learning and education,41,2
+03,curatorial work,41,1
+03,accessibility,41,1
+03,embodiment and space,41,1
+03,evaluation,41,31
+03,cultural context,41,20
+03,rights and ethics,41,2
+03,human study terms,41,2
+03,longitudinal terms,41,0
+03,quantitative metric terms,41,14
+04,visual recognition,23,10
+04,retrieval,23,6
+04,language and text,23,11
+04,knowledge and provenance,23,13
+04,multimodal,23,6
+04,generation,23,3
+04,visitor interaction,23,0
+04,learning and education,23,0
+04,curatorial work,23,3
+04,accessibility,23,0
+04,embodiment and space,23,0
+04,evaluation,23,13
+04,cultural context,23,17
+04,rights and ethics,23,0
+04,human study terms,23,0
+04,longitudinal terms,23,0
+04,quantitative metric terms,23,5
+05,visual recognition,34,10
+05,retrieval,34,9
+05,language and text,34,26
+05,knowledge and provenance,34,4
+05,multimodal,34,29
+05,generation,34,17
+05,visitor interaction,34,9
+05,learning and education,34,3
+05,curatorial work,34,2
+05,accessibility,34,6
+05,embodiment and space,34,2
+05,evaluation,34,30
+05,cultural context,34,22
+05,rights and ethics,34,3
+05,human study terms,34,2
+05,longitudinal terms,34,0
+05,quantitative metric terms,34,5
+06,visual recognition,36,7
+06,retrieval,36,10
+06,language and text,36,25
+06,knowledge and provenance,36,8
+06,multimodal,36,16
+06,generation,36,27
+06,visitor interaction,36,18
+06,learning and education,36,3
+06,curatorial work,36,5
+06,accessibility,36,4
+06,embodiment and space,36,4
+06,evaluation,36,27
+06,cultural context,36,26
+06,rights and ethics,36,2
+06,human study terms,36,11
+06,longitudinal terms,36,1
+06,quantitative metric terms,36,9
+07,visual recognition,35,1
+07,retrieval,35,3
+07,language and text,35,9
+07,knowledge and provenance,35,3
+07,multimodal,35,4
+07,generation,35,7
+07,visitor interaction,35,33
+07,learning and education,35,3
+07,curatorial work,35,4
+07,accessibility,35,6
+07,embodiment and space,35,9
+07,evaluation,35,22
+07,cultural context,35,33
+07,rights and ethics,35,2
+07,human study terms,35,12
+07,longitudinal terms,35,0
+07,quantitative metric terms,35,2
+08,visual recognition,26,2
+08,retrieval,26,2
+08,language and text,26,9
+08,knowledge and provenance,26,3
+08,multimodal,26,4
+08,generation,26,12
+08,visitor interaction,26,22
+08,learning and education,26,3
+08,curatorial work,26,1
+08,accessibility,26,3
+08,embodiment and space,26,4
+08,evaluation,26,15
+08,cultural context,26,21
+08,rights and ethics,26,1
+08,human study terms,26,10
+08,longitudinal terms,26,0
+08,quantitative metric terms,26,1
+09,visual recognition,24,4
+09,retrieval,24,3
+09,language and text,24,6
+09,knowledge and provenance,24,3
+09,multimodal,24,2
+09,generation,24,6
+09,visitor interaction,24,7
+09,learning and education,24,2
+09,curatorial work,24,11
+09,accessibility,24,1
+09,embodiment and space,24,1
+09,evaluation,24,12
+09,cultural context,24,23
+09,rights and ethics,24,4
+09,human study terms,24,7
+09,longitudinal terms,24,1
+09,quantitative metric terms,24,5
+10,visual recognition,39,2
+10,retrieval,39,0
+10,language and text,39,2
+10,knowledge and provenance,39,2
+10,multimodal,39,4
+10,generation,39,4
+10,visitor interaction,39,34
+10,learning and education,39,8
+10,curatorial work,39,1
+10,accessibility,39,7
+10,embodiment and space,39,34
+10,evaluation,39,23
+10,cultural context,39,36
+10,rights and ethics,39,2
+10,human study terms,39,11
+10,longitudinal terms,39,3
+10,quantitative metric terms,39,2
+11,visual recognition,25,4
+11,retrieval,25,1
+11,language and text,25,13
+11,knowledge and provenance,25,2
+11,multimodal,25,6
+11,generation,25,7
+11,visitor interaction,25,12
+11,learning and education,25,4
+11,curatorial work,25,3
+11,accessibility,25,7
+11,embodiment and space,25,4
+11,evaluation,25,22
+11,cultural context,25,19
+11,rights and ethics,25,1
+11,human study terms,25,6
+11,longitudinal terms,25,1
+11,quantitative metric terms,25,6
+12,visual recognition,30,6
+12,retrieval,30,1
+12,language and text,30,3
+12,knowledge and provenance,30,1
+12,multimodal,30,1
+12,generation,30,5
+12,visitor interaction,30,12
+12,learning and education,30,7
+12,curatorial work,30,2
+12,accessibility,30,1
+12,embodiment and space,30,7
+12,evaluation,30,15
+12,cultural context,30,27
+12,rights and ethics,30,10
+12,human study terms,30,3
+12,longitudinal terms,30,0
+12,quantitative metric terms,30,1
+all,visual recognition,276,62
+all,retrieval,276,30
+all,language and text,276,74
+all,knowledge and provenance,276,28
+all,multimodal,276,44
+all,generation,276,64
+all,visitor interaction,276,131
+all,learning and education,276,29
+all,curatorial work,276,29
+all,accessibility,276,28
+all,embodiment and space,276,56
+all,evaluation,276,166
+all,cultural context,276,224
+all,rights and ethics,276,27
+all,human study terms,276,51
+all,longitudinal terms,276,4
+all,quantitative metric terms,276,40

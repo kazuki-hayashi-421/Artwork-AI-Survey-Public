@@ -40,7 +40,8 @@ for k in sorted(usage):
  if not matches and d:matches=[(g,'suggested DOI; identity provisional') for g in suggest.get(d,set())]
  if not matches:matches=[(g,'normalized title; identity provisional') for g in bytitle.get(norm(title),set())]
  for g,b in matches:mapped[g].append((k,b))
- sources.append(dict(key=k,title=title,doi=d,sections=';'.join(sorted(usage[k])),
+ url=field(s,'url') or ('https://doi.org/'+d if d else '')
+ sources.append(dict(key=k,title=title,doi=d,source_url=url,year=field(s,'year'),sections=';'.join(sorted(usage[k])),
   candidate_groups=';'.join(sorted(g for g,b in matches)),match_basis=';'.join(sorted({b for g,b in matches}))))
 def write(n,rows):
  with (ROOT/'data'/n).open('w',encoding='utf-8',newline='') as f:

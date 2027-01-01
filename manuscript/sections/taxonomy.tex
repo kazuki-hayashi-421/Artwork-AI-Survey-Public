@@ -1,6 +1,6 @@
-\section{Integrative Taxonomy}
+\section*{Integrative Taxonomy}
 \label{sec:taxonomy}
-The taxonomy uses four dimensions. Capability identifies the operation, such as recognition, retrieval, local grounding or contextual explanation. Purpose records what a person seeks to do. Connection describes the input, knowledge source, interface and controls. Evaluation identifies which observations were collected. A study can receive several labels, and a system with multiple experiments can require separate records.
+The taxonomy uses four dimensions. Capability identifies the operation, such as recognition, retrieval, local grounding or contextual explanation. Purpose records what a person seeks to do. Connection describes the input, knowledge source, interface and controls. Evaluation identifies which observations were collected. A study can receive several labels, and a system with multiple experiments can require separate records. Table~\ref{tab:taxonomy} summarizes the coding questions.
 
 \begin{table*}[t]
 \centering
@@ -18,7 +18,7 @@ Evaluation & Task metric, source check, expert review, user study, field observa
 \label{tab:taxonomy}
 \end{table*}
 
-The same operation can serve different purposes. Image retrieval can identify a photographed object or suggest a compositionally related work. Identity matching requires the correct object to be in the gallery. Comparative discovery can have several relevant answers, each justified by a different relation. A record should preserve that distinction before interpreting ranking scores.
+Figure~\ref{fig:chain} illustrates how the dimensions can connect within an explanation interface. The same operation can serve different purposes. Image retrieval can identify a photographed object or suggest a compositionally related work. Identity matching requires the correct object to be in the gallery. Comparative discovery can have several relevant answers, each justified by a different relation. A record should preserve that distinction before interpreting ranking scores.
 
 \begin{figure*}[t]
 \centering
@@ -34,3 +34,10 @@ $\leftarrow$ &
 \caption{Evidence chain for a proposed explanation interface. Each link can fail independently and requires its own check.}
 \label{fig:chain}
 \end{figure*}
+
+Table~\ref{tab:empirical-matrix} applies the dimensions to selected examples.
+A label-classification study observes predictions against a catalogue category.
+A study of descriptive labels observes how people view and respond to works.
+The latter can inform the design of a guide, although its intervention does not
+test a generated description. The full illustrative coding, with scope notes,
+is available in the companion data.

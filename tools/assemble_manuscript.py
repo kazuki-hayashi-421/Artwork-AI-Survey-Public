@@ -21,7 +21,7 @@ for p in (source/'sections').glob('*.tex'):
   used.update(x.strip() for x in g.split(','))
 missing=used-entries.keys()
 if missing:raise SystemExit('Missing citation keys: '+', '.join(sorted(missing)))
-repl={'–':'--','—':'---','’':"'",'“':chr(96)*2,'”':"''",'æ':r'{\ae}','Æ':r'{\AE}','ø':r'{\o}','ß':r'{\ss}','ı':r'{\i}'}
+repl={'‐':'-','ł':r'{\l{}}','Ł':r'{\L{}}','–':'--','—':'---','’':"'",'“':chr(96)*2,'”':"''",'æ':r'{\ae}','Æ':r'{\AE}','ø':r'{\o}','ß':r'{\ss}','ı':r'{\i}'}
 accents={'\u0301':"'",'\u0300':chr(96),'\u0302':'^','\u0303':'~','\u0308':'"','\u030c':'v','\u030a':'r','\u0304':'=','\u0327':'c','\u0307':'.','\u030b':'H'}
 def tex(s):
  out=''
@@ -32,7 +32,15 @@ def tex(s):
    out+='{\\'+accents[n[1]]+'{'+n[0]+'}}'
   else:out+=c
  return out
-(source/'references.bib').write_text('\n\n'.join(tex(entries[k]) for k in sorted(used))+'\n',encoding='utf-8')
+result='\n\n'.join(tex(entries[k].replace(r'\&amp;',r'\&')) for k in sorted(used))+'\n'
+blocks=re.split(r'(?m)(?=^@)',result)
+for i,b in enumerate(blocks):
+ if b.startswith('@inproceedings'):
+  b=re.sub(r'(?m)^\s*publisher\s*=.*\n','',b)
+  if re.search(r'(?m)^\s*volume\s*=',b):
+   b=re.sub(r'(?m)^\s*number\s*=.*\n','',b)
+  blocks[i]=b
+(source/'references.bib').write_text(''.join(blocks),encoding='utf-8')
 print('Cited keys:',len(used),'duplicate entries:',len(conflicts))
 with (ROOT/'data/bibliography_merge_notes.csv').open('w',encoding='utf-8',newline='') as f:
  w=csv.writer(f,lineterminator='\n');w.writerow(['key','retained_file','other_file','action'])

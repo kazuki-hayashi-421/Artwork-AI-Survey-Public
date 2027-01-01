@@ -4,7 +4,7 @@ Checked 2027-01-01 JST. This is a targeted synthesis of the Visual Understanding
 
 ## Bibliography and integration
 
-The section uses keys in [Overleaf_ARR_Full/references.bib](../../Overleaf_ARR_Full/references.bib), plus `radford2021clip` from [additions/knowledge.bib](../additions/knowledge.bib) and `ypsilantis2021met` from [additions/section01.bib](../additions/section01.bib). Seven new entries are in [03.bib](03.bib). Include each cited key once when assembling the manuscript bibliography. The section uses natbib's `citep` command. The source studies use different units, tasks and evaluation protocols, so their scores are not pooled.
+The assembled [bibliography](../../manuscript/references.bib) includes the entries from [knowledge](../../manuscript/supplements/extra_knowledge.bib), [section 1](../../manuscript/supplements/extra_section01.bib), and [section 3](../../manuscript/supplements/section_03.bib). The section uses natbib's `citep` command. The source studies use different units, tasks and evaluation protocols, so their scores are not pooled.
 
 The final evaluation recommendations and examples of possible queries are proposals. They carry no measured effect or deployment claim. The section retains the longform distinction between object identification, visual similarity and historical attribution. It extends the existing insert with style and dating, regional grounding, material evidence and collection transfer. The earlier vision insert cites `inamoto2021` and `chen2025`, which were not found in the specified full bibliography. Section 3 uses the separately checked keys `inamoto2021school` and `chen2025paintings` in 03.bib.
 

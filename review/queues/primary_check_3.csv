@@ -1,0 +1,8 @@
+key,title,doi,sections,candidate_groups,match_basis
+atlasC71566564bbab88,{An Augmented Reality Mobile App for Recognizing and Visualizing Museum Exhibits},10.3390/computers14110492,follow_situated,C71566564bbab88,inherited DOI
+atlasCe67fcb19e7c166,{A Systematic Approach for Developing a Robust Artwork Recognition Framework Using Smartphone Cameras},10.3390/a15090305,follow_situated,Ce67fcb19e7c166,inherited DOI
+atlasCf34e28ed15550c,{Lindsey the Tour Guide Robot - Usage Patterns in a Museum Long-Term Deployment},10.1109/ro-man46459.2019.8956329,follow_situated,Cf34e28ed15550c,suggested DOI; identity provisional
+atlasCff32e9bd4b97c0,{Museum Touring Through an Augmented Reality-Enhanced Robotic Assistant: Improving Learnability and Memory Retention},10.1109/mra.2025.3577178,follow_situated,Cff32e9bd4b97c0,inherited DOI
+candC34b7a4f99e4c6d,{AI and Swedish Heritage Organisations: challenges and opportunities},10.1007/s00146-023-01689-y,follow_foundations,C34b7a4f99e4c6d,inherited DOI
+candC715d28cfe781aa,{Ethnic minorities in online museum collections: skews and bias in digital material culture},10.1093/llc/fqaf104,follow_foundations,C715d28cfe781aa,inherited DOI
+candC8af2d9e2acba5c,{Evaluating the ArtBot Guide: A Toolkit for Enhancing Engagement with Digitized Museum Collections},10.1007/s44206-025-00222-6,follow_foundations,C8af2d9e2acba5c,inherited DOI

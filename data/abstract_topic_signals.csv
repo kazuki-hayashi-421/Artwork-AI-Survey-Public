@@ -1,0 +1,576 @@
+candidate_group,doi,abstract_available,sections,signals,basis
+C0103ffff6ce8ec,,False,01;09,,no indexed abstract
+C018d971f2b9959,10.1080/09647775.2026.2764600,True,02;12,visitor interaction; learning and education; evaluation; cultural context,keyword mentions in indexed abstract only
+C01cb34495002f0,,False,03,,no indexed abstract
+C02d0409cebbb10,10.1007/978-3-642-31588-6_55,False,02;10,,no indexed abstract
+C033e764f693fcf,,False,05;06,,no indexed abstract
+C03bbe794385846,,False,07,,no indexed abstract
+C03c9c1d37ad9fc,10.1080/00043079.2024.2296269,True,01;03,cultural context,keyword mentions in indexed abstract only
+C0415ea3a35a3af,10.1371/journal.pone.0248414,True,03,visual recognition; retrieval; evaluation; cultural context,keyword mentions in indexed abstract only
+C044a66f81e0acc,10.1145/3805622.3810730,True,05,retrieval; language and text; multimodal; generation; evaluation; cultural context; quantitative metric terms,keyword mentions in indexed abstract only
+C046a6901cf1b58,,False,01,,no indexed abstract
+C055632fd91b578,10.1109/tpami.2011.203,True,03,cultural context,keyword mentions in indexed abstract only
+C05cfe23ea0db53,10.1007/978-3-030-95531-1_24,False,06;08,,no indexed abstract
+C062ab4081bfd19,10.3390/fi14070212,True,01;05,retrieval; multimodal; evaluation,keyword mentions in indexed abstract only
+C06753ee8cb1d0d,10.3390/computers10090105,True,05;07,retrieval; language and text; multimodal; evaluation; cultural context,keyword mentions in indexed abstract only
+C067be027c5de38,,False,03,,no indexed abstract
+C074170311d1972,,False,07,,no indexed abstract
+C07d17e48c48eff,,False,04;09,,no indexed abstract
+C08f1a9be22e15c,10.1109/access.2023.3280639,True,01;12,evaluation; cultural context,keyword mentions in indexed abstract only
+C0937083c17f8de,,False,06;08,,no indexed abstract
+C0a27777f64bfa9,,False,01,,no indexed abstract
+C0a9171343b6088,10.1016/j.knosys.2022.108859,True,02;04;06,visual recognition; retrieval; language and text; knowledge and provenance,keyword mentions in indexed abstract only
+C0afa7c1839f5fa,10.1007/s00530-026-02494-5,True,02;06;07,generation; visitor interaction; curatorial work; evaluation; cultural context; human study terms; quantitative metric terms,keyword mentions in indexed abstract only
+C0b1d6afb8d8898,,False,07,,no indexed abstract
+C0b65276bc3a3cc,10.3390/app11167420,True,08,visitor interaction; learning and education; embodiment and space; cultural context; human study terms,keyword mentions in indexed abstract only
+C0b852faa2095a7,10.18653/2026.aacl-long.182,True,05;06,visual recognition; language and text; multimodal; evaluation; quantitative metric terms,keyword mentions in indexed abstract only
+C0c5ffffac3d6b8,,False,05;06,,no indexed abstract
+C0c7627c1b1ed9c,10.1007/978-3-031-93753-8_5,True,01;10,knowledge and provenance; accessibility; cultural context; rights and ethics,keyword mentions in indexed abstract only
+C0c85ee0bfc81bb,10.1007/978-3-031-91572-7_8,False,05,,no indexed abstract
+C0c92a8c9232a45,10.63317/4r9wp8vxcupo,True,01,cultural context,keyword mentions in indexed abstract only
+C0c97847c9a2b5f,,False,04;05,,no indexed abstract
+C0cc298fdaeb51c,10.1016/j.cag.2021.07.010,False,01,,no indexed abstract
+C0d21fa058f6d0c,,False,05,,no indexed abstract
+C0da722cc72e34a,,False,03,,no indexed abstract
+C0dcfc9339124e9,,False,01,,no indexed abstract
+C0e6cb562ebc75f,,False,01;04,,no indexed abstract
+C0e95592f1fb915,10.1007/s00146-024-01995-z,True,07;10,visitor interaction; curatorial work; embodiment and space; evaluation; cultural context,keyword mentions in indexed abstract only
+C0eb42944d5593c,10.5117/9789048567638/ahm.2024.005,True,01,accessibility; cultural context,keyword mentions in indexed abstract only
+C0f041ae652f4e6,,False,02,,no indexed abstract
+C0f1e8cc527f076,10.1016/j.ijhcs.2025.103469,True,02;05;07;11,language and text; multimodal; visitor interaction; accessibility; evaluation; cultural context,keyword mentions in indexed abstract only
+C10d105b35e4f66,10.1145/3807498,True,05;06,visual recognition; language and text; multimodal; generation; visitor interaction; evaluation,keyword mentions in indexed abstract only
+C10d28dc9664ce7,10.3389/frobt.2023.1323675,True,10,visitor interaction; embodiment and space; evaluation,keyword mentions in indexed abstract only
+C11e6c8be563bc2,10.1038/s41597-024-03661-x,True,06;08;11,generation; evaluation; quantitative metric terms,keyword mentions in indexed abstract only
+C12173b80a1f8c5,10.1093/llc/fqag046,True,01,knowledge and provenance; visitor interaction; curatorial work; cultural context,keyword mentions in indexed abstract only
+C12467ac38b4978,10.1177/02762374211011740,True,02,visitor interaction; cultural context,keyword mentions in indexed abstract only
+C126e7f62699aee,10.1145/3769534.3769605,True,09,curatorial work; rights and ethics; human study terms,keyword mentions in indexed abstract only
+C1304e54c2a64d3,,False,02;10,,no indexed abstract
+C14254ea52139b5,,False,10,,no indexed abstract
+C1443439ba8eb46,10.1109/ismar62088.2024.00042,True,07;08,language and text; generation; visitor interaction; learning and education; accessibility; embodiment and space; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+C158dd42f9490d0,10.1007/978-3-032-39385-2_9,False,06,,no indexed abstract
+C1599df01f7f59f,,False,08,,no indexed abstract
+C15e43d946ed6e1,,False,02;10,,no indexed abstract
+C16a07014fb6828,10.1007/978-3-030-11012-3_52,False,04;05,,no indexed abstract
+C173f67a77e8363,,False,05;06,,no indexed abstract
+C17598894c41ba7,10.1007/978-981-96-0865-2_1,False,01,,no indexed abstract
+C17a74eb5edfacb,,False,01;02;07,,no indexed abstract
+C17e5579cc06b38,10.1145/3347317.3357239,True,03,visual recognition; cultural context,keyword mentions in indexed abstract only
+C18206cce6f9726,,False,01;12,,no indexed abstract
+C186e5e9e465b8d,,False,01,,no indexed abstract
+C187c9fb53b9ab4,10.1038/s40494-025-01949-8,True,03,visual recognition; evaluation; cultural context; quantitative metric terms,keyword mentions in indexed abstract only
+C189cc277820384,10.1016/j.chb.2024.108407,True,01;12,visitor interaction; learning and education; curatorial work; accessibility; cultural context,keyword mentions in indexed abstract only
+C1906b73bc65095,10.3389/fncom.2017.00102,True,03,visual recognition; visitor interaction; evaluation; cultural context,keyword mentions in indexed abstract only
+C1a07d3df520e8b,,False,01;12,,no indexed abstract
+C1afbcec326f3f7,,False,03,,no indexed abstract
+C1b13ee88644950,10.3390/electronics10030297,True,02;05,multimodal; visitor interaction; accessibility; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+C1bac953acc4780,,False,03;06,,no indexed abstract
+C1d1e7a05d82bcf,,False,02;08,,no indexed abstract
+C1d2bea0e0e2f13,10.1016/j.future.2017.07.007,False,01;07,,no indexed abstract
+C1dad5c84bab9fe,10.1109/ictc71249.2026.11797074,True,01;06,retrieval; language and text; generation; evaluation; cultural context; longitudinal terms,keyword mentions in indexed abstract only
+C1df37a3784b50c,10.1007/s10796-012-9345-1,False,02;07,,no indexed abstract
+C1e48e411205dc5,10.1109/iccvw69036.2025.00761,True,01;05;11,language and text; multimodal; generation; evaluation; cultural context,keyword mentions in indexed abstract only
+C1e7f94e334eb76,10.1609/aaai.v37i13.27070,True,02;08,generation; visitor interaction; evaluation; cultural context,keyword mentions in indexed abstract only
+C1f38273bd92357,10.1007/978-3-030-30796-7_3,False,01;04;09,,no indexed abstract
+C204d8b6142a811,,False,01,,no indexed abstract
+C20973d3f42f9bb,,False,01,,no indexed abstract
+C21b8ebf4a13966,,False,09,,no indexed abstract
+C21fc00920db1be,,False,01,,no indexed abstract
+C222a9b7e9d4212,,False,01,,no indexed abstract
+C22b14d1c122ee2,10.3115/v1/w14-2518,True,04,,keyword mentions in indexed abstract only
+C22d5af4355e11a,,False,10,,no indexed abstract
+C23eb8d04e7fe12,,False,02;08,,no indexed abstract
+C249b6a51e587f7,,False,02;07,,no indexed abstract
+C249cacb1eb6925,,False,01;12,,no indexed abstract
+C24a6517620591f,10.1017/alj.2025.6,True,04,knowledge and provenance; curatorial work; cultural context,keyword mentions in indexed abstract only
+C2638bd763f966b,10.3390/jimaging8080215,True,03,visual recognition; language and text; generation; evaluation,keyword mentions in indexed abstract only
+C26873fb81cb144,,False,04;09,,no indexed abstract
+C26a02818abe55d,,False,01,,no indexed abstract
+C27bf9680e2a4c6,10.3390/computers14050191,True,02;12,visitor interaction; embodiment and space; cultural context; rights and ethics,keyword mentions in indexed abstract only
+C2829ce43e06c74,,False,06,,no indexed abstract
+C2862756f99047c,,False,10;11,,no indexed abstract
+C296d38dd08bf92,10.21236/ada352295,False,10,,no indexed abstract
+C29e6cc34fcab00,10.1108/jd-09-2022-0207,True,03;04,visual recognition; knowledge and provenance; evaluation; cultural context,keyword mentions in indexed abstract only
+C2a105620d954fd,10.1609/aaai.v32i1.11313,True,03,visual recognition; evaluation; quantitative metric terms,keyword mentions in indexed abstract only
+C2a5d430ff5c94e,,False,10,,no indexed abstract
+C2bf3cc05a06155,10.1016/j.inffus.2023.101811,False,02;05,,no indexed abstract
+C2c0c96981dccba,10.24963/ijcai.2024/848,True,05;06,language and text; knowledge and provenance; multimodal; generation; evaluation,keyword mentions in indexed abstract only
+C2c311cacbbecef,,False,04;06,,no indexed abstract
+C2c553d5edd5729,10.1080/09647775.2024.2312579,True,02,visitor interaction; embodiment and space; evaluation; cultural context,keyword mentions in indexed abstract only
+C2cc45a2fcf3621,,False,01;06;09;11,,no indexed abstract
+C2cfa40deeafce9,10.18653/v1/2025.emnlp-main.245,True,01,visual recognition; language and text; evaluation,keyword mentions in indexed abstract only
+C2d145801e723ad,,False,10,,no indexed abstract
+C2d3198c4692f73,10.2139/ssrn.7240728,False,07,,no indexed abstract
+C2d84352f0086b1,,False,01;08,,no indexed abstract
+C2f2aee1bd05210,,False,07;10,,no indexed abstract
+C2f9eaef77b99f7,10.5220/0003889303630372,True,02;06;07,visitor interaction; curatorial work; cultural context,keyword mentions in indexed abstract only
+C301716f4456f9e,10.1080/19345747.2015.1086915,True,02;11,learning and education; evaluation; cultural context,keyword mentions in indexed abstract only
+C30511b250ea216,,False,02;03,,no indexed abstract
+C306c254332ebf7,10.1145/3706599.3706660,True,10,visitor interaction; embodiment and space; cultural context,keyword mentions in indexed abstract only
+C310a8046f513e3,,False,02;07;10,,no indexed abstract
+C3130ef2b38fa2b,,False,06;08,,no indexed abstract
+C318f11ed0805e5,10.1007/11550617_28,False,08;11,,no indexed abstract
+C3257420676e458,,False,08,,no indexed abstract
+C32bf0194536b38,10.1109/iccv48922.2021.00537,True,04;05,language and text; generation; evaluation; cultural context,keyword mentions in indexed abstract only
+C334acc116aeb4d,10.1080/09647775.2021.1873827,True,01;03;12,evaluation; cultural context; rights and ethics; human study terms,keyword mentions in indexed abstract only
+C337871f5e6cc51,,False,09,,no indexed abstract
+C34b7a4f99e4c6d,10.1007/s00146-023-01689-y,True,01;09;12,cultural context; human study terms,keyword mentions in indexed abstract only
+C350f2c01bac80f,10.5244/c.28.122,True,03,visual recognition; retrieval; evaluation,keyword mentions in indexed abstract only
+C355e065562d088,10.1080/08839510802715159,True,09,curatorial work; evaluation; cultural context,keyword mentions in indexed abstract only
+C356aa988154a9a,,False,07,,no indexed abstract
+C359402ed9088fe,10.1109/tetci.2024.3359038,True,03,evaluation; cultural context,keyword mentions in indexed abstract only
+C35b85ff98feccc,,False,07,,no indexed abstract
+C3613a8da05d49e,10.1016/j.caeai.2024.100297,True,02;05;06,language and text; multimodal; generation; learning and education; accessibility; evaluation,keyword mentions in indexed abstract only
+C36db16555891a5,,False,03,,no indexed abstract
+C37719307ee3e60,10.1016/j.robot.2023.104561,True,07;10,visitor interaction; embodiment and space; evaluation; cultural context,keyword mentions in indexed abstract only
+C37e55c34557316,10.1186/s40494-024-01253-x,True,03,generation; visitor interaction; evaluation; cultural context,keyword mentions in indexed abstract only
+C384f6353198839,10.1007/s11257-019-09224-9,True,01;02;09,visitor interaction; evaluation; cultural context,keyword mentions in indexed abstract only
+C3933a11ef54c5b,,False,03,,no indexed abstract
+C394cf6dd13ce4f,10.1145/3544548.3581220,True,02;10,visitor interaction; accessibility; embodiment and space; cultural context; human study terms,keyword mentions in indexed abstract only
+C39901b6578c74b,10.1108/lhtn-03-2026-0043,True,09,generation; curatorial work; cultural context; rights and ethics,keyword mentions in indexed abstract only
+C39ab2b3081e6e7,10.1109/cvprw67362.2025.00203,True,03,visual recognition; evaluation; quantitative metric terms,keyword mentions in indexed abstract only
+C3a640d494b67c5,,False,04;11,,no indexed abstract
+C3a89ed1ef4ba5e,10.1016/j.ijhcs.2024.103403,False,07,,no indexed abstract
+C3b0eb662217c72,,False,07;10,,no indexed abstract
+C3bcc669cd2762e,10.3389/frobt.2026.1765950,True,10;12,visitor interaction; learning and education; embodiment and space; cultural context; rights and ethics,keyword mentions in indexed abstract only
+C3c763daeff245c,10.1007/s10462-024-11051-3,True,12,visual recognition; generation; rights and ethics,keyword mentions in indexed abstract only
+C3d2e619a9e246e,10.31664/zu.2024.114.07,True,04,knowledge and provenance,keyword mentions in indexed abstract only
+C3d677145515588,,False,01;05;11,,no indexed abstract
+C3e60e8866bc42d,,False,02,,no indexed abstract
+C3e6c6fcbb87764,10.1145/3623809.3623958,True,07;11,visitor interaction; evaluation,keyword mentions in indexed abstract only
+C3f02094ce00cad,,False,04;07;08,,no indexed abstract
+C3f4ee7fa9f11a6,,False,01;11,,no indexed abstract
+C3fa652ec134fea,10.1017/s0890060421000317,True,02;07,visitor interaction; cultural context; rights and ethics,keyword mentions in indexed abstract only
+C4092a08e7795ab,10.1016/j.dib.2025.111811,True,11,evaluation; quantitative metric terms,keyword mentions in indexed abstract only
+C419b33eb2966cc,10.3758/s13428-022-01857-w,False,07,,no indexed abstract
+C41a67485528bed,,False,02;10,,no indexed abstract
+C41df1490c0f2da,10.3390/electronics13214207,True,05,language and text; multimodal; generation; evaluation,keyword mentions in indexed abstract only
+C420d7caf69c130,,False,02;12,,no indexed abstract
+C42b69012f8ad48,10.1109/cvpr46437.2021.01140,True,05,visual recognition; language and text,keyword mentions in indexed abstract only
+C432cb41b9bb2c0,10.1080/09647775.2025.2467703,True,02;09,visitor interaction; curatorial work; cultural context; rights and ethics,keyword mentions in indexed abstract only
+C4331c0f5d28b42,10.11591/ijict.v15i3.pp955-966,True,08;12,visitor interaction; cultural context,keyword mentions in indexed abstract only
+C438f78a8c36b01,10.1109/cvpr54509.2026.03805,True,06,multimodal; evaluation; quantitative metric terms,keyword mentions in indexed abstract only
+C4431857e2406f7,,False,01,,no indexed abstract
+C4476d59d0179c4,10.1145/3590773,True,01;05;11,language and text; multimodal; visitor interaction; cultural context,keyword mentions in indexed abstract only
+C44fb20e2e03c92,,False,01,,no indexed abstract
+C45a79f628a2da6,10.1038/s40494-025-02219-3,True,04;06,retrieval; language and text; knowledge and provenance; generation; evaluation; cultural context; quantitative metric terms,keyword mentions in indexed abstract only
+C45d85293e1cf43,10.1145/3458885,True,03;11,visual recognition; learning and education; evaluation; quantitative metric terms,keyword mentions in indexed abstract only
+C45ea01b8847a96,10.1016/j.ifacol.2024.07.171,True,01;02;12,learning and education; embodiment and space; cultural context,keyword mentions in indexed abstract only
+C466f470dc5865e,10.1016/j.neucom.2022.01.068,False,05,,no indexed abstract
+C468b57565619f8,,False,03,,no indexed abstract
+C48f97f549bf229,10.1016/j.compedu.2013.09.022,False,02;07,,no indexed abstract
+C4950f84a8f6743,,False,01,,no indexed abstract
+C4b95c555f9a4a5,,False,10,,no indexed abstract
+C4c1ef09ead69dc,10.1007/978-3-642-33197-8_25,False,02;07,,no indexed abstract
+C4cb0727e852994,10.63317/25iquvgrz7cb,True,01;04,knowledge and provenance; cultural context,keyword mentions in indexed abstract only
+C4d88e67fc9073d,10.1145/3719160.3736626,True,06;08,language and text; generation; cultural context; human study terms,keyword mentions in indexed abstract only
+C4d99bd6de585e7,10.1007/978-3-032-11317-7_43,False,01;05;06,,no indexed abstract
+C4dc130a8b3c2db,,False,02;09,,no indexed abstract
+C4dddd6a58d5dd1,,False,03,,no indexed abstract
+C4eab1ec0c6f78c,,False,01;12,,no indexed abstract
+C4ebac14c984247,10.1145/3706598.3713533,True,09;10,visitor interaction; accessibility; embodiment and space; evaluation; cultural context; human study terms; longitudinal terms,keyword mentions in indexed abstract only
+C4edd9cfad75013,10.69500/m.115,True,09,retrieval; curatorial work; evaluation; cultural context,keyword mentions in indexed abstract only
+C4f1b2b2b3ecd66,10.3390/technologies10010002,True,03,visual recognition; evaluation; quantitative metric terms,keyword mentions in indexed abstract only
+C4f9b65e0da5692,10.1038/s40494-026-02902-z,True,01,visual recognition; language and text; generation; embodiment and space; cultural context,keyword mentions in indexed abstract only
+C5163911ef49f81,,False,08,,no indexed abstract
+C51dae84b4bf10a,10.1007/s00779-024-01816-6,True,01;03;10,cultural context,keyword mentions in indexed abstract only
+C52d87edee9b01a,10.1145/3664647.3681656,True,05;06,visual recognition; retrieval; multimodal; generation; evaluation; cultural context,keyword mentions in indexed abstract only
+C531dbe81544d6a,10.1371/journal.pone.0266856,True,02,language and text; visitor interaction; evaluation; cultural context,keyword mentions in indexed abstract only
+C535bfd7f20afc9,,False,07,,no indexed abstract
+C53c90e45a0c785,10.16910/jemr.13.2.6,True,07,visitor interaction; cultural context; human study terms,keyword mentions in indexed abstract only
+C53d36f0a220bd8,,False,01,,no indexed abstract
+C5530914cfd1bbe,10.5220/0002158903460349,True,02;08,visitor interaction; learning and education; cultural context,keyword mentions in indexed abstract only
+C55cc3c6b6ab5da,,False,01;11,,no indexed abstract
+C55d0cae5948143,10.1155/2022/9188356,True,03;07,visual recognition; embodiment and space; evaluation,keyword mentions in indexed abstract only
+C56a003a42738a5,10.1177/0276237418790917,True,02;11,language and text; learning and education; curatorial work; evaluation,keyword mentions in indexed abstract only
+C56e4d682964d20,,False,01,,no indexed abstract
+C5713d0ef498b1a,10.1111/cgf.12668,True,01;12,visual recognition; evaluation; cultural context,keyword mentions in indexed abstract only
+C57c826e40d6577,,False,01;04,,no indexed abstract
+C57d8bd4cf5e5f5,,False,01;06;07,,no indexed abstract
+C57ea4011b0da52,,False,02,,no indexed abstract
+C58950741b0e35c,10.1155/2014/876439,True,10,embodiment and space; evaluation; cultural context,keyword mentions in indexed abstract only
+C58a52f424bd5c6,10.1108/arch-05-2024-0206,True,02,generation; visitor interaction; embodiment and space; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+C5910b149fdb832,10.55121/card.v5i2.680,True,02,language and text; visitor interaction; cultural context; human study terms,keyword mentions in indexed abstract only
+C5920093b7c87bd,10.53269/9780865593152/06,True,04;09,knowledge and provenance; cultural context,keyword mentions in indexed abstract only
+C5936e3feb5d9ac,10.1088/1757-899x/949/1/012074,True,01;05,multimodal; visitor interaction; embodiment and space; cultural context,keyword mentions in indexed abstract only
+C597ecccb3c979f,10.1080/01973762.2021.1928864,True,01,language and text; curatorial work; cultural context; rights and ethics,keyword mentions in indexed abstract only
+C5a09e7dac92dec,10.1145/3631700.3664874,True,06;08,language and text; generation; visitor interaction; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+C5b130fd62f5e19,,False,03;09,,no indexed abstract
+C5b407437d54e0c,,False,01;12,,no indexed abstract
+C5b541da0034d36,10.1080/01973762.2024.2362466,True,01,cultural context; rights and ethics,keyword mentions in indexed abstract only
+C5b74d056f1fab3,,False,03,,no indexed abstract
+C5b944d3d9817d5,10.1007/978-3-319-91584-5_13,False,02;07,,no indexed abstract
+C5bb1e446ebacaf,10.3390/arts13050138,True,09,cultural context,keyword mentions in indexed abstract only
+C5c1a5f91bde2ed,10.1145/3594724,True,04,visual recognition; knowledge and provenance; evaluation; cultural context,keyword mentions in indexed abstract only
+C5c2a864377492a,,False,03,,no indexed abstract
+C5c92634e3e7b73,,False,09,,no indexed abstract
+C5c9d685985b8bc,,False,04;06,,no indexed abstract
+C5cb25e83725ffe,10.3389/frobt.2020.00116,True,10,visitor interaction; embodiment and space; cultural context; longitudinal terms,keyword mentions in indexed abstract only
+C5cf009007ca4f4,,False,02;07,,no indexed abstract
+C5d4549941eb0d4,10.3389/fpsyg.2020.00569,True,07,language and text; visitor interaction; cultural context,keyword mentions in indexed abstract only
+C5d85829345cf76,10.1007/978-3-031-60635-9_4,False,04,,no indexed abstract
+C5d9549eb7ab32e,10.1016/j.lcsi.2015.05.002,False,07;10,,no indexed abstract
+C5da35335bb07b9,10.1017/aap.2018.32,True,01;12,visitor interaction; embodiment and space; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+C5da7de0e86d29f,,False,05,,no indexed abstract
+C5e155361708b44,10.1108/jd-02-2024-0031,True,01;09,visitor interaction; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+C5e3be373cffed9,10.1007/s13735-019-00189-4,True,03,visual recognition; retrieval; language and text; knowledge and provenance; evaluation,keyword mentions in indexed abstract only
+C5e5992fe866402,10.1145/3196709.3196786,True,02;07,visitor interaction; cultural context,keyword mentions in indexed abstract only
+C5eb942e13b1aee,,False,07,,no indexed abstract
+C60086b3d13b608,,False,01,,no indexed abstract
+C60809e49130bae,10.31804/2542-1816-2020-4-3-169-177,False,01,,no indexed abstract
+C6095f9cd963afb,10.1109/roman.2009.5326326,True,10,multimodal; visitor interaction; embodiment and space; evaluation; cultural context,keyword mentions in indexed abstract only
+C60a2ec0f396c7f,10.1007/978-3-031-28993-4_16,False,06;08,,no indexed abstract
+C61f89ce1d23f84,10.1109/eusipco.2016.7760382,True,03,visual recognition; evaluation,keyword mentions in indexed abstract only
+C622bb0e79e4143,10.1108/jsm-05-2023-0183,True,10,visitor interaction; embodiment and space; cultural context,keyword mentions in indexed abstract only
+C62a20a86498389,10.1016/j.actpsy.2014.11.004,False,02,,no indexed abstract
+C62cc76728dc154,,False,01;09,,no indexed abstract
+C63e22b56dc5ba9,10.1016/j.engappai.2025.111794,False,12,,no indexed abstract
+C64067773e69710,,False,06,,no indexed abstract
+C64430854edd49f,,False,03,,no indexed abstract
+C6485f556fa7396,,False,09,,no indexed abstract
+C64bc04366e2509,10.1016/j.engappai.2022.105734,False,02;03,,no indexed abstract
+C64c14672dce0b1,,False,01;02;05;06;11,,no indexed abstract
+C64de636cba6240,,False,02,,no indexed abstract
+C65abaa36909c29,,False,08,,no indexed abstract
+C6622e66f8cde18,10.1145/1978942.1979075,True,07,visitor interaction; evaluation; cultural context,keyword mentions in indexed abstract only
+C6624d24441f783,10.1016/j.evalprogplan.2024.102405,False,09,,no indexed abstract
+C66460a2da7afa2,10.3390/jimaging7080123,True,04;05,visual recognition; language and text; multimodal; generation; evaluation; cultural context,keyword mentions in indexed abstract only
+C6697b482ee64c8,10.1177/17298814211066740,True,10;12,visitor interaction; learning and education; embodiment and space; evaluation; cultural context,keyword mentions in indexed abstract only
+C66b2e6aa0f4a80,,False,02,,no indexed abstract
+C6755068c38adc3,10.1109/wacv61041.2025.00723,True,11,language and text; knowledge and provenance; evaluation; cultural context,keyword mentions in indexed abstract only
+C67f3555f03f42a,10.37599/ceviri.1791606,True,11,language and text; generation; visitor interaction; accessibility; evaluation; cultural context,keyword mentions in indexed abstract only
+C68084a4812ace1,,False,01,,no indexed abstract
+C688ef7ffa4a92c,,False,04,,no indexed abstract
+C690ce5ba31bc4d,,False,02;07,,no indexed abstract
+C691e0834402838,10.1007/978-3-031-71710-9_18,False,06,,no indexed abstract
+C693bfbb8a6b1b5,10.1111/cura.12181,True,02,evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+C694fc077a587ab,,False,02;08,,no indexed abstract
+C6979b91e54d32f,10.3390/su12176958,True,07;08,visitor interaction; accessibility; evaluation; cultural context,keyword mentions in indexed abstract only
+C69d7c31c1688a8,,False,09,,no indexed abstract
+C6ab38f66f14363,,False,06;09,,no indexed abstract
+C6b04deb00fe5d3,,False,01,,no indexed abstract
+C6b2e6ac6d76b1a,10.1111/cura.12041,True,02,visitor interaction; cultural context,keyword mentions in indexed abstract only
+C6b316dc4102be5,10.1109/icpr.1998.711107,True,03,visual recognition,keyword mentions in indexed abstract only
+C6b6e3011e1971a,,False,01;09,,no indexed abstract
+C6c15b029824977,10.1145/3706599.3720181,True,06,language and text; generation; accessibility; evaluation; cultural context,keyword mentions in indexed abstract only
+C6c2899e5dec8dd,,False,09,,no indexed abstract
+C6c394b083018fa,10.1145/2157689.2157766,True,10,visitor interaction; embodiment and space; human study terms,keyword mentions in indexed abstract only
+C6c4812b52bde7d,10.1109/mcg.2025.3529981,True,10,generation; visitor interaction; learning and education; embodiment and space; evaluation; cultural context,keyword mentions in indexed abstract only
+C6c854f8b36972b,10.1007/978-3-319-16178-5_5,False,03,,no indexed abstract
+C6c8d76afb79739,10.1155/2022/4520913,True,03,visual recognition; evaluation; quantitative metric terms,keyword mentions in indexed abstract only
+C6d319d0593db34,10.1007/s10984-016-9222-9,True,02,learning and education; embodiment and space; evaluation; cultural context,keyword mentions in indexed abstract only
+C6d54a4eeae9f15,10.1037/aca0000049,False,02;07,,no indexed abstract
+C6da41273452af5,,False,04;11,,no indexed abstract
+C6f406b70948a40,,False,08,,no indexed abstract
+C6f6de0389cbf7a,10.1186/s40494-024-01471-3,True,06,evaluation; cultural context; rights and ethics,keyword mentions in indexed abstract only
+C6fb4b04209e203,10.1186/s40494-023-01094-0,True,02;03,visual recognition; knowledge and provenance; evaluation; cultural context; quantitative metric terms,keyword mentions in indexed abstract only
+C70863bfc667ea7,,False,07,,no indexed abstract
+C70bb59731595b7,,False,03;11,,no indexed abstract
+C70c9cafc2547b6,10.1145/3485844,True,02;04;09,visual recognition; language and text; curatorial work; cultural context,keyword mentions in indexed abstract only
+C70ffb88b4a7088,10.1186/s40494-024-01370-7,True,03,language and text; multimodal; generation; visitor interaction; human study terms,keyword mentions in indexed abstract only
+C714e26dddfd590,10.70891/jair.2024.110005,True,01;12,cultural context,keyword mentions in indexed abstract only
+C7153fdc7b79cf2,10.63317/4cj6jyq8j2q3,True,01,language and text; evaluation; cultural context,keyword mentions in indexed abstract only
+C71566564bbab88,10.3390/computers14110492,True,10,visual recognition; visitor interaction; learning and education; accessibility; embodiment and space; evaluation; cultural context; quantitative metric terms,keyword mentions in indexed abstract only
+C715d28cfe781aa,10.1093/llc/fqaf104,True,01,curatorial work; cultural context; rights and ethics,keyword mentions in indexed abstract only
+C7240608c234624,,False,07,,no indexed abstract
+C72b128d62bab68,10.1080/10598650.2026.2714333,True,02,generation; visitor interaction; accessibility; evaluation; cultural context,keyword mentions in indexed abstract only
+C72f572fd855ad3,10.1111/cgf.14473,True,03,,keyword mentions in indexed abstract only
+C72fd08fbca33f4,10.5391/jkiis.2025.35.5.440,True,06,retrieval; language and text; generation; evaluation; cultural context,keyword mentions in indexed abstract only
+C731b7649022bfa,,False,04,,no indexed abstract
+C7378a7a18a447c,10.1145/3849813,True,01;02,visual recognition; language and text; visitor interaction; curatorial work; embodiment and space; cultural context,keyword mentions in indexed abstract only
+C73ae808ff6d5a6,10.3390/systems14080954,True,09,language and text; generation; cultural context; rights and ethics,keyword mentions in indexed abstract only
+C74161303081fca,10.1016/j.pragma.2009.12.023,False,07;10,,no indexed abstract
+C7457770a5f3dc6,10.1016/j.patrec.2020.09.015,False,01;03;06;11,,no indexed abstract
+C75d3779781a7d3,10.1080/10447318.2015.1033912,True,07,visitor interaction; evaluation; cultural context,keyword mentions in indexed abstract only
+C75e2b3b0ee77a4,10.1109/toh.2015.2460253,True,10,visitor interaction; accessibility; embodiment and space; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+C76380abf13248e,10.1002/ail2.23,True,01;02;04;09,retrieval; language and text; knowledge and provenance; curatorial work; cultural context; quantitative metric terms,keyword mentions in indexed abstract only
+C777651c679d684,,False,07;10;11,,no indexed abstract
+C77ca8b12e5ccbd,10.1145/3575865,True,02;04,retrieval; language and text; multimodal; evaluation; cultural context,keyword mentions in indexed abstract only
+C7847fd49bce2ce,,False,02,,no indexed abstract
+C78961c40094667,10.18653/v1/2024.acl-short.65,True,05;06,visual recognition; language and text; multimodal; generation; evaluation,keyword mentions in indexed abstract only
+C789ddc7231ab94,,False,03,,no indexed abstract
+C78b6e0c2fa3ec0,,False,10,,no indexed abstract
+C79456dd5351fc1,,False,01;10,,no indexed abstract
+C79531d1d47f0ab,10.1016/j.pmcj.2023.101797,False,01;08,,no indexed abstract
+C796d5d8cdbb138,10.1016/j.lcsi.2018.03.008,False,02;07,,no indexed abstract
+C79a02ab23d2dbb,,False,09,,no indexed abstract
+C7a04e3ab124025,,False,07,,no indexed abstract
+C7a2b5cd3e5db8b,,False,01;09,,no indexed abstract
+C7b1bbd483b0365,,False,01,,no indexed abstract
+C7b8086360f9bdf,,False,08;09,,no indexed abstract
+C7c4b2bf009de19,,False,08,,no indexed abstract
+C7c6aa18271886d,,False,01,,no indexed abstract
+C7c7b9422c7b3b5,,False,02;07,,no indexed abstract
+C7cd56e80878e71,10.1007/978-3-642-38288-8_40,False,04,,no indexed abstract
+C7d9479cadcd8b0,10.1007/s00146-025-02361-3,True,12,generation; cultural context; rights and ethics,keyword mentions in indexed abstract only
+C7dc9bcdfa833dc,,False,02;07,,no indexed abstract
+C7e052e0dd84dd7,,False,06;08,,no indexed abstract
+C7e72c00d7a949b,10.1109/tcss.2022.3223539,True,04;05;11,language and text; evaluation,keyword mentions in indexed abstract only
+C7e8bb196895939,10.1007/s00530-023-01178-8,False,05,,no indexed abstract
+C81661d47ee3c4c,10.1111/jade.12469,True,02,visitor interaction; learning and education; cultural context,keyword mentions in indexed abstract only
+C81e84d9751028b,,False,02,,no indexed abstract
+C82137ae737e2f7,10.1007/s11042-019-08547-4,False,03,,no indexed abstract
+C82b5e846b86f97,10.1117/12.872256,True,03,curatorial work; cultural context,keyword mentions in indexed abstract only
+C8329110e369078,10.3390/digital2010002,True,07;10,visitor interaction; learning and education; embodiment and space; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+C8369b671394180,10.15187/adr.2022.11.35.4.309,False,02;07,,no indexed abstract
+C836dc2c02f5cb2,10.1080/0907676x.2022.2046816,True,07,visitor interaction; accessibility; cultural context; human study terms,keyword mentions in indexed abstract only
+C8404b82fbc3cf3,10.18653/v1/2025.lm4uc-1.6,True,01;05;06,language and text; multimodal; generation; cultural context,keyword mentions in indexed abstract only
+C84822d6d1c784a,10.1016/j.copsyc.2026.102360,True,02;07,language and text; generation; visitor interaction; evaluation; cultural context,keyword mentions in indexed abstract only
+C853378559a80bd,10.1145/2964284.2967299,True,02;03,visual recognition; retrieval; evaluation; quantitative metric terms,keyword mentions in indexed abstract only
+C855f715bdf92dd,10.5220/0010390606220629,True,04;05,visual recognition; retrieval; language and text; multimodal; evaluation; cultural context,keyword mentions in indexed abstract only
+C86a84d62a6cc07,10.2307/1494877,True,02,visitor interaction; cultural context,keyword mentions in indexed abstract only
+C86e389bd121a78,,False,07,,no indexed abstract
+C87481a6c05c914,10.1016/j.imavis.2021.104125,False,03,,no indexed abstract
+C87d5cf937826c8,10.1080/09647775.2025.2562854,True,09,curatorial work; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+C887fed82cfab7f,10.83983/icct2026.1715,True,11,visual recognition; evaluation; cultural context; quantitative metric terms,keyword mentions in indexed abstract only
+C88ebf1f830bf80,,False,03,,no indexed abstract
+C8971c25e2c00df,10.1080/10645578.2018.1503873,True,02,generation; visitor interaction; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+C89cbfccabe1cc9,10.3390/rs18040628,True,01;02;12,visual recognition; cultural context,keyword mentions in indexed abstract only
+C89e2b8b44e0b8d,10.7717/peerj-cs.2303,True,03,visual recognition; learning and education; evaluation; cultural context; quantitative metric terms,keyword mentions in indexed abstract only
+C8a576bffd69bb6,10.1145/3313831.3376357,True,07,visitor interaction; cultural context,keyword mentions in indexed abstract only
+C8aeea8f029a873,10.1109/ismar67309.2025.00021,True,08,visitor interaction; cultural context; human study terms,keyword mentions in indexed abstract only
+C8af2d9e2acba5c,10.1007/s44206-025-00222-6,True,01;06,visitor interaction; curatorial work; embodiment and space; cultural context,keyword mentions in indexed abstract only
+C8b6872bbbf3ad7,,False,01;08,,no indexed abstract
+C8b9fea39cfa7f0,,False,07,,no indexed abstract
+C8c293e3d191e63,10.1038/s41598-026-55700-9,True,06;07,retrieval; knowledge and provenance; multimodal; generation; visitor interaction; evaluation; cultural context; human study terms; quantitative metric terms,keyword mentions in indexed abstract only
+C8c6747dca31ea8,10.1007/978-3-031-78952-6_18,False,01;04,,no indexed abstract
+C8d8293ecf186d9,,False,02;09,,no indexed abstract
+C8e207681a6e9bc,,False,01;04,,no indexed abstract
+C8e25aff3b9754e,,False,10,,no indexed abstract
+C8e31fde1f60f7a,10.1007/s12369-019-00587-y,True,10,visitor interaction; embodiment and space; cultural context,keyword mentions in indexed abstract only
+C8e9b4a806b1a89,10.1111/cura.70015,True,07;11,language and text; visitor interaction; curatorial work; accessibility; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+C8f3820455df2e2,10.1016/j.evalprogplan.2022.102102,False,09,,no indexed abstract
+C8faf2224e108f4,,False,01,,no indexed abstract
+C8fbacf651043b7,10.1145/3290605.3300320,True,08,visitor interaction,keyword mentions in indexed abstract only
+C8fe5709710ba51,10.1080/10447318.2026.2750677,True,02;07;08,visitor interaction; embodiment and space; evaluation; cultural context,keyword mentions in indexed abstract only
+C90941688094a44,,False,07,,no indexed abstract
+C91f32753d2b771,,False,10,,no indexed abstract
+C9242fcee233d9a,10.1038/s40494-025-01788-7,True,05,retrieval; multimodal; evaluation; cultural context,keyword mentions in indexed abstract only
+C9266d19e9339fd,10.1016/j.imavis.2025.105626,False,03;12,,no indexed abstract
+C92d38f712d580b,,False,01;10,,no indexed abstract
+C92f570245d07a5,,False,10,,no indexed abstract
+C935c29a3b7b448,,False,03;09,,no indexed abstract
+C93a17b77eb0c37,10.3390/heritage7110287,True,01;12,generation; cultural context; rights and ethics,keyword mentions in indexed abstract only
+C94b5252faf6692,10.1145/1957656.1957744,True,02;10,visitor interaction; embodiment and space; evaluation; cultural context,keyword mentions in indexed abstract only
+C94b773ada8072e,10.1109/ssci52147.2023.10371948,True,04,retrieval; language and text; multimodal; evaluation; cultural context; quantitative metric terms,keyword mentions in indexed abstract only
+C94beba0781a692,10.1038/s40494-026-02403-z,True,01;12,language and text; evaluation; cultural context; rights and ethics; quantitative metric terms,keyword mentions in indexed abstract only
+C94f5ee3245b233,10.1038/s40494-025-01924-3,True,02;12,cultural context,keyword mentions in indexed abstract only
+C955970f54c36e8,10.1109/icip.2016.7533049,True,03,visual recognition; evaluation,keyword mentions in indexed abstract only
+C95a1a17406427a,10.18653/v1/2025.findings-acl.1155,True,01;05;11,language and text; multimodal; accessibility; evaluation; cultural context; rights and ethics,keyword mentions in indexed abstract only
+C95e9be56e61b7f,10.1109/iros61738.2026.11777343,True,02;10,visitor interaction; learning and education; embodiment and space; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+C95eeb613709fde,10.63744/4vkc72ax2hj6,True,01,cultural context,keyword mentions in indexed abstract only
+C9633fc0be946ee,10.1145/3765766.3765777,True,02;10;11,visitor interaction; embodiment and space; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+C96dfae9ab32ac8,10.20870/ijvr.2017.17.1.2885,True,02;07,visitor interaction; learning and education; embodiment and space; evaluation; cultural context,keyword mentions in indexed abstract only
+C96f1dfc6130d9f,,False,02;03,,no indexed abstract
+C9716b8549df67c,,False,01,,no indexed abstract
+C97cd35c739d9e8,10.1016/j.chbr.2026.101147,True,01;12,language and text; generation; visitor interaction; learning and education; evaluation; cultural context; rights and ethics,keyword mentions in indexed abstract only
+C97cf7f17b10463,,False,01;04,,no indexed abstract
+C98bbf4e82695ba,10.1007/s12559-023-10172-1,True,03,visual recognition; evaluation; quantitative metric terms,keyword mentions in indexed abstract only
+C9966d3796f8ece,,False,04,,no indexed abstract
+C9999e479ad53f8,10.1007/978-3-030-30645-8_66,False,04;05;11,,no indexed abstract
+C99b9058f799128,10.1111/cgf.70154,True,01;12,visitor interaction; evaluation; cultural context,keyword mentions in indexed abstract only
+C9a3513b5942eb0,10.3390/s21061940,True,03,visual recognition; retrieval; evaluation,keyword mentions in indexed abstract only
+C9a356e521172e8,10.18653/v1/2025.findings-naacl.209,True,05;06,language and text; multimodal; generation; evaluation; cultural context; rights and ethics,keyword mentions in indexed abstract only
+C9a4baa2d15b778,10.1145/3706599.3720067,True,07;08,language and text; generation; visitor interaction; evaluation; cultural context; rights and ethics; human study terms,keyword mentions in indexed abstract only
+C9a8e1601b037c9,,False,02;03;11,,no indexed abstract
+C9ab9ec8fbdec0e,,False,10,,no indexed abstract
+C9abf43a15d09ed,10.31083/ko48360,True,03,visitor interaction; evaluation; cultural context,keyword mentions in indexed abstract only
+C9b2285b12fffea,10.1145/3474085.3475586,True,03;04,visual recognition; multimodal; evaluation,keyword mentions in indexed abstract only
+C9b5ba1c1026d70,10.1007/s40558-025-00312-8,True,01;06;07,language and text; knowledge and provenance; generation; visitor interaction; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+C9bedd16cb5be48,,False,01,,no indexed abstract
+C9c69337e91b639,10.1007/s11042-026-21219-4,True,01,language and text; generation; visitor interaction; curatorial work; embodiment and space; cultural context,keyword mentions in indexed abstract only
+C9cfd75ad73c3a1,,False,01;02,,no indexed abstract
+C9d0842b5ae4332,10.1145/3708359.3712145,True,02;06;08,retrieval; language and text; knowledge and provenance; multimodal; generation; visitor interaction; human study terms,keyword mentions in indexed abstract only
+C9d66963e80d360,,False,01,,no indexed abstract
+C9db19063b5ed7a,10.1080/10645578.2021.2018251,True,02,language and text; visitor interaction; curatorial work; cultural context,keyword mentions in indexed abstract only
+C9dedd6afaff10e,,False,01,,no indexed abstract
+C9e279dd3234b93,10.7746/jkros.2024.19.4.375,True,02;10,visitor interaction; embodiment and space; evaluation; cultural context,keyword mentions in indexed abstract only
+C9e3de4ebc8c38d,10.1145/3423186,True,02;07,retrieval; visitor interaction; cultural context,keyword mentions in indexed abstract only
+C9ed570f9227c03,10.1007/978-3-030-20893-6_29,False,03,,no indexed abstract
+C9ee003d775d4f5,,False,05;11,,no indexed abstract
+C9ee0fc6e3b6ef4,,False,04;09,,no indexed abstract
+C9efb1d815d86b6,10.1108/jeim-02-2020-0059,True,01;02;09,visual recognition; multimodal; evaluation; cultural context; quantitative metric terms,keyword mentions in indexed abstract only
+C9efbc2e97305cb,,False,01;07;08,,no indexed abstract
+C9f03fac6222642,10.3390/bdcc7030148,True,06,language and text; generation; visitor interaction; evaluation; cultural context; quantitative metric terms,keyword mentions in indexed abstract only
+Ca00bd66c7448b4,,False,02,,no indexed abstract
+Ca0cf89f6144bf6,10.1371/journal.pone.0284149,True,02,visitor interaction; learning and education; cultural context,keyword mentions in indexed abstract only
+Ca3bf641ec69e8c,10.1007/s00146-021-01368-w,True,09,visual recognition; language and text; evaluation; cultural context,keyword mentions in indexed abstract only
+Ca548b46c0234ed,,False,05;06,,no indexed abstract
+Ca5707105be581a,10.63744/eyh2pqnjmv7q,True,04,visual recognition; evaluation; cultural context; quantitative metric terms,keyword mentions in indexed abstract only
+Ca5efadc191a161,,False,01;06;09,,no indexed abstract
+Ca62482befe1505,,False,06;08;11,,no indexed abstract
+Ca6527592731148,10.2197/ipsjjip.25.352,True,02;06;10,visitor interaction; embodiment and space; evaluation,keyword mentions in indexed abstract only
+Ca6670248afa643,10.3390/info17040340,True,03,visual recognition; evaluation; cultural context; quantitative metric terms,keyword mentions in indexed abstract only
+Ca6902c4a056581,,False,07,,no indexed abstract
+Ca6a35a58c91cce,10.1016/j.jretconser.2025.104600,False,02;07,,no indexed abstract
+Ca84e9540b5b91f,,False,01;12,,no indexed abstract
+Ca892dc02987167,10.3390/heritage2020078,True,04,knowledge and provenance; cultural context,keyword mentions in indexed abstract only
+Ca8f66e003eedc8,,False,01;04,,no indexed abstract
+Ca90ee1a61de594,,False,09,,no indexed abstract
+Ca9af326f6638e2,10.1007/978-3-030-39512-4_173,False,02;07,,no indexed abstract
+Caa768b24639b3a,,False,04;09,,no indexed abstract
+Caaf1020bfdbe50,10.1038/s40494-025-02164-1,True,01;12,generation; visitor interaction; cultural context,keyword mentions in indexed abstract only
+Cab1f94c69956d3,,False,10,,no indexed abstract
+Cabd710d808f820,,False,08,,no indexed abstract
+Cacf4c51becca9c,10.1111/maq.12199,True,02,visitor interaction; learning and education; cultural context; human study terms,keyword mentions in indexed abstract only
+Caea2d5111622b3,10.1145/3706370.3731650,True,08,language and text; generation; visitor interaction; evaluation; cultural context,keyword mentions in indexed abstract only
+Caec2c510a2e94b,,False,02,,no indexed abstract
+Caf9d9bac15c025,,False,01;05;06,,no indexed abstract
+Cb0424a4482f9b0,10.1109/elmar.2016.7731786,True,03,visual recognition; evaluation; quantitative metric terms,keyword mentions in indexed abstract only
+Cb06826fbbe339a,,False,01;04,,no indexed abstract
+Cb08cdeba38425c,10.3390/s141121213,True,07,visitor interaction; cultural context,keyword mentions in indexed abstract only
+Cb0cfa19f02cff1,,False,01,,no indexed abstract
+Cb1e3682e96000f,10.1016/j.culher.2023.06.018,False,03,,no indexed abstract
+Cb1f3229e157f7e,,False,01,,no indexed abstract
+Cb2d6631d40968c,,False,08;10,,no indexed abstract
+Cb2d8a43a33593f,10.2139/ssrn.4341591,False,03,,no indexed abstract
+Cb30c95df508e8e,10.1080/09647775.2024.2426799,True,09,learning and education; cultural context; human study terms,keyword mentions in indexed abstract only
+Cb38fa5947db54b,10.3390/app15179398,True,06,retrieval; language and text; generation; visitor interaction; accessibility; embodiment and space; evaluation; cultural context; human study terms; quantitative metric terms,keyword mentions in indexed abstract only
+Cb42338e05ea3de,10.1007/978-3-032-06136-2_1,False,01;06,,no indexed abstract
+Cb4515192f346c9,10.1080/09647775.2025.2562849,True,02;10,language and text; visitor interaction; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+Cb4919455840903,10.1016/j.sbspro.2015.04.162,True,02,visitor interaction; learning and education; evaluation; cultural context,keyword mentions in indexed abstract only
+Cb4e4191256f8e2,10.1007/978-3-030-01270-0_48,False,03;12,,no indexed abstract
+Cb545a21c31bcfc,,False,04,,no indexed abstract
+Cb6117cbd8dac81,,False,03;04,,no indexed abstract
+Cb69ac8a5fc3bbf,10.1177/0264619619874833,True,01;02,visitor interaction; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+Cb719664b7c7f29,,False,06,,no indexed abstract
+Cb751152109b166,10.18653/v1/w16-0107,True,04,knowledge and provenance,keyword mentions in indexed abstract only
+Cb7bfe78a256b6b,10.1145/2556288.2557259,True,07,visitor interaction; cultural context,keyword mentions in indexed abstract only
+Cb8390f0c75ea83,10.1111/hic3.12678,True,01;12,language and text; learning and education; embodiment and space; evaluation; cultural context,keyword mentions in indexed abstract only
+Cb9b4fca470bda7,10.3390/a16070339,True,08,generation; visitor interaction; evaluation; cultural context,keyword mentions in indexed abstract only
+Cbb02be9004ec92,,False,01,,no indexed abstract
+Cbb6c50ecb76310,10.3390/mti6110100,True,01,visual recognition; cultural context,keyword mentions in indexed abstract only
+Cbb9baa609c58e9,,False,03,,no indexed abstract
+Cbc892b292fda97,10.3390/heritage2020081,True,01,cultural context; rights and ethics,keyword mentions in indexed abstract only
+Cbcd90b2894a6b1,10.18653/v1/2022.emnlp-main.600,True,05,language and text; evaluation; cultural context,keyword mentions in indexed abstract only
+Cbd3891c2f0fdea,10.1093/llc/fqz009,True,03,visual recognition; knowledge and provenance; cultural context,keyword mentions in indexed abstract only
+Cbd4addce779033,10.5860/rbm.7.2.267,True,01,visitor interaction; cultural context; human study terms,keyword mentions in indexed abstract only
+Cbd5ca80096a5cc,10.1016/j.patrec.2020.02.017,True,01;02;12,evaluation; cultural context,keyword mentions in indexed abstract only
+Cbdf8ea619b7ba7,10.1111/coin.12328,True,03;11,visual recognition; retrieval; accessibility; evaluation; cultural context; quantitative metric terms,keyword mentions in indexed abstract only
+Cbe204b77c7b983,10.3390/s25154811,True,02;07;11,visitor interaction; accessibility; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+Cbf25b9767ccaa0,10.1007/978-3-540-28637-0_55,False,07,,no indexed abstract
+Cc0017367534e71,,False,01;07,,no indexed abstract
+Cc1819b631ef162,10.1016/j.culher.2025.08.005,False,03,,no indexed abstract
+Cc2e220783970e0,,False,02;03,,no indexed abstract
+Cc2e36255cdab54,,False,05;06;07,,no indexed abstract
+Cc2e47b13dbbaee,,False,10,,no indexed abstract
+Cc316428bd1fa7a,,False,01;11,,no indexed abstract
+Cc33cdeb6fc17c1,,False,04,,no indexed abstract
+Cc3b29a0ba4f74b,,False,02,,no indexed abstract
+Cc3c3dc4773aba1,10.1145/3315002.3317557,True,02,visitor interaction; accessibility; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+Cc3c4e3774c8be8,,False,01,,no indexed abstract
+Cc49abd8fc1f852,,False,09,,no indexed abstract
+Cc4da2f104d8fba,,False,04;09,,no indexed abstract
+Cc4fcad3cd1884e,10.1541/ieejeiss.133.28,True,10,visitor interaction; embodiment and space; evaluation; cultural context,keyword mentions in indexed abstract only
+Cc5281eb65f22cd,10.1109/roman.2014.6926227,True,02;07;10,multimodal; visitor interaction; embodiment and space; evaluation; cultural context,keyword mentions in indexed abstract only
+Cc5666a23a767eb,,False,06;09,,no indexed abstract
+Cc5e02a6c7945e3,10.1093/llc/fqaa055,True,01,accessibility; cultural context; rights and ethics,keyword mentions in indexed abstract only
+Cc6177157205635,,False,02;03;07,,no indexed abstract
+Cc69c158c8d401f,10.1007/978-3-031-20074-8_13,True,05,retrieval; language and text; multimodal; generation; evaluation; quantitative metric terms,keyword mentions in indexed abstract only
+Cc78c8a34eaa641,,False,09,,no indexed abstract
+Cc7b074774782f3,10.1016/j.daach.2026.e00585,True,08;11,language and text; generation; visitor interaction; embodiment and space; evaluation; cultural context,keyword mentions in indexed abstract only
+Cc7b3d666b7777b,,False,02;03,,no indexed abstract
+Cc7bfe3de0e0901,10.1016/j.daach.2024.e00397,False,03,,no indexed abstract
+Cc800ae6730c5b6,10.1177/2041669517694184,True,02,visitor interaction; cultural context,keyword mentions in indexed abstract only
+Cc865d5225edc12,10.3390/app11199160,True,08;12,knowledge and provenance; visitor interaction; evaluation; cultural context,keyword mentions in indexed abstract only
+Cc8cde3e7daab0a,10.1007/s10437-018-9280-8,True,01,curatorial work; embodiment and space; cultural context,keyword mentions in indexed abstract only
+Cc9996f3fe13cec,,False,10,,no indexed abstract
+Cca4947c18fa4ea,10.1145/3829807.3829831,True,06;08,visitor interaction; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+Cca88aaa345a611,,False,07,,no indexed abstract
+Cca9aab29b98f60,10.1145/3240508.3240593,True,02;03,visual recognition; multimodal; cultural context,keyword mentions in indexed abstract only
+Ccb5fa531bf2c4f,,False,08,,no indexed abstract
+Ccba61d90c4225b,,False,08,,no indexed abstract
+Ccbe8dbd677877a,10.1016/j.chb.2015.12.035,False,01;07,,no indexed abstract
+Ccd192d2b76b8ef,,False,02,,no indexed abstract
+Ccd3c2a92605459,10.1145/3708319.3733663,True,05;06;10,language and text; multimodal; generation; visitor interaction; learning and education; accessibility; embodiment and space; evaluation; cultural context,keyword mentions in indexed abstract only
+Ccd6dd42329312f,10.1007/s00146-025-02238-5,True,01;06;09,language and text; generation; visitor interaction; cultural context,keyword mentions in indexed abstract only
+Ccd777b6743442f,10.1080/10645578.2020.1750271,True,10,visitor interaction; embodiment and space; cultural context,keyword mentions in indexed abstract only
+Cce8063c38eabf4,,False,07,,no indexed abstract
+Ccea8e0d49cee0a,,False,01;08;10,,no indexed abstract
+Ccebfc7fc02f996,10.1007/s12369-025-01257-y,True,10,visitor interaction; embodiment and space; evaluation; cultural context,keyword mentions in indexed abstract only
+Ccf39045102a46f,,False,02,,no indexed abstract
+Ccf555e7de96ccd,10.1109/icdmw.2015.93,True,03,evaluation; cultural context,keyword mentions in indexed abstract only
+Ccfc31efdc348a5,,False,02,,no indexed abstract
+Cd2044a0e6c9cc2,10.1108/jd-04-2020-0060,True,01,generation; evaluation; cultural context; quantitative metric terms,keyword mentions in indexed abstract only
+Cd32bb9733115b7,,False,01;09,,no indexed abstract
+Cd3d6ce570d9c77,,False,01;06;11,,no indexed abstract
+Cd3f5fb7175d67b,,False,07,,no indexed abstract
+Cd4024e7e84be20,,False,01,,no indexed abstract
+Cd48974656b4b54,10.1007/s00779-015-0895-3,True,09,generation; visitor interaction; evaluation; cultural context,keyword mentions in indexed abstract only
+Cd520db0716da3e,10.1080/01973762.2026.2617741,True,01;09,generation; curatorial work; cultural context,keyword mentions in indexed abstract only
+Cd62a08df088827,10.1145/3708319.3733648,True,05;06,retrieval; language and text; multimodal; generation; visitor interaction; evaluation; cultural context,keyword mentions in indexed abstract only
+Cd634983070605c,10.1016/j.culher.2019.07.010,False,01;07;08,,no indexed abstract
+Cd6b04b925b5e1b,10.1007/978-3-030-11012-3_49,False,03,,no indexed abstract
+Cd6d8790fe88ee5,10.1145/3563359.3596666,True,01;07;10,knowledge and provenance; visitor interaction; embodiment and space; cultural context; human study terms,keyword mentions in indexed abstract only
+Cd72613e63dd3a2,,False,01;04,,no indexed abstract
+Cd7fc29ebc7d535,10.1145/3625468.3652193,True,01;06;08,language and text; multimodal; generation; curatorial work; cultural context,keyword mentions in indexed abstract only
+Cd8c86419519ded,,False,02;10,,no indexed abstract
+Cd8ce6430181761,10.1007/s12369-022-00904-y,True,10,generation; visitor interaction; embodiment and space; cultural context,keyword mentions in indexed abstract only
+Cd999fdb00c7b42,,False,09,,no indexed abstract
+Cd9b0f641d90ed3,10.1111/jade.12368,True,02,cultural context; human study terms,keyword mentions in indexed abstract only
+Cda0cad642286ce,10.1007/978-3-030-62327-2_40,False,04,,no indexed abstract
+Cda2087e68494cf,10.1145/3613904.3642157,True,01,visitor interaction; evaluation; cultural context,keyword mentions in indexed abstract only
+Cdadbda22c26e20,10.1145/3746027.3755673,True,05;06,visual recognition; retrieval; language and text; knowledge and provenance; multimodal; generation; evaluation; cultural context,keyword mentions in indexed abstract only
+Cdaf93ea165f597,,False,03,,no indexed abstract
+Cdb88e00c6e3028,,False,01;10,,no indexed abstract
+Cdb9b012bbb654d,10.1002/jtr.70407,True,02;07,language and text; generation; visitor interaction; cultural context,keyword mentions in indexed abstract only
+Cdc63ab09c311b0,10.1016/j.cag.2025.104473,False,07,,no indexed abstract
+Cdc64d2f9e0acd5,10.1007/s00138-014-0621-6,False,03,,no indexed abstract
+Cdc9afbb0fa1e69,10.18653/2026.findings-emnlp.2299,True,04;05,visual recognition; language and text; knowledge and provenance; multimodal; evaluation; cultural context,keyword mentions in indexed abstract only
+Cdd328cd379874d,10.3233/faia220215,True,08,knowledge and provenance; visitor interaction; cultural context,keyword mentions in indexed abstract only
+Cdddd718647fb7a,10.14434/mar.v12i2.22428,True,01;10,cultural context,keyword mentions in indexed abstract only
+Cde39cd8d146541,,False,06;08,,no indexed abstract
+Ce011cd7169dbb5,10.1145/3294109.3300994,True,05;08,multimodal; visitor interaction; accessibility; evaluation,keyword mentions in indexed abstract only
+Ce07a5211767ccd,10.1016/j.chbah.2023.100004,True,12,embodiment and space; evaluation; cultural context,keyword mentions in indexed abstract only
+Ce1754b3c2d0343,10.1007/978-3-319-48279-8_43,False,08,,no indexed abstract
+Ce1e7e4251ea0f2,10.3390/ai7060187,True,02;03;12,visual recognition; evaluation; rights and ethics,keyword mentions in indexed abstract only
+Ce230ccdf5d6c6b,10.1016/j.poetic.2019.101381,False,07;11,,no indexed abstract
+Ce476a10684cee3,10.18653/v1/2025.emnlp-main.1131,True,11,language and text; multimodal; embodiment and space; evaluation; cultural context,keyword mentions in indexed abstract only
+Ce48e82985e3d19,,False,02;10,,no indexed abstract
+Ce4cccd28d86cc0,10.1080/10447318.2020.1818457,True,02;07,visitor interaction; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+Ce4d515e3bd3481,10.3390/jimaging8010008,True,02;07,visitor interaction; cultural context,keyword mentions in indexed abstract only
+Ce537270e1b14b9,10.1186/1687-5281-2014-53,True,01,visual recognition; retrieval; evaluation; quantitative metric terms,keyword mentions in indexed abstract only
+Ce60c84cda7a2a0,,False,05;11,,no indexed abstract
+Ce6648b71d843e5,,False,01,,no indexed abstract
+Ce67fcb19e7c166,10.3390/a15090305,True,10,visual recognition; evaluation; cultural context; quantitative metric terms,keyword mentions in indexed abstract only
+Ce72623b181db58,,False,01;09,,no indexed abstract
+Ce8998c5a6fc52d,10.1016/j.learninstruc.2017.10.004,False,02,,no indexed abstract
+Ce99416e15ee02e,,False,01,,no indexed abstract
+Cea834de80e732d,10.1016/j.softx.2024.101917,True,02,cultural context; quantitative metric terms,keyword mentions in indexed abstract only
+Ceb5cd11d3b0861,,False,01;09,,no indexed abstract
+Cec7c11ccd013db,10.1145/3475799,True,08;12,visual recognition; retrieval; multimodal,keyword mentions in indexed abstract only
+Ced503dd93dc897,10.1145/3746027.3754593,True,02;06;08,visitor interaction; cultural context; human study terms,keyword mentions in indexed abstract only
+Ced6d3dc2f6cadb,10.1093/llc/fqt067,True,01;04,visual recognition; knowledge and provenance; evaluation; cultural context; quantitative metric terms,keyword mentions in indexed abstract only
+Cee8e7264acb879,10.1007/978-3-031-25056-9_18,False,01;05,,no indexed abstract
+Ceed108f26beea2,,False,10,,no indexed abstract
+Ceee110c5641351,,False,10,,no indexed abstract
+Cef07db85e7de91,10.1007/978-3-030-66096-3_8,False,05;11,,no indexed abstract
+Cf07edad25ed4ce,10.1007/s00146-025-02349-z,True,01,visual recognition; visitor interaction; accessibility; evaluation; cultural context; rights and ethics,keyword mentions in indexed abstract only
+Cf09107bd5a170b,10.1371/journal.pone.0305690,True,01;09,retrieval; evaluation; cultural context; quantitative metric terms,keyword mentions in indexed abstract only
+Cf0bcd68fe3d4ac,,False,09,,no indexed abstract
+Cf2856c4022ad7c,,False,08,,no indexed abstract
+Cf2a6a58c6dc198,10.1177/15501906241232427,True,01;12,curatorial work; cultural context; rights and ethics,keyword mentions in indexed abstract only
+Cf34e28ed15550c,10.1109/ro-man46459.2019.8956329,True,10;11,visitor interaction; embodiment and space; cultural context; longitudinal terms,keyword mentions in indexed abstract only
+Cf412f1ba642a0c,10.1038/s41597-024-03785-0,True,01;11,cultural context,keyword mentions in indexed abstract only
+Cf44cc3fceb2b6e,,False,02;07,,no indexed abstract
+Cf4afd373377164,10.1007/978-3-642-23974-8_7,False,02;08,,no indexed abstract
+Cf625512604bffa,10.1109/wacv57701.2024.00716,True,05,multimodal; evaluation; rights and ethics,keyword mentions in indexed abstract only
+Cf693841f05932f,10.1109/ro-man60168.2024.10731357,True,10,generation; visitor interaction; embodiment and space; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+Cf731dfaaa2768e,10.1016/j.patcog.2013.08.017,False,03,,no indexed abstract
+Cf7385739bc55d0,10.18848/1835-2014/cgp/v17i02/169-191,True,02;11,generation; visitor interaction; accessibility; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+Cf84641c043c156,10.2478/cjot-2022-0002,True,02;08;12,visual recognition; visitor interaction; evaluation; cultural context,keyword mentions in indexed abstract only
+Cf853012f2eae51,,False,04;11,,no indexed abstract
+Cf8b69aef17530b,,False,01;09,,no indexed abstract
+Cf8f6fb04ac6239,,False,01,,no indexed abstract
+Cf9540c73a75ad2,,False,06;09,,no indexed abstract
+Cf9674f11e593ed,10.1186/s40494-023-00983-8,True,02,visual recognition; evaluation; cultural context,keyword mentions in indexed abstract only
+Cfafe470c7806ae,10.1007/s10846-026-02495-6,True,10,visitor interaction; embodiment and space; cultural context,keyword mentions in indexed abstract only
+Cfb6c0925c1135f,10.1038/s40494-026-03297-7,True,05;09,curatorial work; evaluation; cultural context; quantitative metric terms,keyword mentions in indexed abstract only
+Cfc418a80363538,10.1057/s41599-026-08367-6,True,05;06;09;11,visual recognition; language and text; knowledge and provenance; multimodal; generation; visitor interaction; learning and education; curatorial work; evaluation; cultural context; human study terms; quantitative metric terms,keyword mentions in indexed abstract only
+Cfcfb2a58c45a1c,10.1080/17439760.2025.2552793,True,02,visitor interaction; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+Cfde38fb9f67a03,10.1145/3775062,True,02;06;08;11,language and text; generation; visitor interaction; evaluation; cultural context; human study terms,keyword mentions in indexed abstract only
+Cfe3e0ef9937681,10.1007/s00521-023-08864-8,True,03,visual recognition; evaluation; quantitative metric terms,keyword mentions in indexed abstract only
+Cfe9a01c7f553e6,,False,09,,no indexed abstract
+Cff32e9bd4b97c0,10.1109/mra.2025.3577178,True,10,multimodal; visitor interaction; learning and education; accessibility; embodiment and space; cultural context; human study terms,keyword mentions in indexed abstract only
+Cff581e48eb784d,,False,08,,no indexed abstract
+Cff9670804f6c73,,False,03,,no indexed abstract
+Cff9bd09fcd6dac,,False,02;07;10,,no indexed abstract

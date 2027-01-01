@@ -1,0 +1,21 @@
+{
+  "candidate_groups": 575,
+  "cited_keys": 192,
+  "bibliography_entries": 192,
+  "section_files": 12,
+  "atlas_indexed_groups": 423,
+  "atlas_abstract_groups": 351,
+  "checks": {
+    "duplicate_bib_keys": [],
+    "duplicate_dois": {},
+    "undefined_citations": [],
+    "unused_bib_keys": [],
+    "undefined_references": [],
+    "missing_inputs": [],
+    "unreachable_section_files": [],
+    "unreferenced_figures_tables": [],
+    "duplicate_candidate_groups": [],
+    "placeholder_markers": []
+  },
+  "scope": "Offline structural checks only. Source support and submission readiness require separate review."
+}

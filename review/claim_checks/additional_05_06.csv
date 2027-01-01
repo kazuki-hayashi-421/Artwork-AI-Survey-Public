@@ -1,0 +1,10 @@
+claim_id,location,citation_key,source_locator,assessment,qualification
+A01,paragraph 2,add0506sheng2021,Sections 3–4 and 6.1 and Table 4,supported,Training uses object-level pairs followed by a small manually aligned set.
+A02,paragraph 2,add0506zheng2023,Publisher abstract and note 2,abstract only,Expert-derived caption factors and graph-based metaphor inference are described. No accuracy figure is asserted.
+A03,paragraph 3,add0506bin2024,Sections 3.3 and 4 and 5.1 and Table 1,supported,The reference texts are generated from title and artist information without image input.
+A04,paragraph 3,add0506hayashi2024,Section 3 and abstract,supported,Image-and-title and image-only settings are distinct. The comparison with GalleryGPT is interpretive.
+A05,paragraph 4,add0506becattini2023,Sections 3.1 and 4 and 5.2 and Tables 4–7,supported,The dataset covers Italian cultural assets and uses semi-automatic QA generation.
+A06,paragraph 4,add0506ferrato2025,Institutional record abstract,abstract only,The reported selective integration result does not establish an autonomous retrieval result.
+A07,paragraph 5,add0506jung2025,Sections 3.4–3.6 and 4–5,supported,The deployment feedback does not isolate retrieval effects.
+A08,paragraph 5,add0506siro2026,Sections 3–4 and Limitations,supported,The controlled probes address field composition and image access in a broader artefact collection.
+A09,paragraph 6,,Cross-study synthesis,proposal,The suggested interventions and separate reporting are recommendations rather than results from a single study.

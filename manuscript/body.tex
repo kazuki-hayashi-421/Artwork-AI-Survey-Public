@@ -1,0 +1,77 @@
+\newlength{\surveyplotwidth}
+\ifdefined\LongSurveyEdition
+\setlength{\surveyplotwidth}{.55\columnwidth}
+\else
+\setlength{\surveyplotwidth}{.95\columnwidth}
+\fi
+\maketitle
+\begin{abstract}
+Research on AI for artworks connects visual recognition and language processing with museum interpretation, education and professional practice. These communities often evaluate different objects: a prediction, a source-supported claim, a visitor's activity or an institutional decision. We organize the literature around the relation between computational capability and human purpose. The survey examines visual, linguistic and multimodal tasks, knowledge-grounded explanation, interaction, curatorial work and situated access. We distinguish evidence about system performance from observations of human use, and compare what each study's inputs and evaluation design permit it to conclude. We propose a multi-axis taxonomy and research designs for testing the links between these activities. The current scoping synthesis uses targeted source checks and an inherited candidate register. Full-text screening and independent review remain incomplete, limiting conclusions about the distribution of work across the field.
+\end{abstract}
+\ifdefined\LongSurveyEdition
+\clearpage
+\tableofcontents
+\clearpage
+\fi
+\input{sections/introduction}
+\input{sections/method}
+\input{sections/coverage_analysis}
+\input{sections/coded_synthesis}
+\input{sections/taxonomy}
+\input{sections/representative_matrix}
+\part*{Part I. Foundations and Human Needs}
+\ifdefined\LongSurveyEdition\addcontentsline{toc}{part}{Part I. Foundations and Human Needs}\fi
+\input{sections/01}
+\input{sections/follow_coverage}
+\input{sections/follow_foundations}
+\input{sections/02}
+\input{sections/additional_01_02}
+\part*{Part II. AI Understanding of Artworks}
+\ifdefined\LongSurveyEdition\addcontentsline{toc}{part}{Part II. AI Understanding of Artworks}\fi
+\input{sections/03}
+\input{sections/follow_visual}
+\input{sections/04}
+\input{sections/additional_03_04}
+\input{sections/05}
+\input{sections/follow_multimodal}
+\input{sections/06}
+\input{sections/additional_05_06}
+\input{sections/follow_retrieval}
+\input{sections/grounding_figure}
+\input{sections/follow_grounded}
+\part*{Part III. AI Supporting Human Understanding of Artworks}
+\ifdefined\LongSurveyEdition\addcontentsline{toc}{part}{Part III. AI Supporting Human Understanding of Artworks}\fi
+\input{sections/07}
+\input{sections/interaction_followup}
+\input{sections/repair_figure}
+\input{sections/08}
+\input{sections/additional_07_08}
+\input{sections/follow_interaction}
+\input{sections/09}
+\input{sections/additional_09}
+\part*{Part IV. Situated and Physical AI}
+\ifdefined\LongSurveyEdition\addcontentsline{toc}{part}{Part IV. Situated and Physical AI}\fi
+\input{sections/10}
+\input{sections/follow_situated}
+\input{sections/spatial_figure}
+\part*{Part V. Integration and Future Directions}
+\ifdefined\LongSurveyEdition\addcontentsline{toc}{part}{Part V. Integration and Future Directions}\fi
+\input{sections/11}
+\input{sections/additional_10_11}
+\input{sections/synthesis}
+\input{sections/12}
+\input{sections/additional_12}
+\input{sections/conclusion}
+\section*{Limitations}
+The candidate register contains overlapping records, adjacent work and unresolved identities. Source checks vary in depth. The synthesis does not estimate field-wide prevalence or pooled effects. Independent full-text screening and coverage of non-English and subscription sources remain incomplete.
+\section*{Ethical considerations}
+Artwork records may include contested attributions, sensitive provenance and culturally restricted knowledge. Use of images and text requires attention to rights and community authority. Visitor studies require appropriate consent, accessible participation and data minimization.
+\paragraph{AI assistance.}
+Generative AI tools assisted with discovery, drafting and editing. The evidence and verification records describe the scope of checks and outstanding work.
+\section*{Data and Code Availability}
+The public working repository provides the candidate index, source checks and section reading lists at \url{https://github.com/kazuki-hayashi-421/Artwork-AI-Survey-Public}. The repository identifies unresolved records and the scope of each check.
+\clearpage
+\appendix
+\input{sections/coding}
+\clearpage
+\bibliography{references}

@@ -1,0 +1,38 @@
+\subsection{Control, attention and the social visit}
+\label{subsec:interaction-control}
+A visitor can use an interface to locate a detail, to decide which account to hear, or to coordinate attention with a companion. Each activity creates a different opportunity for assistance. A system that chooses a detail for the visitor can direct attention. Whether the visitor follows that direction, learns a fact or develops an interpretation are separate questions. An interaction design should make the relevant choice visible in the evaluation.
+
+\paragraph{Directing attention.}
+Vingron and colleagues presented ten paintings on a screen to younger and older adults, with or without an audio guide that referred to regions of interest \citep{vingron2024words}. The authors report more gaze toward the indicated regions in the guided condition across age groups. They found no significant increase in recall accuracy or reported enjoyment and engagement. The laboratory setting and the use of reproductions define the scope of the comparison. A guide that locates a detail in a gallery would also have to account for viewing distance, obstructions and the visitor's current orientation. The gaze result gives a way to test the attentional part of that design. It supplies no estimate of the effect of a generated explanation on learning.
+
+\paragraph{Choosing the route.}
+B{\"o}nsch and colleagues compared a virtual agent that guided users through a museum with an agent that accompanied free exploration while providing the same information \citep{boensch2021guided}. Their small within-subject study considered preferences for the agent's behavior. The distinction between the conditions concerns who controls the route and the timing of the encounter. For an artwork guide, a related design would let visitors request a route, leave it, and resume it without losing their place. A study of this design could record voluntary changes of route alongside recall and perceived control. A preference for one condition would provide evidence about that experience, and a separate task would be needed to assess learning.
+
+\paragraph{Sharing attention.}
+Aoki and colleagues studied pairs touring a historic house with Sotto Voce, a guidebook that allowed each person to hear the other's guidebook audio \citep{aoki2002sotto}. The authors analyzed interviews and recorded interaction. In their examples, shared access to the audio gave companions context for conversation and coordination. The guidebook was not a generative AI system. Its design offers a comparison for a conversational artwork assistant that speaks to one person while a group looks together. Such an assistant could make a response available to companions with the visitor's consent, or offer a short reference that a visitor can share. Evaluation should observe how companions use the information and whether private listening remains possible.
+
+Lin and Feng examined verbal and nonverbal behavior in eight family groups in art museums using observation and interviews \citep{lin2021family}. Their account distinguishes patterns and reasons for reading different labels. The work motivates recording who reads a label, who points to a detail and who starts a discussion. These actions may be distributed across family members. A count of individual guide turns would leave much of this activity unobserved. The case study provides design context and does not evaluate an AI intervention.
+
+\paragraph{Accessible exploration.}
+Rector and colleagues developed Eyes-Free Art, an audio interface in which proximity to a painting changes the available description and sound \citep{rector2017eyesfree}. In a laboratory study with 13 blind or low-vision participants, the authors report that 11 preferred the experimental experience to a verbal-description baseline. The authors explain that the baseline served as a point of reference and that participants explored more paintings with the experimental system. The preference should be read with that asymmetry in mind. The authors also describe the value of an overview for understanding the detail that proximity reveals. A system that generates descriptions on demand can preserve this relation by making an overview and a route back to it available. Proximity alone cannot establish which detail a visitor wishes to hear about.
+
+\begin{table*}[t]
+\centering
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{P{.19\textwidth}P{.24\textwidth}P{.26\textwidth}P{.22\textwidth}}
+\toprule
+Interaction choice & System observation & Visitor evidence & Evaluation question \\
+\midrule
+Look at a detail & Region proposed and shown & Gaze, pointing or verbal reference & Was the intended detail located? \\
+Change route & Guide paused or resumed & Chosen path and reason for switching & Could the visitor recover the route? \\
+Share an answer & Sharing requested or declined & Companion response and discussion & Did sharing support joint interpretation? \\
+Request detail & Overview and detail accessed & Ability to navigate between levels & Could the visitor choose the depth? \\
+\bottomrule
+\end{tabular}
+\caption{Proposed observations for four interaction choices. The table specifies questions for evaluation. It contains no reported experimental results.}
+\label{tab:interaction-choices}
+\end{table*}
+
+Table~\ref{tab:interaction-choices} connects interface choices to observations. The choice of observation follows from the purpose of the interface. A gaze trace can help locate a shift in visual attention, while a transcript can show how a companion interpreted a suggestion. Neither captures every form of participation. Accessible studies should allow participants to choose suitable ways to indicate attention and describe their experience. When a system uses cameras, microphones or location sensing, the study should specify what is recorded, how consent is obtained from bystanders, and how visitors can continue without sharing data.
+
+Figure~\ref{fig:repair-sequence} separates an initial reference from the response after clarification.
